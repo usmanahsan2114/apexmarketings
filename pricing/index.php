@@ -19,7 +19,7 @@ $am_server_country = in_array($am_q_country, $am_valid_countries, true)
 <head>
   <?php
   $seo_title = "Digital Marketing Pricing by Country (2026) | Apex Marketings";
-  $seo_desc = "Localized 2026 digital marketing, SEO, Google Ads, Meta Ads & social media retainers across USA, UAE, Saudi Arabia, Qatar, Kuwait, UK, Canada, Europe, Australia & Pakistan. Zero ad-spend markup.";
+  $seo_desc = "Localized 2026 SEO, Google Ads, Meta Ads & social media retainers across 12 countries in USD, AED, SAR, QAR, GBP, CAD, EUR, AUD & PKR. Zero ad-spend markup.";
   ?>
   <?php include_once('../include/head1.php'); ?>
   <script type="application/ld+json">

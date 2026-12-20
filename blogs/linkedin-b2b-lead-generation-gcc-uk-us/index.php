@@ -1,6 +1,6 @@
 <?php
 $seo_title = "LinkedIn B2B Lead Generation Playbook: GCC, UK & USA";
-$seo_desc = "How B2B companies generate qualified enterprise SQLs on LinkedIn across Dubai, Riyadh, London & New York combining organic executive content with precision retargeting.";
+$seo_desc = "How B2B brands generate enterprise SQLs on LinkedIn across Dubai, Riyadh, London & New York pairing executive proof with precision retargeting.";
 $seo_image = "https://apexmarketings.com/assets/img/blog/linkedin-b2b-lead-gen-gcc.webp";
 $seo_type = "article";
 ?>

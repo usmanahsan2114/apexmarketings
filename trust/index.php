@@ -60,6 +60,17 @@ $seo_desc = "How Apex Marketings handles NDAs, data privacy, account access, adv
               <h3 class="cs-font_24 mt-4 mb-2">Do you do background checks on team members?</h3><p>Yes. Every Apex employee passes CNIC verification + reference checks + education verification at hire.</p>
               <h3 class="cs-font_24 mt-4 mb-2">Can we audit you?</h3><p>Yes. We welcome annual reviews of our security practices, account access, and data handling for engagements over USD 30K/year.</p>
               <h3 class="cs-font_24 mt-4 mb-2">Where does our data live?</h3><p>On your platforms (your Google Ads, your Meta Business Manager, your GA4, your CRM). We don't take production-data copies onto Apex hardware. Reporting dashboards are read-only views built in tools like Looker Studio.</p>
+            <h2 class="cs-font_36 mb-4 mt-5">Verified Agency Profiles &amp; Directory Credentials</h2>
+              <p>Procurement teams can independently verify Apex Marketings across major third-party B2B agency directories and review platforms:</p>
+              <div style="display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:20px 0 30px;padding:20px 24px;background:#161616;border:1px solid #2c2c2c;border-radius:12px;">
+                <a href="https://techbehemoths.com/company/apex-marketings" target="_blank" rel="noopener" data-techbehemoths-verification style="display:inline-flex;align-items:center;">
+                  <img src="https://cdn.techbehemoths.com/public/static/validation/tb-verified-logo.svg" alt="TechBehemoths Verification" style="height:44px;width:auto;" />
+                </a>
+                <a href="https://clutch.co/profile/apex-marketings" target="_blank" rel="noopener noreferrer" style="color:#e6ad02;font-weight:600;">Clutch Profile</a>
+                <a href="https://www.goodfirms.co/company/apex-marketings" target="_blank" rel="noopener noreferrer" style="color:#e6ad02;font-weight:600;">GoodFirms</a>
+                <a href="https://www.trustpilot.com/review/apexmarketings.com" target="_blank" rel="noopener noreferrer" style="color:#e6ad02;font-weight:600;">Trustpilot</a>
+                <a href="https://www.sortlist.com/agency/apex-marketings" target="_blank" rel="noopener noreferrer" style="color:#e6ad02;font-weight:600;">Sortlist</a>
+              </div>
             <div style="margin-top:60px;padding-top:30px;border-top:1px solid #eee;">
               <p><strong>Ready to talk?</strong> <a href="../contact/">Book a free 30-minute consultation</a> with Apex Marketings, or <a href="../quote/">request a project quote</a>.</p>
             </div>

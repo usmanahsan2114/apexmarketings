@@ -1,15 +1,18 @@
 <?php
 $seo_title = "Social Media Management Pricing Guide for Small Businesses 2026";
 $seo_desc = 'Real 2026 social media management pricing in USD, AED, GBP, and PKR for Instagram, Facebook, LinkedIn, and TikTok deliverables and strategy.';
+$seo_type = "article";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
 <head>
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/social-media-management-pricing-guide-small-businesses/#article","headline":"Social Media Management Pricing Guide for Small Businesses 2026","description":"Real social media management pricing for small businesses in 2026. PKR, USD, GBP rates for Instagram, Facebook, LinkedIn, TikTok management. What's actually included.","url":"https://apexmarketings.com/blogs/social-media-management-pricing-guide-small-businesses/","datePublished":"2026-05-13","dateModified":"2026-05-13","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Pricing","inLanguage":"en-US"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/social-media-management-pricing-guide-small-businesses/#article","headline":"Social Media Management Pricing Guide for Small Businesses 2026","description":"Real social media management pricing for small businesses in 2026. PKR, USD, GBP rates for Instagram, Facebook, LinkedIn, TikTok management. What's actually included.","url":"https://apexmarketings.com/blogs/social-media-management-pricing-guide-small-businesses/","datePublished":"2026-05-13","dateModified":"2026-12-20","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Pricing","inLanguage":"en-US"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Blogs","item":"https://apexmarketings.com/blogs/"},{"@type":"ListItem","position":3,"name":"Social Media Management Pricing Guide Small Businesses","item":"https://apexmarketings.com/blogs/social-media-management-pricing-guide-small-businesses/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many posts per month is right?","acceptedAnswer":{"@type":"Answer","text":"Quality > quantity. 15-25 great posts beat 50 mediocre ones. Most platforms reward consistent posting (3-5x/week), not high volume."}},{"@type":"Question","name":"Do I need to be on TikTok?","acceptedAnswer":{"@type":"Answer","text":"Only if your audience is there. TikTok works for B2C consumer brands and lifestyle products. For B2B services, real estate, healthcare, professional services \u2014 usually skip TikTok and double down on LinkedIn or Instagram."}},{"@type":"Question","name":"Can I do social media in-house?","acceptedAnswer":{"@type":"Answer","text":"Yes, especially with AI tools (ChatGPT for captions, Canva for graphics). The trade-off: founder time. Most founders find their time is worth more than the USD 500-1,500/month they'd save."}},{"@type":"Question","name":"How do I measure social media ROI?","acceptedAnswer":{"@type":"Answer","text":"Track: (1) direct traffic to your site from social, (2) qualified leads attributed to social via UTM tracking, (3) brand-search lift over time (people Googling your brand name). Pure 'engagement' metrics (likes, follows) are vanity unless they correlate to one of the three above."}}]}</script>
+  <meta property="article:published_time" content="2026-05-13T09:00:00+05:00">
+  <meta property="article:modified_time" content="2026-12-20T09:00:00+05:00">
 </head>
 <body>
   <div class="cs-preloader cs-center">
@@ -33,6 +36,7 @@ $seo_desc = 'Real 2026 social media management pricing in USD, AED, GBP, and PKR
       <div class="row">
         <div class="col-lg-10 offset-lg-1">
           <article style="font-size:16px;line-height:1.7;color:#ddd;">
+            <p style="font-size:13px;color:#999;margin-bottom:10px;">Published <time datetime="2026-05-13">2026-05-13</time> &middot; Updated <time datetime="2026-12-20">2026-12-20</time> &middot; Apex Marketings</p>
             <div class="lead" style="font-size:19px;line-height:1.6;margin-bottom:32px;color:#bbb;">
               Social media management for small businesses costs <strong>USD 500-3,500/month in 2026</strong> depending on platforms, post frequency, and whether ads are included. Below are the actual pricing tiers, what gets delivered at each tier, and how to spot agencies that are overcharging for thin output.
             </div>

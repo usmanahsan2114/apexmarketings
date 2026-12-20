@@ -1,15 +1,18 @@
 <?php
 $seo_title = "Instagram Growth for Brands in 2026: A Working Playbook";
 $seo_desc = "Practical Instagram growth playbook for brands in 2026. Reels, collaborations, hashtag strategy, content cadence, and the metrics that actually matter.";
+$seo_type = "article";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
 <head>
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/instagram-growth-for-brands-2026/#article","headline":"Instagram Growth for Brands in 2026: A Working Playbook","description":"Practical Instagram growth playbook for brands in 2026. Reels, collaborations, hashtag strategy, content cadence, and the metrics that actually matter.","url":"https://apexmarketings.com/blogs/instagram-growth-for-brands-2026/","datePublished":"2026-05-13","dateModified":"2026-05-13","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Social Media","inLanguage":"en-US"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/instagram-growth-for-brands-2026/#article","headline":"Instagram Growth for Brands in 2026: A Working Playbook","description":"Practical Instagram growth playbook for brands in 2026. Reels, collaborations, hashtag strategy, content cadence, and the metrics that actually matter.","url":"https://apexmarketings.com/blogs/instagram-growth-for-brands-2026/","datePublished":"2026-05-13","dateModified":"2026-12-20","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Social Media","inLanguage":"en-US"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Blogs","item":"https://apexmarketings.com/blogs/"},{"@type":"ListItem","position":3,"name":"Instagram Growth For Brands 2026","item":"https://apexmarketings.com/blogs/instagram-growth-for-brands-2026/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long before I see growth?","acceptedAnswer":{"@type":"Answer","text":"First measurable lift: 4-8 weeks of consistent execution. Significant follower growth: 3-6 months. Brands that quit at month 2 always miss the inflection point."}},{"@type":"Question","name":"Do hashtags still matter at all?","acceptedAnswer":{"@type":"Answer","text":"Marginally. Use 3-5 hashtags max per post, mix of broad and niche. Focus 90% of effort on caption hooks, Reels quality, and collaborations."}},{"@type":"Question","name":"Should I do TikTok too?","acceptedAnswer":{"@type":"Answer","text":"If your audience is there (younger demos, certain niches). Otherwise, double down on Instagram. Most brands waste effort trying to be on every platform."}},{"@type":"Question","name":"Is it worth running Instagram ads alongside organic?","acceptedAnswer":{"@type":"Answer","text":"Yes for boosting top-performing organic content. Budget USD 200-500/month to promote your best-performing organic posts; you'll see 2-5x the organic reach."}}]}</script>
+  <meta property="article:published_time" content="2026-05-13T09:00:00+05:00">
+  <meta property="article:modified_time" content="2026-12-20T09:00:00+05:00">
 </head>
 <body>
   <div class="cs-preloader cs-center">
@@ -33,6 +36,7 @@ $seo_desc = "Practical Instagram growth playbook for brands in 2026. Reels, coll
       <div class="row">
         <div class="col-lg-10 offset-lg-1">
           <article style="font-size:16px;line-height:1.7;color:#ddd;">
+            <p style="font-size:13px;color:#999;margin-bottom:10px;">Published <time datetime="2026-05-13">2026-05-13</time> &middot; Updated <time datetime="2026-12-20">2026-12-20</time> &middot; Apex Marketings</p>
             <div class="lead" style="font-size:19px;line-height:1.6;margin-bottom:32px;color:#bbb;">
               Organic Instagram growth in 2026 is harder than it was in 2020 but easier than agencies will tell you. The difference: brands growing today focus on <strong>Reels reach, content collaborations, and conversion to email/SMS</strong> — not follower counts. This is what actually works, with the cadence and creative breakdown that's getting brands from 1K to 50K+ followers in 6-12 months.
             </div>

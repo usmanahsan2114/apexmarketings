@@ -1,14 +1,17 @@
 <?php
 $seo_title = "Zero to Page One in the GCC: A 2-Month B2B SEO Playbook";
 $seo_desc = 'How an exporter achieved page-1 GCC search visibility in two months using technical fixes and answer-first B2B SEO without inflating ad spend.';
+$seo_type = "article";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
 <head>
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/zero-to-page-one-gcc-2-month-b2b-seo-playbook/#article","headline":"From Zero to Page One in the GCC: The 2-Month B2B SEO Playbook (With Real Numbers)","description":"How a B2B exporter went from 0 organic visitors to 124 sessions/month and page-1 GCC rankings in two months — the answer-first SEO playbook, with real GA4 & GSC numbers.","url":"https://apexmarketings.com/blogs/zero-to-page-one-gcc-2-month-b2b-seo-playbook/","datePublished":"2026-07-15","dateModified":"2026-07-15","image":"https://apexmarketings.com/assets/img/portfolio/mockups/pakgusu-com/hero-mockup-1200x630.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Case Study","inLanguage":"en-US"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/zero-to-page-one-gcc-2-month-b2b-seo-playbook/#article","headline":"From Zero to Page One in the GCC: The 2-Month B2B SEO Playbook (With Real Numbers)","description":"How a B2B exporter went from 0 organic visitors to 124 sessions/month and page-1 GCC rankings in two months — the answer-first SEO playbook, with real GA4 & GSC numbers.","url":"https://apexmarketings.com/blogs/zero-to-page-one-gcc-2-month-b2b-seo-playbook/","datePublished":"2026-07-15","dateModified":"2026-12-20","image":"https://apexmarketings.com/assets/img/portfolio/mockups/pakgusu-com/hero-mockup-1200x630.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Case Study","inLanguage":"en-US"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Blogs","item":"https://apexmarketings.com/blogs/"},{"@type":"ListItem","position":3,"name":"From Zero to Page One in the GCC: The 2-Month B2B SEO Playbook","item":"https://apexmarketings.com/blogs/zero-to-page-one-gcc-2-month-b2b-seo-playbook/"}]}</script>
+  <meta property="article:published_time" content="2026-07-15T09:00:00+05:00">
+  <meta property="article:modified_time" content="2026-12-20T09:00:00+05:00">
 </head>
 <body>
   <div class="cs-preloader cs-center">
@@ -32,6 +35,7 @@ $seo_desc = 'How an exporter achieved page-1 GCC search visibility in two months
       <div class="row">
         <div class="col-lg-10 offset-lg-1">
           <article style="font-size:16px;line-height:1.7;color:#ddd;">
+            <p style="font-size:13px;color:#999;margin-bottom:10px;">Published <time datetime="2026-07-15">2026-07-15</time> &middot; Updated <time datetime="2026-12-20">2026-12-20</time> &middot; Apex Marketings</p>
             <div class="lead" style="font-size:19px;line-height:1.6;margin-bottom:32px;color:#bbb;">
               0 &rarr; 124 organic sessions/mo &middot; page 1 for a dozen+ GCC queries &middot; cited by ChatGPT, Bing Copilot &amp; Gemini &middot; in 2 months. <em>Published 15 July 2026.</em>
             </div>

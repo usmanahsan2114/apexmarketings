@@ -1,15 +1,18 @@
 <?php
 $seo_title = 'How to Build a High-Converting Landing Page for Paid Ads';
 $seo_desc = "2026 playbook for landing pages that convert paid traffic: headlines, hero sections, CTAs, social proof, mobile UX, and A/B testing patterns that work.";
+$seo_type = "article";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
 <head>
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/high-converting-landing-page-paid-campaigns/#article","headline":"How to Build a High-Converting Landing Page for Paid Campaigns in 2026","description":"Real playbook for landing pages that convert paid traffic in 2026. Headlines, hero sections, CTAs, social proof, mobile design, and A/B testing patterns that work.","url":"https://apexmarketings.com/blogs/high-converting-landing-page-paid-campaigns/","datePublished":"2026-05-13","dateModified":"2026-05-13","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"CRO","inLanguage":"en-US"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/high-converting-landing-page-paid-campaigns/#article","headline":"How to Build a High-Converting Landing Page for Paid Campaigns in 2026","description":"Real playbook for landing pages that convert paid traffic in 2026. Headlines, hero sections, CTAs, social proof, mobile design, and A/B testing patterns that work.","url":"https://apexmarketings.com/blogs/high-converting-landing-page-paid-campaigns/","datePublished":"2026-05-13","dateModified":"2026-12-20","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"CRO","inLanguage":"en-US"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Blogs","item":"https://apexmarketings.com/blogs/"},{"@type":"ListItem","position":3,"name":"High Converting Landing Page Paid Campaigns","item":"https://apexmarketings.com/blogs/high-converting-landing-page-paid-campaigns/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need a different landing page for each ad campaign?","acceptedAnswer":{"@type":"Answer","text":"Yes for budgets above USD 2K/month. Below that, one well-crafted page per offer is fine. Message-match between ad headline and landing-page headline lifts conversion 20-40% \u2014 that's most of the benefit."}},{"@type":"Question","name":"Should I use a popup exit-intent offer?","acceptedAnswer":{"@type":"Answer","text":"Cautiously. Exit-intent popups can recover 5-10% of abandoning visitors but annoy 100% of them. Test for 2 weeks; keep if it's a net positive for revenue."}},{"@type":"Question","name":"How long should a landing page be?","acceptedAnswer":{"@type":"Answer","text":"Length should match buyer-consideration depth. Low-commitment ($20 ebook) = short page. High-commitment (USD 5K service) = long page with substantial content + social proof + FAQs. Don't impose a length; serve the buyer's information needs."}},{"@type":"Question","name":"What tool should I build landing pages in?","acceptedAnswer":{"@type":"Answer","text":"For non-developers: Webflow, Framer, or Unbounce. For Shopify stores: GemPages or Shogun. For full-control: custom-built. Whatever tool \u2014 speed + mobile experience matters more than the tool itself."}}]}</script>
+  <meta property="article:published_time" content="2026-05-13T09:00:00+05:00">
+  <meta property="article:modified_time" content="2026-12-20T09:00:00+05:00">
 </head>
 <body>
   <div class="cs-preloader cs-center">
@@ -33,6 +36,7 @@ $seo_desc = "2026 playbook for landing pages that convert paid traffic: headline
       <div class="row">
         <div class="col-lg-10 offset-lg-1">
           <article style="font-size:16px;line-height:1.7;color:#ddd;">
+            <p style="font-size:13px;color:#999;margin-bottom:10px;">Published <time datetime="2026-05-13">2026-05-13</time> &middot; Updated <time datetime="2026-12-20">2026-12-20</time> &middot; Apex Marketings</p>
             <div class="lead" style="font-size:19px;line-height:1.6;margin-bottom:32px;color:#bbb;">
               Most paid-ad campaigns fail because the landing page is wrong, not because the ad is wrong. A USD 2 CPC sent to a 1% converting landing page is USD 200 CPA. The same traffic at 5% conversion is USD 40 CPA — a 5x difference from one variable. This guide is the actual landing-page anatomy we ship for paid campaigns, with no fluff.
             </div>

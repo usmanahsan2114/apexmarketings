@@ -1,15 +1,18 @@
 <?php
 $seo_title = "How to Generate Qualified Leads for a Service Business in 2026";
 $seo_desc = "Real playbook for service businesses (lawyers, agencies, contractors, consultants) to generate qualified leads in 2026.";
+$seo_type = "article";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
 <head>
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/how-to-generate-qualified-leads-service-business-2026/#article","headline":"How to Generate Qualified Leads for a Service Business in 2026","description":"Real playbook for service businesses (lawyers, agencies, contractors, consultants) to generate qualified leads in 2026. Sources, CAC benchmarks, and conversion strategies.","url":"https://apexmarketings.com/blogs/how-to-generate-qualified-leads-service-business-2026/","datePublished":"2026-05-13","dateModified":"2026-05-13","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Lead Generation","inLanguage":"en-US"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/how-to-generate-qualified-leads-service-business-2026/#article","headline":"How to Generate Qualified Leads for a Service Business in 2026","description":"Real playbook for service businesses (lawyers, agencies, contractors, consultants) to generate qualified leads in 2026. Sources, CAC benchmarks, and conversion strategies.","url":"https://apexmarketings.com/blogs/how-to-generate-qualified-leads-service-business-2026/","datePublished":"2026-05-13","dateModified":"2026-12-20","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Lead Generation","inLanguage":"en-US"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Blogs","item":"https://apexmarketings.com/blogs/"},{"@type":"ListItem","position":3,"name":"How To Generate Qualified Leads Service Business 2026","item":"https://apexmarketings.com/blogs/how-to-generate-qualified-leads-service-business-2026/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How fast can I expect qualified leads?","acceptedAnswer":{"@type":"Answer","text":"Paid ads: 1-3 weeks. SEO: 4-9 months. LinkedIn outreach: 2-4 weeks. Referrals: depends on your existing customer base (immediate if you have happy customers)."}},{"@type":"Question","name":"What's a reasonable cost-per-lead?","acceptedAnswer":{"@type":"Answer","text":"Depends entirely on your LTV. CPL should be 5-15% of LTV. So USD 5K LTV = USD 250-750 CPL is reasonable. USD 50K LTV = USD 2,500-7,500 CPL is reasonable."}},{"@type":"Question","name":"Are quiz funnels and chatbots still effective?","acceptedAnswer":{"@type":"Answer","text":"Chatbots: yes, for booking. Quiz funnels: works in some B2C niches (insurance, mortgages, weight loss); rarely outperforms a simple form for B2B services."}},{"@type":"Question","name":"Can I run lead-gen without an agency?","acceptedAnswer":{"@type":"Answer","text":"Yes if you have time to learn the platforms. Expect a 3-6 month learning curve before you're competitive with experienced operators. Most agencies pay for themselves by reducing your CAC 20-40% versus DIY."}}]}</script>
+  <meta property="article:published_time" content="2026-05-13T09:00:00+05:00">
+  <meta property="article:modified_time" content="2026-12-20T09:00:00+05:00">
 </head>
 <body>
   <div class="cs-preloader cs-center">
@@ -33,6 +36,7 @@ $seo_desc = "Real playbook for service businesses (lawyers, agencies, contractor
       <div class="row">
         <div class="col-lg-10 offset-lg-1">
           <article style="font-size:16px;line-height:1.7;color:#ddd;">
+            <p style="font-size:13px;color:#999;margin-bottom:10px;">Published <time datetime="2026-05-13">2026-05-13</time> &middot; Updated <time datetime="2026-12-20">2026-12-20</time> &middot; Apex Marketings</p>
             <div class="lead" style="font-size:19px;line-height:1.6;margin-bottom:32px;color:#bbb;">
               Service businesses live and die by qualified leads. Not raw form fills — qualified leads, the kind where the prospect has budget, timeline, and decision authority. In 2026, the channels that produce qualified service-business leads consistently are: Google Search ads on long-tail queries, SEO around buyer-intent keywords, LinkedIn outreach (B2B), and referral programs. This guide covers each in detail with real CAC benchmarks.
             </div>

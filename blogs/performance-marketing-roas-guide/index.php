@@ -1,14 +1,17 @@
 <?php
 $seo_title = "Performance Marketing & ROAS: Measure What Matters";
 $seo_desc = "ROAS explained with worked examples: breakeven ROAS from your margin, why platform-reported numbers overstate, and a monthly budget-reallocation routine.";
+$seo_type = "article";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
 <head>
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/performance-marketing-roas-guide/#article","headline":"Performance Marketing and ROAS: Measuring What Actually Matters","description":"ROAS explained with worked examples: breakeven ROAS from your margin, why platform-reported numbers overstate, and a monthly budget-reallocation routine.","url":"https://apexmarketings.com/blogs/performance-marketing-roas-guide/","datePublished":"2026-06-12","dateModified":"2026-06-12","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Performance Marketing","inLanguage":"en-US"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/performance-marketing-roas-guide/#article","headline":"Performance Marketing and ROAS: Measuring What Actually Matters","description":"ROAS explained with worked examples: breakeven ROAS from your margin, why platform-reported numbers overstate, and a monthly budget-reallocation routine.","url":"https://apexmarketings.com/blogs/performance-marketing-roas-guide/","datePublished":"2026-06-12","dateModified":"2026-12-20","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Performance Marketing","inLanguage":"en-US"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Blogs","item":"https://apexmarketings.com/blogs/"},{"@type":"ListItem","position":3,"name":"Performance Marketing ROAS Guide","item":"https://apexmarketings.com/blogs/performance-marketing-roas-guide/"}]}</script>
+  <meta property="article:published_time" content="2026-06-12T09:00:00+05:00">
+  <meta property="article:modified_time" content="2026-12-20T09:00:00+05:00">
 </head>
 <body>
   <div class="cs-preloader cs-center">
@@ -32,6 +35,7 @@ $seo_desc = "ROAS explained with worked examples: breakeven ROAS from your margi
       <div class="row">
         <div class="col-lg-10 offset-lg-1">
           <article style="font-size:16px;line-height:1.7;color:#ddd;">
+            <p style="font-size:13px;color:#999;margin-bottom:10px;">Published <time datetime="2026-06-12">2026-06-12</time> &middot; Updated <time datetime="2026-12-20">2026-12-20</time> &middot; Apex Marketings</p>
             <div class="lead" style="font-size:19px;line-height:1.6;margin-bottom:32px;color:#bbb;">
               ROAS is the most quoted and most misused number in paid advertising. Quoted, because it sounds like profit. Misused, because platform-reported ROAS systematically flatters itself, and because a "good" ROAS depends entirely on your margins — a number nobody's dashboard knows. Here's how to use ROAS properly, with all math as worked hypothetical examples you should redo with your own numbers.
             </div>

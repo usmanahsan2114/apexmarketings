@@ -21,7 +21,7 @@ $seo_type = "article";
         "url": "https://apexmarketings.com/blogs/generative-engine-optimization-geo-aeo-playbook-2026/",
         "mainEntityOfPage": "https://apexmarketings.com/blogs/generative-engine-optimization-geo-aeo-playbook-2026/",
         "datePublished": "2026-10-29T10:00:00+05:00",
-        "dateModified": "2026-10-29T10:00:00+05:00",
+        "dateModified":"2026-12-20",
         "image": {
           "@type": "ImageObject",
           "url": "https://apexmarketings.com/assets/img/blog/generative-engine-optimization-geo-aeo-playbook-2026.webp",
@@ -94,6 +94,8 @@ $seo_type = "article";
     ]
   }
   </script>
+  <meta property="article:published_time" content="2026-06-15T09:00:00+05:00">
+  <meta property="article:modified_time" content="2026-12-20T09:00:00+05:00">
 </head>
 <body>
   <div class="cs-preloader cs-center">
@@ -135,7 +137,7 @@ $seo_type = "article";
               </div>
             </div>
 
-            <p style="font-size:13px;color:#999;margin-bottom:32px;">Published 2026-10-29 by Apex Marketings &middot; Search &amp; Answer Engine Optimization (AEO)</p>
+            <p style="font-size:13px;color:#999;margin-bottom:32px;">Published <time datetime="2026-10-29">2026-10-29</time> by Apex Marketings &middot; Search &amp; Answer Engine Optimization (AEO)</p>
             <style>
               article a {color:rgb(20,120,190);text-decoration:underline;}
               article h2 {margin-top:48px; color: #fff;}

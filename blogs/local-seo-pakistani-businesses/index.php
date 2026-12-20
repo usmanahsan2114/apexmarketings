@@ -1,15 +1,18 @@
 <?php
 $seo_title = "Local SEO for Pakistani Businesses: A Practical 2026 Guide";
 $seo_desc = "Practical 2026 local SEO playbook for Pakistani businesses: Google Business Profile, citations, reviews, schema markup, and ranking in 'near me' searches.";
+$seo_type = "article";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
 <head>
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/local-seo-pakistani-businesses/#article","headline":"Local SEO for Pakistani Businesses: A Practical 2026 Guide","description":"Practical local SEO playbook for Pakistani businesses in 2026: Google Business Profile, local citations, reviews, schema markup, and ranking in 'near me' searches.","url":"https://apexmarketings.com/blogs/local-seo-pakistani-businesses/","datePublished":"2026-05-13","dateModified":"2026-05-13","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Local SEO","inLanguage":"en-US"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/local-seo-pakistani-businesses/#article","headline":"Local SEO for Pakistani Businesses: A Practical 2026 Guide","description":"Practical local SEO playbook for Pakistani businesses in 2026: Google Business Profile, local citations, reviews, schema markup, and ranking in 'near me' searches.","url":"https://apexmarketings.com/blogs/local-seo-pakistani-businesses/","datePublished":"2026-05-13","dateModified":"2026-12-20","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Local SEO","inLanguage":"en-US"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Blogs","item":"https://apexmarketings.com/blogs/"},{"@type":"ListItem","position":3,"name":"Local Seo Pakistani Businesses","item":"https://apexmarketings.com/blogs/local-seo-pakistani-businesses/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does local SEO cost in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"DIY-able if you have time. Agency-run: PKR 30K-150K / month (USD 110-540). The single highest-ROI marketing spend in Pakistan in 2026 if your business serves a local geography."}},{"@type":"Question","name":"Can I do this without an agency?","acceptedAnswer":{"@type":"Answer","text":"Yes for Steps 1-3 (GBP, citations, reviews). Steps 4-5 (schema, links) usually need technical help. Most Pakistani businesses get Step 1-3 done themselves and hire help for the rest."}},{"@type":"Question","name":"How long until I rank?","acceptedAnswer":{"@type":"Answer","text":"First local-pack appearance: 30-60 days after Steps 1-3. Sustained ranking: 4-6 months. Domination of your niche: 6-12 months. Pakistan's low local-SEO competition means this is faster than US/UK markets."}},{"@type":"Question","name":"What if I serve all of Pakistan, not one city?","acceptedAnswer":{"@type":"Answer","text":"Create separate landing pages per major city you serve (Karachi, Lahore, Islamabad, Rawalpindi) and run local SEO for each. Some businesses also list multiple service-area markers on their GBP."}}]}</script>
+  <meta property="article:published_time" content="2026-05-13T09:00:00+05:00">
+  <meta property="article:modified_time" content="2026-12-20T09:00:00+05:00">
 </head>
 <body>
   <div class="cs-preloader cs-center">
@@ -33,6 +36,7 @@ $seo_desc = "Practical 2026 local SEO playbook for Pakistani businesses: Google 
       <div class="row">
         <div class="col-lg-10 offset-lg-1">
           <article style="font-size:16px;line-height:1.7;color:#ddd;">
+            <p style="font-size:13px;color:#999;margin-bottom:10px;">Published <time datetime="2026-05-13">2026-05-13</time> &middot; Updated <time datetime="2026-12-20">2026-12-20</time> &middot; Apex Marketings</p>
             <div class="lead" style="font-size:19px;line-height:1.6;margin-bottom:32px;color:#bbb;">
               Local SEO in Pakistan is wildly under-competed in 2026. Most Pakistani businesses still rely on word-of-mouth and Facebook posts. The handful of businesses that properly set up Google Business Profile, gather reviews, and target 'near me' searches dominate their categories in months — not years. This guide is the exact playbook we run for local Pakistani clients.
             </div>

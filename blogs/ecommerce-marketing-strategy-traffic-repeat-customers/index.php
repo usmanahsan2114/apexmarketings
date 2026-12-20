@@ -1,15 +1,18 @@
 <?php
 $seo_title = 'E-Commerce Marketing Strategy: First Visit to Repeat Customer';
 $seo_desc = "Real e-commerce marketing playbook for 2026: traffic acquisition, conversion optimization, retention loops, and the channels that deliver 3-5x ROAS.";
+$seo_type = "article";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
 <head>
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/ecommerce-marketing-strategy-traffic-repeat-customers/#article","headline":"E-Commerce Marketing Strategy: From First Visit to Repeat Customer","description":"Real e-commerce marketing playbook for 2026: traffic acquisition, conversion optimization, retention loops, and the channels that deliver 3-5x ROAS.","url":"https://apexmarketings.com/blogs/ecommerce-marketing-strategy-traffic-repeat-customers/","datePublished":"2026-05-13","dateModified":"2026-05-13","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"E-Commerce","inLanguage":"en-US"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/ecommerce-marketing-strategy-traffic-repeat-customers/#article","headline":"E-Commerce Marketing Strategy: From First Visit to Repeat Customer","description":"Real e-commerce marketing playbook for 2026: traffic acquisition, conversion optimization, retention loops, and the channels that deliver 3-5x ROAS.","url":"https://apexmarketings.com/blogs/ecommerce-marketing-strategy-traffic-repeat-customers/","datePublished":"2026-05-13","dateModified":"2026-12-20","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"E-Commerce","inLanguage":"en-US"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Blogs","item":"https://apexmarketings.com/blogs/"},{"@type":"ListItem","position":3,"name":"Ecommerce Marketing Strategy Traffic Repeat Customers","item":"https://apexmarketings.com/blogs/ecommerce-marketing-strategy-traffic-repeat-customers/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long before I see ROAS?","acceptedAnswer":{"@type":"Answer","text":"First week: data. Week 2-4: optimization. Month 2-3: optimized ROAS visible. Brands seeing 3x+ ROAS in week one are usually testing at small scale and won't sustain that at higher spend."}},{"@type":"Question","name":"What if I sell a high-AOV product (USD 500+)?","acceptedAnswer":{"@type":"Answer","text":"Different playbook. Google Search + LinkedIn Ads + retargeting + email nurture replaces Meta Ads as primary acquisition. Conversion windows are longer (14-90 days), so measurement matters more."}},{"@type":"Question","name":"Is TikTok worth it for non-fashion brands?","acceptedAnswer":{"@type":"Answer","text":"Sometimes. Test with USD 500-1,500/month for 60 days. If you can't hit 2x ROAS in 60 days, double down on Meta + Google instead."}},{"@type":"Question","name":"How do I deal with rising CPMs?","acceptedAnswer":{"@type":"Answer","text":"Better creative (most ROAS difference comes from ad creative quality, not targeting), better landing pages, and rebalance toward retention loops. CPMs have risen 25-40% YoY in 2026 \u2014 if you can't make ads work, your funnel is the problem."}}]}</script>
+  <meta property="article:published_time" content="2026-05-13T09:00:00+05:00">
+  <meta property="article:modified_time" content="2026-12-20T09:00:00+05:00">
 </head>
 <body>
   <div class="cs-preloader cs-center">
@@ -33,6 +36,7 @@ $seo_desc = "Real e-commerce marketing playbook for 2026: traffic acquisition, c
       <div class="row">
         <div class="col-lg-10 offset-lg-1">
           <article style="font-size:16px;line-height:1.7;color:#ddd;">
+            <p style="font-size:13px;color:#999;margin-bottom:10px;">Published <time datetime="2026-05-13">2026-05-13</time> &middot; Updated <time datetime="2026-12-20">2026-12-20</time> &middot; Apex Marketings</p>
             <div class="lead" style="font-size:19px;line-height:1.6;margin-bottom:32px;color:#bbb;">
               E-commerce marketing in 2026 is no longer just running Meta Ads. The brands winning are the ones with <strong>three working loops</strong>: a paid acquisition engine (Meta + Google), a retention loop (email + SMS), and a content loop (SEO + organic social). This guide covers each loop in detail with real benchmarks.
             </div>

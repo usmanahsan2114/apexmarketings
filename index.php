@@ -197,8 +197,7 @@
             </span>
             <div class="cs-iconbox_in">
               <h3 class="cs-iconbox_title">Brand Identity & Design </h3>
-              <div class="cs-iconbox_subtitle">Starting from <b>$1,500 / PKR 420,000</b>
-              </div>
+              <div class="cs-iconbox_subtitle">Starting from <b>$1,500</b> · localized by country</div>
             </div>
           </a>
         </div>
@@ -218,7 +217,7 @@
             </span>
             <div class="cs-iconbox_in">
               <h3 class="cs-iconbox_title"> Web Design & Development </h3>
-              <div class="cs-iconbox_subtitle">Starting from <b>$800 / PKR 220,000</b></div>
+              <div class="cs-iconbox_subtitle">Starting from <b>$800</b> · localized by country</div>
             </div>
           </a>
         </div>
@@ -238,7 +237,7 @@
             </span>
             <div class="cs-iconbox_in">
               <h3 class="cs-iconbox_title">Digital Marketing & Growth </h3>
-              <div class="cs-iconbox_subtitle">Starting from <b>$600/mo / PKR 170,000</b></div>
+              <div class="cs-iconbox_subtitle">Starting from <b>$600/mo</b> · localized by country</div>
             </div>
           </a>
         </div>
@@ -258,7 +257,7 @@
             </span>
             <div class="cs-iconbox_in">
               <h3 class="cs-iconbox_title">E-Commerce Strategy & Management</h3>
-              <div class="cs-iconbox_subtitle">Starting from <b>$2,500/mo / PKR 700,000</b></div>
+              <div class="cs-iconbox_subtitle">Starting from <b>$2,500/mo</b> · localized by country</div>
             </div>
           </a>
         </div>

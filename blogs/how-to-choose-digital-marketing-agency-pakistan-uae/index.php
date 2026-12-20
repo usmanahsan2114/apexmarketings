@@ -1,15 +1,18 @@
 <?php
 $seo_title = 'How to Choose a Digital Marketing Agency in Pakistan & UAE';
 $seo_desc = "2026 guide to hiring a marketing agency in Pakistan and UAE: realistic PKR, AED & USD pricing, contract red flags, and 7 questions every buyer must ask.";
+$seo_type = "article";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
 <head>
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/how-to-choose-digital-marketing-agency-pakistan-uae/#article","headline":"How to Choose a Digital Marketing Agency in Pakistan & UAE: 2026 Vetting Guide, Pricing & Red Flags","description":"Vetting guide for hiring a marketing agency in Pakistan and UAE: realistic 2026 pricing in PKR, AED & USD, contract red flags, and 7 questions every buyer must ask.","url":"https://apexmarketings.com/blogs/how-to-choose-digital-marketing-agency-pakistan-uae/","datePublished":"2026-09-15","dateModified":"2026-09-15","image":"https://apexmarketings.com/assets/img/blog/how-to-choose-digital-marketing-agency.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings Advisory Team"},"articleSection":"Buyer Guide","inLanguage":"en-US"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/how-to-choose-digital-marketing-agency-pakistan-uae/#article","headline":"How to Choose a Digital Marketing Agency in Pakistan & UAE: 2026 Vetting Guide, Pricing & Red Flags","description":"Vetting guide for hiring a marketing agency in Pakistan and UAE: realistic 2026 pricing in PKR, AED & USD, contract red flags, and 7 questions every buyer must ask.","url":"https://apexmarketings.com/blogs/how-to-choose-digital-marketing-agency-pakistan-uae/","datePublished":"2026-09-15","dateModified":"2026-12-20","image":"https://apexmarketings.com/assets/img/blog/how-to-choose-digital-marketing-agency.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings Advisory Team"},"articleSection":"Buyer Guide","inLanguage":"en-US"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Blogs","item":"https://apexmarketings.com/blogs/"},{"@type":"ListItem","position":3,"name":"Agency Vetting Guide Pakistan & UAE","item":"https://apexmarketings.com/blogs/how-to-choose-digital-marketing-agency-pakistan-uae/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does a reputable digital marketing agency cost in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"In Pakistan, legitimate professional marketing agencies charge between PKR 150,000 to PKR 500,000 per month (approx. $500 to $1,800 USD) for comprehensive management covering SEO, Meta Ads, and content. Micro-freelancers charging under PKR 50,000/month almost always rely on automated generic posting without dedicated strategy or technical tracking."}},{"@type":"Question","name":"How do UAE agency fees compare to Pakistani agencies?","acceptedAnswer":{"@type":"Answer","text":"Agencies physically based in Dubai or Abu Dhabi typically charge retainers of AED 8,000 to AED 25,000 per month ($2,200 to $6,800 USD) to offset local overhead. Pakistani agencies with GCC operating hubs (like Apex Marketings) provide identical or superior technical execution at 50% to 70% lower management fees with dedicated bilingual English/Urdu/Arabic account management."}},{"@type":"Question","name":"What is the biggest red flag when hiring a marketing agency?","acceptedAnswer":{"@type":"Answer","text":"The most critical red flag is an agency refusing to run ad spend directly through an ad account you own, or blending ad spend and management fees into a single invoice. You should always own your Google Ads, Meta Ads Manager, and Google Analytics accounts 100%."}}]}</script>
+  <meta property="article:published_time" content="2026-09-15T09:00:00+05:00">
+  <meta property="article:modified_time" content="2026-12-20T09:00:00+05:00">
 </head>
 <body>
   <div class="cs-preloader cs-center">
@@ -38,6 +41,7 @@ $seo_desc = "2026 guide to hiring a marketing agency in Pakistan and UAE: realis
           </div>
 
           <article style="font-size:16px;line-height:1.7;color:#ddd;">
+            <p style="font-size:13px;color:#999;margin-bottom:10px;">Published <time datetime="2026-09-15">2026-09-15</time> &middot; Updated <time datetime="2026-12-20">2026-12-20</time> &middot; Apex Marketings</p>
             <!-- AEO Direct Answer Summary Box -->
             <div style="background:#1a1a1a;border-left:4px solid #e6ad02;padding:26px;border-radius:0 10px 10px 0;margin-bottom:40px;">
               <h2 style="margin-top:0;font-size:20px;color:#fff;margin-bottom:10px;">Executive Checklist: Vetting an Agency in Pakistan & UAE</h2>

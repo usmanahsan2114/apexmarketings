@@ -1,14 +1,17 @@
 <?php
 $seo_title = "Instagram Ads vs TikTok Ads: Who Wins Your Budget?";
 $seo_desc = "A decision framework for Instagram Ads vs TikTok Ads: audience fit, creative demands, funnel roles, production reality, and how to run a fair test between them.";
+$seo_type = "article";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
 <head>
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/instagram-ads-vs-tiktok-ads/#article","headline":"Instagram Ads vs TikTok Ads: Where Should Your Budget Go?","description":"A decision framework for Instagram Ads vs TikTok Ads: audience fit, creative demands, funnel roles, production reality, and how to run a fair test between them.","url":"https://apexmarketings.com/blogs/instagram-ads-vs-tiktok-ads/","datePublished":"2026-06-12","dateModified":"2026-06-12","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Paid Advertising","inLanguage":"en-US"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/instagram-ads-vs-tiktok-ads/#article","headline":"Instagram Ads vs TikTok Ads: Where Should Your Budget Go?","description":"A decision framework for Instagram Ads vs TikTok Ads: audience fit, creative demands, funnel roles, production reality, and how to run a fair test between them.","url":"https://apexmarketings.com/blogs/instagram-ads-vs-tiktok-ads/","datePublished":"2026-06-12","dateModified":"2026-12-20","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Paid Advertising","inLanguage":"en-US"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Blogs","item":"https://apexmarketings.com/blogs/"},{"@type":"ListItem","position":3,"name":"Instagram Ads vs TikTok Ads","item":"https://apexmarketings.com/blogs/instagram-ads-vs-tiktok-ads/"}]}</script>
+  <meta property="article:published_time" content="2026-06-12T09:00:00+05:00">
+  <meta property="article:modified_time" content="2026-12-20T09:00:00+05:00">
 </head>
 <body>
   <div class="cs-preloader cs-center">
@@ -32,6 +35,7 @@ $seo_desc = "A decision framework for Instagram Ads vs TikTok Ads: audience fit,
       <div class="row">
         <div class="col-lg-10 offset-lg-1">
           <article style="font-size:16px;line-height:1.7;color:#ddd;">
+            <p style="font-size:13px;color:#999;margin-bottom:10px;">Published <time datetime="2026-06-12">2026-06-12</time> &middot; Updated <time datetime="2026-12-20">2026-12-20</time> &middot; Apex Marketings</p>
             <div class="lead" style="font-size:19px;line-height:1.6;margin-bottom:32px;color:#bbb;">
               The honest answer to "Instagram or TikTok?" is rarely a platform — it's a question about your buyer, your creative capacity, and your funnel. Benchmark numbers you read online won't transfer to your account anyway; what transfers is the decision framework. Here it is, the way we run it for clients.
             </div>

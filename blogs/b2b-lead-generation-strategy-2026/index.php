@@ -1,14 +1,17 @@
 <?php
 $seo_title = "B2B Lead Generation Strategy for 2026: A Playbook";
 $seo_desc = "A practical B2B lead generation playbook for 2026: define your ICP, pick channels by deal size, build an offer ladder, and measure cost per qualified lead.";
+$seo_type = "article";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
 <head>
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/b2b-lead-generation-strategy-2026/#article","headline":"B2B Lead Generation Strategy for 2026: A Practical Playbook","description":"A practical B2B lead generation playbook for 2026: define your ICP, pick channels by deal size, build an offer ladder, and measure cost per qualified lead.","url":"https://apexmarketings.com/blogs/b2b-lead-generation-strategy-2026/","datePublished":"2026-06-12","dateModified":"2026-06-12","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Lead Generation","inLanguage":"en-US"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/b2b-lead-generation-strategy-2026/#article","headline":"B2B Lead Generation Strategy for 2026: A Practical Playbook","description":"A practical B2B lead generation playbook for 2026: define your ICP, pick channels by deal size, build an offer ladder, and measure cost per qualified lead.","url":"https://apexmarketings.com/blogs/b2b-lead-generation-strategy-2026/","datePublished":"2026-06-12","dateModified":"2026-12-20","image":"https://apexmarketings.com/assets/img/home/hero_bg_2.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings"},"articleSection":"Lead Generation","inLanguage":"en-US"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Blogs","item":"https://apexmarketings.com/blogs/"},{"@type":"ListItem","position":3,"name":"B2B Lead Generation Strategy 2026","item":"https://apexmarketings.com/blogs/b2b-lead-generation-strategy-2026/"}]}</script>
+  <meta property="article:published_time" content="2026-06-12T09:00:00+05:00">
+  <meta property="article:modified_time" content="2026-12-20T09:00:00+05:00">
 </head>
 <body>
   <div class="cs-preloader cs-center">
@@ -32,6 +35,7 @@ $seo_desc = "A practical B2B lead generation playbook for 2026: define your ICP,
       <div class="row">
         <div class="col-lg-10 offset-lg-1">
           <article style="font-size:16px;line-height:1.7;color:#ddd;">
+            <p style="font-size:13px;color:#999;margin-bottom:10px;">Published <time datetime="2026-06-12">2026-06-12</time> &middot; Updated <time datetime="2026-12-20">2026-12-20</time> &middot; Apex Marketings</p>
             <div class="lead" style="font-size:19px;line-height:1.6;margin-bottom:32px;color:#bbb;">
               Most B2B "lead generation" fails before any campaign launches — because nobody defined who the lead is, what offer they'd say yes to, or what happens in the first hour after they raise a hand. This is the playbook we actually run for B2B clients: ICP first, channels chosen by deal size, an offer ladder, a landing page with one job, and follow-up speed treated as the growth lever it is.
             </div>

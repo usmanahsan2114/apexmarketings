@@ -1,15 +1,18 @@
 <?php
 $seo_title = 'B2B eCommerce Growth: Wholesale Portals & Lead Generation';
 $seo_desc = "Complete 2026 B2B eCommerce strategy: architecting gated wholesale portals, automating Request-for-Quote (RFQ) pipelines, and scaling commercial orders.";
+$seo_type = "article";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
 <head>
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/b2b-ecommerce-growth-strategy-wholesale-portals/#article","headline":"B2B eCommerce Growth Strategy: Wholesale Portals & Lead Generation in 2026","description":"Complete 2026 B2B eCommerce strategy: architecting gated wholesale portals, automating Request-for-Quote (RFQ) pipelines, and scaling commercial orders.","url":"https://apexmarketings.com/blogs/b2b-ecommerce-growth-strategy-wholesale-portals/","datePublished":"2026-09-15","dateModified":"2026-09-15","image":"https://apexmarketings.com/assets/img/blog/b2b-ecommerce-growth-strategy.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings E-Commerce Team"},"articleSection":"E-Commerce Strategy","inLanguage":"en-US"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://apexmarketings.com/blogs/b2b-ecommerce-growth-strategy-wholesale-portals/#article","headline":"B2B eCommerce Growth Strategy: Wholesale Portals & Lead Generation in 2026","description":"Complete 2026 B2B eCommerce strategy: architecting gated wholesale portals, automating Request-for-Quote (RFQ) pipelines, and scaling commercial orders.","url":"https://apexmarketings.com/blogs/b2b-ecommerce-growth-strategy-wholesale-portals/","datePublished":"2026-09-15","dateModified":"2026-12-20","image":"https://apexmarketings.com/assets/img/blog/b2b-ecommerce-growth-strategy.webp","publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"author":{"@type":"Organization","name":"Apex Marketings E-Commerce Team"},"articleSection":"E-Commerce Strategy","inLanguage":"en-US"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Blogs","item":"https://apexmarketings.com/blogs/"},{"@type":"ListItem","position":3,"name":"B2B eCommerce Growth Strategy","item":"https://apexmarketings.com/blogs/b2b-ecommerce-growth-strategy-wholesale-portals/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does B2B eCommerce differ from B2C eCommerce?","acceptedAnswer":{"@type":"Answer","text":"B2C eCommerce focuses on impulse buying, standard catalog pricing, and immediate credit card checkouts. B2B eCommerce involves multi-tier stakeholder approval workflows, customer-specific negotiated pricing, Request for Quote (RFQ) capabilities, minimum order quantities (MOQ), and Net 30/60 invoice financing."}},{"@type":"Question","name":"How do you drive organic search traffic to a B2B wholesale store?","acceptedAnswer":{"@type":"Answer","text":"B2B organic search requires optimizing for technical commercial terms: industrial part numbers, OEM cross-references, wholesale bulk keywords, specification sheet downloads, and localized distributor landing pages rather than consumer lifestyle keywords."}},{"@type":"Question","name":"What platform is best for modern B2B eCommerce?","acceptedAnswer":{"@type":"Answer","text":"For standard catalog wholesale, Shopify Plus B2B or WooCommerce with Wholesale plugins provide rapid time-to-market. For complex custom workflows with custom ERP integrations and large dynamic catalogs, a headless Next.js frontend with a Node.js/PostgreSQL backend delivers the highest performance and total operational control."}}]}</script>
+  <meta property="article:published_time" content="2026-09-15T09:00:00+05:00">
+  <meta property="article:modified_time" content="2026-12-20T09:00:00+05:00">
 </head>
 <body>
   <div class="cs-preloader cs-center">
@@ -38,6 +41,7 @@ $seo_desc = "Complete 2026 B2B eCommerce strategy: architecting gated wholesale 
           </div>
 
           <article style="font-size:16px;line-height:1.7;color:#ddd;">
+            <p style="font-size:13px;color:#999;margin-bottom:10px;">Published <time datetime="2026-09-15">2026-09-15</time> &middot; Updated <time datetime="2026-12-20">2026-12-20</time> &middot; Apex Marketings</p>
             <!-- AEO Direct Answer Summary Box -->
             <div style="background:#1a1a1a;border-left:4px solid #e6ad02;padding:26px;border-radius:0 10px 10px 0;margin-bottom:40px;">
               <h2 style="margin-top:0;font-size:20px;color:#fff;margin-bottom:10px;">Executive Summary: Scaling B2B Digital Commerce</h2>

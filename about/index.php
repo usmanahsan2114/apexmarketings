@@ -58,7 +58,7 @@
       <div class="row">
         <div class="col-xl-5 col-lg-7">
           <div class="cs-section_heading cs-style1">
-            <h3 class="cs-section_subtitle">About Apex</h3>
+            <p class="cs-section_subtitle">About Apex</p>
             <h2 class="cs-section_title"> Trusted Partner For Digital Growth </h2>
             <div class="cs-height_30 cs-height_lg_20"></div>
             <p class="cs-m0">At <a href="https://apexmarketings.com/" style="color: #e6ad02;"> Apex Marketings </a>, we help brands build measurable digital growth through SEO, paid media, social strategy, and e-commerce marketing. Our team focuses on clear planning, transparent reporting, and campaigns that connect visibility with qualified leads and revenue.</p>
@@ -217,7 +217,7 @@
   <!-- Start Icon Box -->
   <div class="container">
     <div class="cs-section_heading cs-style1 text-center">
-      <h3 class="cs-section_subtitle">Our Working</h3>
+      <p class="cs-section_subtitle">Our Working</p>
       <h2 class="cs-section_title">3 Steps We Follow</h2>
     </div>
     <div class="cs-height_90 cs-height_lg_45"></div>
@@ -364,17 +364,17 @@
         <div class="col-xl-5 col-lg-6">
           <div class="cs-image_layer cs-style1">
             <div class="cs-image_layer_in">
-              <img loading="lazy" decoding="async" width="636" height="636" src="../assets/img/about/about_img_4.jpg" alt="Usman Ahsan Pervez - Director at Apex Marketings" class="w-100 cs-radius_15">
+              <img loading="lazy" decoding="async" width="636" height="636" src="../assets/img/about/about_img_4.jpg" alt="Usman Ahsan Pervez - Co-Founder and CTO, Apex Marketings and Apex IT Solutions" class="w-100 cs-radius_15">
             </div>
           </div>
           <div class="cs-height_0 cs-height_lg_40"></div>
         </div>
         <div class="col-xl-5 offset-xl-1 col-lg-6">
           <div class="cs-section_heading cs-style1">
-            <h2 class="cs-section_title">MEET OUR DIRECTOR</h2>
+            <h2 class="cs-section_title">MEET OUR CO-FOUNDER &amp; CTO</h2>
             <div class="cs-height_30 cs-height_lg_20"></div>
             <p class="cs-m0">
-              Usman Ahsan Pervez, Director of <a href="https://apexmarketings.com/" style="color: #e6ad02;"> Apex Marketings </a>, brings expertise in project management, IT solutions, and
+              Usman Ahsan Pervez, Co-Founder &amp; CTO of <a href="https://apexmarketings.com/" style="color: #e6ad02;"> Apex Marketings </a> and Apex IT Solutions, brings expertise in project management, IT solutions, and
               digital marketing. Holding a Bachelor's in Electrical Engineering and 5+ years of experience, he has
               successfully led 20+ international projects with quality and timely delivery.
               <br><br>
@@ -406,7 +406,7 @@
       <div class="cs-slider cs-style2 cs-gap-24">
         <div class="cs-slider_heading cs-style1">
           <div class="cs-section_heading cs-style1">
-            <h3 class="cs-section_subtitle">Our Team</h3>
+            <p class="cs-section_subtitle">Our Team</p>
             <h2 class="cs-section_title">Awesome team <br>members </h2>
           </div>
           <div class="cs-slider_arrows cs-style1 cs-primary_color">
@@ -440,7 +440,7 @@
                   <div class="cs-member_overlay"></div>
                 </div>
                 <div class="cs-member_info">
-                  <h4 class="cs-member_name">Hamza Khan</h4>
+                  <h3 class="cs-member_name">Hamza Khan</h3>
                   <div class="cs-member_designation">Marketing Head</div>
                 </div>
                 <div class="cs-member_social cs-primary_color">
@@ -508,7 +508,7 @@
                   <div class="cs-member_overlay"></div>
                 </div>
                 <div class="cs-member_info">
-                  <h4 class="cs-member_name">Sohaib Aftab</h4>
+                  <h3 class="cs-member_name">Sohaib Aftab</h3>
                   <div class="cs-member_designation">Project Manager</div>
                 </div>
                 <div class="cs-member_social cs-primary_color">
@@ -532,7 +532,7 @@
                   <div class="cs-member_overlay"></div>
                 </div>
                 <div class="cs-member_info">
-                  <h4 class="cs-member_name">Ahmed Ehtesam</h4>
+                  <h3 class="cs-member_name">Ahmed Ehtesam</h3>
                   <div class="cs-member_designation">Development Head</div>
                 </div>
                 <div class="cs-member_social cs-primary_color">
@@ -549,7 +549,7 @@
                   <div class="cs-member_overlay"></div>
                 </div>
                 <div class="cs-member_info">
-                  <h4 class="cs-member_name">Salman Saeed</h4>
+                  <h3 class="cs-member_name">Salman Saeed</h3>
                   <div class="cs-member_designation">CG Generalist</div>
                 </div>
                 <div class="cs-member_social cs-primary_color">
@@ -584,7 +584,19 @@
   </style>
   <!-- End Team Section -->
   <div class="cs-height_150 cs-height_lg_80"></div>
-  <!-- Start CTA -->
+  <section class="cs-spacing" style="padding:60px 0;" data-apex-enriched="am-about-v1">
+  <div class="container">
+    <div class="row align-items-start g-4">
+      <div class="col-lg-10 offset-lg-1">
+        <p class="cs-section_subtitle" style="color:#e6ad02;text-transform:uppercase;letter-spacing:1.4px;font-weight:700;font-size:13px;margin-bottom:10px;">International &amp; GCC Reach</p>
+        <h2 class="cs-font_36 cs-white_color mb-3">Why Brands in the UAE, Saudi Arabia, Qatar, UK &amp; USA Partner With Us</h2>
+        <p style="color:#d6dde6;line-height:1.75;margin-bottom:18px;">Based in Rawalpindi (PKT, UTC+5), Apex Marketings operates in nearly complete daytime overlap with Dubai (1 hour ahead) and Riyadh/Doha/Kuwait (2 hours ahead), while covering UK and US East Coast mornings. We combine senior performance strategists, technical SEO and Answer Engine Optimization (AEO) specialists, creative designers, and tracking engineers under unified KPI accountability.</p>
+        <p style="color:#d6dde6;line-height:1.75;margin-bottom:24px;">Unlike opaque retainers that hide fees inside ad spend or vanity impressions, every engagement connects campaign clicks directly to CRM leads, qualified pipeline, cost per acquisition (CPA), and revenue return. Flexible multi-currency billing in USD, AED, SAR, GBP, and PKR lets international teams scale cleanly. Explore our <a href="../pricing/" style="color:#e6ad02;text-decoration:underline;">published pricing</a> or <a href="../quote/" style="color:#e6ad02;text-decoration:underline;">request a free growth quote</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Start CTA -->
   <section>
     <div class="container">
       <div class="cs-cta cs-style1 cs-bg text-center cs-shape_wrap_1 cs-position_1"

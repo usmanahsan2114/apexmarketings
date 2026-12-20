@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "Meta Ads Management (Facebook + Instagram) | Apex Marketings";
 $seo_desc = "Facebook and Instagram ad campaigns with real creative testing and pixel-accurate tracking. From USD 600/month + ad spend. Pakistan, USA, UK, UAE.";
 ?>

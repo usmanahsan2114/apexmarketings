@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "Our Process | Apex Marketings — How Marketing Engagements Work";
 $seo_desc = "How Apex Marketings runs a digital marketing engagement: 4 stages from Discovery to Optimization, with deliverables, timelines, and what we ask of you.";
 ?>
@@ -8,7 +8,7 @@ $seo_desc = "How Apex Marketings runs a digital marketing engagement: 4 stages f
   <meta charset="utf-8">
   <?php include_once('../include/head1.php'); ?>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Process","item":"https://apexmarketings.com/process/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can we skip Discovery?","acceptedAnswer":{"@type":"Answer","text":"Only for very small projects (under USD 1,500). For everything else, skipping Discovery is the #1 reason marketing engagements fail."}},{"@type":"Question","name":"What if we need to change scope mid-engagement?","acceptedAnswer":{"@type":"Answer","text":"Change Order: documented impact, new timeline, new budget, your approval. Most engagements have 1-3 Change Orders; that's normal."}},{"@type":"Question","name":"How do you handle disagreements?","acceptedAnswer":{"@type":"Answer","text":"We surface disagreement explicitly with 2-3 paths forward and our recommendation. If unresolved, the engagement contract includes a step-up procedure."}},{"@type":"Question","name":"Can we visit your office?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our Rawalpindi office welcomes client visits. Most Pakistani clients visit during kickoff. International clients usually meet via video."}},{"@type":"Question","name":"What happens at the end of the engagement?","acceptedAnswer":{"@type":"Answer","text":"Handover documentation, account credential transfer (your accounts stay yours), 30-day support window. Many clients renew; that's fine. Some take it in-house; that's also fine \u2014 we don't hold you hostage."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can we skip Discovery?","acceptedAnswer":{"@type":"Answer","text":"Only for very small projects (under USD 1,500). For everything else, skipping Discovery is the #1 reason marketing engagements fail."}},{"@type":"Question","name":"What if we need to change scope mid-engagement?","acceptedAnswer":{"@type":"Answer","text":"Change Order: documented impact, new timeline, new budget, your approval. Most engagements have 1-3 Change Orders; that's normal."}},{"@type":"Question","name":"How do you handle disagreements?","acceptedAnswer":{"@type":"Answer","text":"We surface disagreement explicitly with 2-3 paths forward and our recommendation. If unresolved, the engagement contract includes a step-up procedure."}},{"@type":"Question","name":"Can we visit your office?","acceptedAnswer":{"@type":"Answer","text":"Our team works fully remotely, so we don't host visits at the office. We come to you instead: Rawalpindi and Islamabad clients can have an in-person kickoff at their own office, and everyone else meets us on video."}},{"@type":"Question","name":"What happens at the end of the engagement?","acceptedAnswer":{"@type":"Answer","text":"Handover documentation, account credential transfer (your accounts stay yours), 30-day support window. Many clients renew; that's fine. Some take it in-house; that's also fine \u2014 we don't hold you hostage."}}]}</script>
 </head>
 <body>
   <div class="cs-preloader cs-center">
@@ -60,7 +60,7 @@ $seo_desc = "How Apex Marketings runs a digital marketing engagement: 4 stages f
               <h3 class="cs-font_24 mt-4 mb-2">Can we skip Discovery?</h3><p>Only for very small projects (under USD 1,500). For everything else, skipping Discovery is the #1 reason marketing engagements fail.</p>
               <h3 class="cs-font_24 mt-4 mb-2">What if we need to change scope mid-engagement?</h3><p>Change Order: documented impact, new timeline, new budget, your approval. Most engagements have 1-3 Change Orders; that's normal.</p>
               <h3 class="cs-font_24 mt-4 mb-2">How do you handle disagreements?</h3><p>We surface disagreement explicitly with 2-3 paths forward and our recommendation. If unresolved, the engagement contract includes a step-up procedure.</p>
-              <h3 class="cs-font_24 mt-4 mb-2">Can we visit your office?</h3><p>Yes. Our Rawalpindi office welcomes client visits. Most Pakistani clients visit during kickoff. International clients usually meet via video.</p>
+              <h3 class="cs-font_24 mt-4 mb-2">Can we visit your office?</h3><p>Our team works fully remotely, so we don't host visits at the office. We come to you instead: Rawalpindi and Islamabad clients can have an in-person kickoff at their own office, and everyone else meets us on video.</p>
               <h3 class="cs-font_24 mt-4 mb-2">What happens at the end of the engagement?</h3><p>Handover documentation, account credential transfer (your accounts stay yours), 30-day support window. Many clients renew; that's fine. Some take it in-house; that's also fine — we don't hold you hostage.</p>
             <div style="margin-top:60px;padding-top:30px;border-top:1px solid #eee;">
               <p><strong>Ready to talk?</strong> <a href="../contact/">Book a free 30-minute consultation</a> with Apex Marketings, or <a href="../quote/">request a project quote</a>.</p>
@@ -77,37 +77,37 @@ $seo_desc = "How Apex Marketings runs a digital marketing engagement: 4 stages f
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Transparent rates</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../trust/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Trust & Security</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Trust & Security</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">NDAs and data handling</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Start the discovery conversation</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../team/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Team</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Team</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Meet the people who run engagements</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">What we offer</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../case-studies/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Real engagements</p>
           </a>
         </div>

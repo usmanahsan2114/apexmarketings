@@ -1,6 +1,6 @@
-﻿<?php
+<?php
 $seo_title = "PPC Management Services — Google & Meta Ads";
-$seo_desc = "One strategist managing Google Ads and Meta Ads together with shared budget logic. Management from USD 600/month per platform + your ad spend. Pakistan, USA, UK, UAE.";
+$seo_desc = 'Unified Google Ads and Meta Ads management from USD 600/month with shared attribution and GCC, US, UK, and Pakistan campaign optimization.';
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">

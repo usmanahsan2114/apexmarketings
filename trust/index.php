@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "Trust & Security | Apex Marketings — NDAs, Data, Compliance";
 $seo_desc = "How Apex Marketings handles NDAs, data privacy, account access, advertising compliance (GDPR, HIPAA, healthcare ad rules), and operational security.";
 ?>
@@ -75,37 +75,37 @@ $seo_desc = "How Apex Marketings handles NDAs, data privacy, account access, adv
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../process/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Our Process</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Our Process</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">How engagements run</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Transparent rates</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../privacy-policy/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Privacy Policy</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Privacy Policy</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Personal data handling</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../team/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Team</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Team</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Who you'll work with</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free 30-min call</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../contact/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Speak with our team</p>
           </a>
         </div>

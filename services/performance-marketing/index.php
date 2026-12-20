@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="no-js" lang="en">
 
 <head>
@@ -55,7 +55,7 @@
   <!-- Start Icon Box -->
   <div class="container">
     <div class="cs-section_heading cs-style1 text-center">
-      <h3 class="cs-section_subtitle">Performance Marketing</h3>
+      <p class="cs-section_subtitle">Performance Marketing</p>
       <h2 class="cs-section_title">Steps We Follow</h2>
     </div>
     <div class="cs-height_90 cs-height_lg_45"></div>
@@ -356,7 +356,7 @@
   <section>
     <div class="container">
       <div class="cs-section_heading cs-style1 text-center">
-        <h3 class="cs-section_subtitle">Performance Marketing in Pakistan</h3>
+        <p class="cs-section_subtitle">Performance Marketing in Pakistan</p>
         <h2 class="cs-section_title">A Rawalpindi-Based Team Running Performance Campaigns for Pakistani Brands</h2>
       </div>
       <div class="cs-height_30 cs-height_lg_20"></div>
@@ -423,7 +423,7 @@
   <section>
     <div class="container">
       <div class="cs-section_heading cs-style1 text-center">
-        <h3 class="cs-section_subtitle">Performance Marketing Solutions</h3>
+        <p class="cs-section_subtitle">Performance Marketing Solutions</p>
         <h2 class="cs-section_title">Which performance marketing channel fits your goal?</h2>
       </div>
       <div class="cs-height_30 cs-height_lg_20"></div>
@@ -465,7 +465,7 @@
       <div class="row">
         <div class="col-xl-5 col-lg-6">
           <div class="cs-section_heading cs-style1">
-            <h3 class="cs-section_subtitle">FAQ's</h3>
+            <p class="cs-section_subtitle">FAQ's</p>
             <h2 class="cs-section_title">Performance Marketing Questions And Answers</h2>
             <div class="cs-height_90 cs-height_lg_45"></div>
           </div>

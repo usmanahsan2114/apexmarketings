@@ -1,6 +1,6 @@
-﻿<?php
+<?php
 $seo_title = "Industries We Serve | Apex Marketings";
-$seo_desc = "Apex Marketings runs digital marketing campaigns for e-commerce, real estate, healthcare, education, home services, B2B, and local businesses across Pakistan and internationally.";
+$seo_desc = 'Apex Marketings runs digital marketing for e-commerce, real estate, healthcare, education, home services and B2B brands in Pakistan and internationally.';
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
@@ -44,7 +44,10 @@ $seo_desc = "Apex Marketings runs digital marketing campaigns for e-commerce, re
             <div style="margin-top:60px;padding-top:30px;border-top:1px solid #eee;">
               <p><strong>Ready to talk?</strong> <a href="../contact/">Book a free 30-minute consultation</a> with Apex Marketings, or <a href="../quote/">request a project quote</a>.</p>
             </div>
-          </article>
+          <h2 class="cs-font_36 mb-4" style="margin-top:44px;" data-apex-enriched="am-ind-v1">How We Tailor Acquisition Strategy for GCC, UK, US &amp; Regional Buyers</h2>
+<p>Consumer buying behavior in Dubai, Riyadh, and Doha differs markedly from London, New York, or Lahore. High-ticket real estate, clinic, and B2B leads across the GCC frequently initiate via high-trust WhatsApp conversations and Arabic/English landing experiences backed by Google Search intent and retargeted social proof.</p>
+<p>In North America and the UK, multi-touch search capture, clean CRM lead scoring, and fast mobile conversion architecture keep CAC under control as media CPMs rise. Every vertical page above details the exact funnel structure, creative angles, and KPI guardrails we recommend &mdash; or <a href="../quote/">request a custom growth plan</a> tailored to your industry.</p>
+</article>
         </div>
       </div>
     </div>
@@ -56,37 +59,37 @@ $seo_desc = "Apex Marketings runs digital marketing campaigns for e-commerce, re
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">All Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">All Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Every service we offer</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../case-studies/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Real client work</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Transparent rates</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../locations/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Locations</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Locations</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Where we work</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../contact/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Talk to our team</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free estimate</p>
           </a>
         </div>

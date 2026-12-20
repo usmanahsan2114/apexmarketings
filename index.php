@@ -1,11 +1,11 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="no-js" lang="en">
 
 <head>
   <!-- Meta Tags -->
   <?php
-  $seo_title = 'Digital Marketing Agency in Rawalpindi | SEO, PPC & Growth | Apex Marketings';
-  $seo_desc = 'Boost your brand\'s online presence with Apex Marketings\' expert SEO, social media, and e-commerce marketing services.';
+  $seo_title = 'B2B Digital Marketing, SEO & Paid Ads Agency | Apex Marketings';
+  $seo_desc = 'Full-funnel SEO, Google Ads, Meta Ads & CRO for GCC, US, UK & Pakistani brands. Transparent pricing and a custom growth proposal within 24 hours.';
   ?>
   <?php include_once('include/head.php'); ?>
 </head>
@@ -41,11 +41,11 @@
       <div class="cs-hero_text">
         <h1 class="cs-hero_title wow fadeInRight" data-wow-duration="0.8s" data-wow-delay="0.2s">Full-Funnel Digital Marketing &amp; <span class="cs-accent_color">Performance Growth</span> Agency</h1>
         <div class="cs-hero_info justify-content-center">
-          <div class="cs-hero_subtitle">SEO, Google &amp; Meta Ads, and social media that turn clicks into customers &mdash; for brands in Pakistan, the US, UK &amp; UAE.</div>
+          <div class="cs-hero_subtitle">SEO, Google &amp; Meta Ads, and social media that turn clicks into customers &mdash; for brands across the GCC, the US, UK &amp; Pakistan.</div>
         </div>
-        <div class="cs-hero_btns" style="margin-top:34px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-          <a href="contact/" class="cs-btn cs-style1"><span>Get a Free Marketing Audit</span></a>
-          <a href="portfolio/" class="cs-btn cs-style1 cs-type1"><span>View Our Work</span></a>
+        <div class="cs-hero_btns" style="margin-top:28px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+          <a href="quote/" class="cs-btn cs-style1"><span>Get a Free Quote</span></a>
+          <a href="case-studies/" class="cs-btn cs-style1 cs-type1"><span>View Case Studies</span></a>
         </div>
       </div>
     </div>
@@ -171,7 +171,7 @@
     <div class="cs-height_145 cs-height_lg_75"></div>
     <div class="container">
       <div class="cs-section_heading cs-style1 text-center">
-        <h3 class="cs-section_subtitle">Services &amp; Visibility</h3>
+        <p class="cs-section_subtitle">Services &amp; Visibility</p>
         <h2 class="cs-section_title wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">Search Engine Optimization (SEO) &amp; High-Growth Search Visibility</h2>
         <div style="max-width:700px;margin:15px auto 0;font-size:15px;color:#bbb;line-height:1.7;">
           Apex Marketings engineers technical search engine optimization, high-intent Google Ads PPC, and full-funnel paid social campaigns that dominate local and international B2B buyer queries.
@@ -196,8 +196,8 @@
               </svg>
             </span>
             <div class="cs-iconbox_in">
-              <h4 class="cs-iconbox_title">Brand Identity & Design </h4>
-              <div class="cs-iconbox_subtitle">Starting from <b>$600 / PKR 60,000</b>
+              <h3 class="cs-iconbox_title">Brand Identity & Design </h3>
+              <div class="cs-iconbox_subtitle">Starting from <b>$1,500 / PKR 420,000</b>
               </div>
             </div>
           </a>
@@ -217,8 +217,8 @@
               </svg>
             </span>
             <div class="cs-iconbox_in">
-              <h4 class="cs-iconbox_title"> Web Design & Development </h4>
-              <div class="cs-iconbox_subtitle">Starting from <b>$500 / PKR 50,000</b></div>
+              <h3 class="cs-iconbox_title"> Web Design & Development </h3>
+              <div class="cs-iconbox_subtitle">Starting from <b>$800 / PKR 220,000</b></div>
             </div>
           </a>
         </div>
@@ -237,8 +237,8 @@
               </svg>
             </span>
             <div class="cs-iconbox_in">
-              <h4 class="cs-iconbox_title">Digital Marketing & Growth </h4>
-              <div class="cs-iconbox_subtitle">Starting from <b>$400 / PKR 40,000</b></div>
+              <h3 class="cs-iconbox_title">Digital Marketing & Growth </h3>
+              <div class="cs-iconbox_subtitle">Starting from <b>$600/mo / PKR 170,000</b></div>
             </div>
           </a>
         </div>
@@ -257,8 +257,8 @@
               </svg>
             </span>
             <div class="cs-iconbox_in">
-              <h4 class="cs-iconbox_title">E-Commerce Strategy & Management</h4>
-              <div class="cs-iconbox_subtitle">Starting from <b>$600 / PKR 60,000</b></div>
+              <h3 class="cs-iconbox_title">E-Commerce Strategy & Management</h3>
+              <div class="cs-iconbox_subtitle">Starting from <b>$2,500/mo / PKR 700,000</b></div>
             </div>
           </a>
         </div>
@@ -342,7 +342,7 @@
   <section>
     <div class="container">
       <div class="cs-section_heading cs-style1 text-center">
-        <h3 class="cs-section_subtitle">Proven Client Outcomes</h3>
+        <p class="cs-section_subtitle">Proven Client Outcomes</p>
         <h2 class="cs-section_title wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">Verifiable B2B Case Studies: Measurable Revenue &amp; Acquisition Growth</h2>
         <h3 class="cs-font_18" style="color:#e6ad02;margin-top:10px;font-weight:600;">Industrial B2B Exporter: Scaling GCC Market Share from Ground Zero</h3>
       </div>
@@ -685,7 +685,7 @@
     <div class="container">
       <div class="cs-height_75 cs-height_lg_60"></div>
       <div class="cs-section_heading cs-style1 text-center">
-        <h3 class="cs-section_subtitle" style="color:#4ade80;letter-spacing:2px;">New — HR software by Apex</h3>
+        <p class="cs-section_subtitle" style="color:#4ade80;letter-spacing:2px;">New — HR software by Apex</p>
         <h2 id="cloverly-heading" class="cs-section_title cs-white_color">Meet Cloverly &mdash; your global HR in one command center</h2>
       </div>
       <div class="cs-height_30 cs-height_lg_20"></div>
@@ -702,11 +702,11 @@
           </ul>
           <div class="cs-height_40 cs-height_lg_30"></div>
           <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-            <a href="https://cloverly.apexitsolutions.co" target="_blank" rel="noopener" class="cs-btn cs-style1"><span>Try the free live demo</span></a>
+            <a href="https://cloverlyhr.apexitsolutions.co/demo#login" target="_blank" rel="noopener" class="cs-btn cs-style1"><span>Try the free live demo</span></a>
             <a href="https://cloverlyhr.apexitsolutions.co" target="_blank" rel="noopener" class="cs-btn cs-style1 cs-color1"><span>Explore Cloverly</span></a>
           </div>
           <div class="cs-height_25 cs-height_lg_20"></div>
-          <p class="cs-m0" style="color:#9a9a9a;font-size:14px;">Free demo available at <a href="https://cloverly.apexitsolutions.co" target="_blank" rel="noopener" style="color:#4ade80;text-decoration:underline;">cloverly.apexitsolutions.co</a> &mdash; <a href="contact/" style="color:#4ade80;text-decoration:underline;">request your login email &amp; password</a> to explore the full platform.</p>
+          <p class="cs-m0" style="color:#9a9a9a;font-size:14px;">Demo login: <code style="color:#d1fae5;">demo-admin@cloverly.local</code> / <code style="color:#d1fae5;">CloverlyDemo1</code> (shared sample data, reset periodically). The <a href="https://cloverlyhr.apexitsolutions.co/demo#login" target="_blank" rel="noopener" style="color:#4ade80;text-decoration:underline;">demo page</a> has one-click copy and an employee login too.</p>
         </div>
       </div>
       <div class="cs-height_75 cs-height_lg_60"></div>
@@ -1129,7 +1129,7 @@
   <!-- Start Clear Commercial Pricing Section -->
   <section style="background:#111;padding:80px 0;border-top:1px solid #222;border-bottom:1px solid #222;">
     <div class="container text-center">
-      <h3 class="cs-section_subtitle">Transparent Investment</h3>
+      <p class="cs-section_subtitle">Transparent Investment</p>
       <h2 class="cs-section_title cs-white_color mb-3">Clear Commercial Pricing &amp; Engagement Retainers</h2>
       <p style="max-width:650px;margin:0 auto 30px;color:#aaa;font-size:16px;">
         Starting rates published in USD, PKR, AED, and GBP with complete transparency. Retainers managed by senior strategists with zero account lock-in.

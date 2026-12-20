@@ -1,6 +1,6 @@
-﻿<?php
+<?php
 $seo_title = "Social Media Management Pricing Guide for Small Businesses 2026";
-$seo_desc = "Real social media management pricing for small businesses in 2026. PKR, USD, GBP rates for Instagram, Facebook, LinkedIn, TikTok management. What's actually included.";
+$seo_desc = 'Real 2026 social media management pricing in USD, AED, GBP, and PKR for Instagram, Facebook, LinkedIn, and TikTok deliverables and strategy.';
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
@@ -72,37 +72,37 @@ $seo_desc = "Real social media management pricing for small businesses in 2026. 
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../blogs/instagram-growth-for-brands-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Instagram Growth for Brands</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Instagram Growth for Brands</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Instagram-specific playbook</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/social-media-management/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Social Media Management Service</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Social Media Management Service</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Our retainer</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../blogs/digital-marketing-cost-pakistan-usa-uk-uae/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Marketing Cost Guide</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Marketing Cost Guide</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">All-service <a href="/pricing/" style="text-decoration:underline;">pricing</a></p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/instagram-growth/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Instagram Growth Service</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Instagram Growth Service</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Dedicated Instagram service</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Apex Marketings rates</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free estimate</p>
           </a>
         </div>
@@ -110,6 +110,33 @@ $seo_desc = "Real social media management pricing for small businesses in 2026. 
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../instagram-growth-for-brands-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Instagram Growth for Brands in 2026: A Working Playbook</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Practical Instagram growth playbook for brands in 2026. Reels, collaborations, hashtag strategy, content cadence, and…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../digital-marketing-cost-pakistan-usa-uk-uae/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">How Much Does Digital Marketing Cost in Pakistan, USA, UK, and UAE in 2026?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Real digital marketing pricing for 2026 in PKR, USD, GBP, AED. SEO, Google Ads, Meta Ads, social media, and…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../how-to-choose-a-digital-marketing-agency/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">How to Choose a Digital Marketing Agency: A Checklist</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A buyer's checklist for hiring a digital marketing agency: who owns your ad accounts and data, pricing transparency…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

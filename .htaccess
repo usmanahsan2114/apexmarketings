@@ -7,15 +7,15 @@
 
 RewriteEngine On
 
+# ---- Force non-www + HTTPS in a single 301 hop (eliminates http://www -> https://www -> https:// chain) ----
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+
 # ---- Force HTTPS (skip localhost / 127.0.0.1 for local XAMPP work) ----
 RewriteCond %{HTTP_HOST} !^localhost [NC]
 RewriteCond %{HTTP_HOST} !^127\.0\.0\.1 [NC]
 RewriteCond %{HTTPS} !=on
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
-
-# ---- Force non-www (www → apex root) ----
-RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
-RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
 
 # ---- Consolidate duplicate pages (301 to canonical) ----
 RewriteRule ^index\.(html|php)$ / [L,R=301]
@@ -23,6 +23,7 @@ RewriteRule ^portfolio/contact/?$ /contact/ [L,R=301]
 RewriteRule ^portfolio/e-commerce-store-performances/?$ /portfolio/e-commerce-store-performance/ [L,R=301]
 RewriteRule ^case-studies/altrgroup-com/?$ /case-studies/altr/ [L,R=301]
 RewriteRule ^case-studies/ahtr/?$ /case-studies/altr/ [L,R=301]
+RewriteRule ^services/ecommerce-solutions/?$ /services/e-commerce-services/ [L,R=301]
 RewriteRule ^blogs/hiring-offshore-pakistan/?$ https://www.apexitsolutions.co/blogs/hiring-offshore-pakistan/ [L,R=301]
 
 # ---- Self-healing partitioned sitemaps ----
@@ -46,8 +47,9 @@ RewriteRule ^sitemap\.html$ sitemap.php [L]
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
-  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), interest-cohort=()"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
   Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" env=!is_dev_host
+  Header set Cross-Origin-Opener-Policy "same-origin-allow-popups"
 
   # Exclude RSS feeds and raw downloadable PDFs from search index bloat
   <Files "feed.xml">
@@ -110,6 +112,9 @@ ServerSignature Off
 <IfModule mod_headers.c>
   <FilesMatch "\.(css|js|woff2|woff|ttf|otf|webp|jpg|jpeg|png|gif|svg|ico)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(xml|txt)$">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
   </FilesMatch>
   <FilesMatch "\.(html|php)$">
     Header set Cache-Control "no-cache, must-revalidate"

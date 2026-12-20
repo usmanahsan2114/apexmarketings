@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "Google Business Profile Optimization: 2026 Guide";
 $seo_desc = "Step-by-step Google Business Profile optimization for 2026: verify, pick categories, add photos, earn reviews ethically, and rank in local search.";
 ?>
@@ -108,37 +108,37 @@ $seo_desc = "Step-by-step Google Business Profile optimization for 2026: verify,
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../services/local-seo/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local SEO</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local SEO</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Rank in local search</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/seo-services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Organic growth retainer</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../blogs/local-seo-pakistani-businesses/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local SEO Playbook</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local SEO Playbook</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">For Pakistani businesses</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../blogs/seo-vs-paid-ads-which-growth-channel/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO vs Paid Ads</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO vs Paid Ads</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Choose your channel</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;"><a href="/services/seo-services/" style="text-decoration:underline;">SEO</a> from USD 800/mo</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free profile review</p>
           </a>
         </div>
@@ -146,6 +146,33 @@ $seo_desc = "Step-by-step Google Business Profile optimization for 2026: verify,
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../local-seo-pakistani-businesses/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local SEO for Pakistani Businesses: A Practical 2026 Guide</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Practical local SEO playbook for Pakistani businesses in 2026: Google Business Profile, local citations, reviews…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../digital-marketing-for-small-businesses-rawalpindi-islamabad/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing for Small Businesses in Rawalpindi &amp; Islamabad</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A practical guide for small businesses in Rawalpindi and Islamabad: Google Business Profile, local SEO, area-targeted…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../whatsapp-marketing-guide-pakistan-uae/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">WhatsApp Marketing Guide for Pakistan &amp; UAE (2026)</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">How to use WhatsApp Business, the Business Platform and click-to-WhatsApp ads to win customers in Pakistan and the…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

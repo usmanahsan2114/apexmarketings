@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="no-js" lang="en">
 
 <head>
@@ -47,10 +47,10 @@
     <div class="container">
       <div class="cs-page_heading_in">
         <h1 class="cs-page_title cs-font_50 cs-white_color">Portfolio</h1>
-        <h4 class="cs-hero_title wow fadeInRight" data-wow-duration="0.8s" data-wow-delay="0.2s">
-          <span class="cs-accent_color">Showcasing</span>  Our 
-        <span class="cs-accent_color">Expertise</span> 
-        </h4>
+        <p class="cs-hero_title wow fadeInRight" data-wow-duration="0.8s" data-wow-delay="0.2s" style="font-size:clamp(20px,2.4vw,28px);line-height:1.4;margin-top:8px;">
+          <span class="cs-accent_color">Showcasing</span>  Our
+        <span class="cs-accent_color">Expertise</span>
+        </p>
       </div>
     </div>
   </div>
@@ -60,7 +60,7 @@
   <div class="container">
     <div class="cs-portfolio_1_heading">
       <div class="cs-section_heading cs-style1">
-        <h3 class="cs-section_subtitle">Our Portfolio</h3>
+        <p class="cs-section_subtitle">Our Portfolio</p>
         <h2 class="cs-section_title">Some recent work</h2>
       </div>
       <div class="cs-isotop_filter cs-style1">
@@ -76,46 +76,46 @@
     <div class="cs-isotop cs-style1 cs-isotop_col_3 cs-has_gutter_24">
       <div class="cs-grid_sizer"></div>
       <div class="cs-isotop_item web">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../case-studies/apexitsolutions-co/">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/apexitsolutions-co/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">IT Solutions Website</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+             <div class="cs-portfolio_subtitle">View Case Study</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../quote/?service=E-Commerce+Services">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/website/herbicon.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
-            <h2 class="cs-portfolio_title">Herbal E-commerce Stirek</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+            <h2 class="cs-portfolio_title">Herbal E-Commerce Store</h2>
+             <div class="cs-portfolio_subtitle">Request Similar Build</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../quote/?service=Website+Development">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/website/mellow.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
-            <h2 class="cs-portfolio_title">Food & Beverage Industry</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+            <h2 class="cs-portfolio_title">Food &amp; Beverage Brand</h2>
+             <div class="cs-portfolio_subtitle">Request Similar Build</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../case-studies/apexmarketings-com/">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/apexmarketings-com/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
-            <h2 class="cs-portfolio_title">Marketing Agency </h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+            <h2 class="cs-portfolio_title">Marketing Agency</h2>
+             <div class="cs-portfolio_subtitle">View Case Study</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
@@ -126,133 +126,133 @@
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">Medical Trucking Company</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+             <div class="cs-portfolio_subtitle">View Case Study</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../quote/?service=Website+Development">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/website/forifix.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">Home Automation Company</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+             <div class="cs-portfolio_subtitle">Request Similar Build</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../case-studies/rtmdispatch-com/">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/rtmdispatch-com/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
-            <h2 class="cs-portfolio_title">Logistics and Trucking Company</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+            <h2 class="cs-portfolio_title">Logistics &amp; Trucking Company</h2>
+             <div class="cs-portfolio_subtitle">View Case Study</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../case-studies/atslco/">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/website/atslco.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
-            <h2 class="cs-portfolio_title">Constructing Company</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+            <h2 class="cs-portfolio_title">Construction Company</h2>
+             <div class="cs-portfolio_subtitle">View Case Study</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../case-studies/tyremart-site/">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/tyremart-site/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">Tyre Service Workshop</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+             <div class="cs-portfolio_subtitle">View Case Study</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../quote/?service=Website+Development">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/website/aldurran.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">Engineering Manufacturer</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+             <div class="cs-portfolio_subtitle">Request Similar Build</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../case-studies/apexitsolutions-co-websites-starlabs/">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/apexitsolutions-co-websites-starlabs/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">Human and Vet Medicines</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+             <div class="cs-portfolio_subtitle">View Case Study</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../quote/?service=Website+Development">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/website/golden.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">Men Salon</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+             <div class="cs-portfolio_subtitle">Request Similar Build</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../case-studies/678ridjunk/">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/website/678.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">Junk Removal Service</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+             <div class="cs-portfolio_subtitle">View Case Study</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../case-studies/altr/">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/altrgroup-com/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">Clothing Manufacturer</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+             <div class="cs-portfolio_subtitle">View Case Study</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../case-studies/educonsultancy-site/">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/educonsultancy-site/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">Educational Consultant</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+             <div class="cs-portfolio_subtitle">View Case Study</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../case-studies/szk/">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/website/szk.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">Technical Services</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+             <div class="cs-portfolio_subtitle">View Case Study</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a href="https://readkhanabadosh.com/" target="_blank" rel="noopener" class="cs-portfolio cs-style1 cs-type1">
+        <a href="../case-studies/readkhanabadosh-com/" class="cs-portfolio cs-style1 cs-type1">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/readkhanabadosh-com/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
@@ -262,7 +262,7 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a href="https://pakgusu.com/" target="_blank" rel="noopener" class="cs-portfolio cs-style1 cs-type1">
+        <a href="../case-studies/pakgusu-com/" class="cs-portfolio cs-style1 cs-type1">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/pakgusu-com/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
@@ -272,7 +272,7 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a href="https://rekrutify.com/" target="_blank" rel="noopener" class="cs-portfolio cs-style1 cs-type1">
+        <a href="../case-studies/rekrutify-com/" class="cs-portfolio cs-style1 cs-type1">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/rekrutify-com/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
@@ -282,7 +282,7 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a href="https://helpfoundationintl.org/" target="_blank" rel="noopener" class="cs-portfolio cs-style1 cs-type1">
+        <a href="../case-studies/helpfoundationintl-org/" class="cs-portfolio cs-style1 cs-type1">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/helpfoundationintl-org/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
@@ -292,7 +292,7 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a href="https://malikusamashafiq.com/" target="_blank" rel="noopener" class="cs-portfolio cs-style1 cs-type1">
+        <a href="../case-studies/malikusamashafiq-com/" class="cs-portfolio cs-style1 cs-type1">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/malikusamashafiq-com/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
@@ -302,7 +302,7 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a href="https://leadershiphike.com/" target="_blank" rel="noopener" class="cs-portfolio cs-style1 cs-type1">
+        <a href="../case-studies/leadershiphike-com/" class="cs-portfolio cs-style1 cs-type1">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/leadershiphike-com/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
@@ -312,7 +312,7 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a href="https://zuvoluxury.com/" target="_blank" rel="noopener" class="cs-portfolio cs-style1 cs-type1">
+        <a href="../case-studies/zuvoluxury-com/" class="cs-portfolio cs-style1 cs-type1">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/zuvoluxury-com/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
@@ -322,7 +322,7 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a href="https://thedarulquran.com/" target="_blank" rel="noopener" class="cs-portfolio cs-style1 cs-type1">
+        <a href="../case-studies/thedarulquran-com/" class="cs-portfolio cs-style1 cs-type1">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/thedarulquran-com/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
@@ -332,7 +332,7 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a href="https://acrofitness.pk/" target="_blank" rel="noopener" class="cs-portfolio cs-style1 cs-type1">
+        <a href="../case-studies/acrofitness-pk/" class="cs-portfolio cs-style1 cs-type1">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/acrofitness-pk/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
@@ -342,7 +342,7 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a href="https://familyandfellowsfoundation.org/" target="_blank" rel="noopener" class="cs-portfolio cs-style1 cs-type1">
+        <a href="../case-studies/familyandfellowsfoundation-org/" class="cs-portfolio cs-style1 cs-type1">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/familyandfellowsfoundation-org/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
@@ -352,7 +352,7 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a href="https://inventory.apexitsolutions.co/" target="_blank" rel="noopener" class="cs-portfolio cs-style1 cs-type1">
+        <a href="../case-studies/inventory-apexitsolutions-co/" class="cs-portfolio cs-style1 cs-type1">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/inventory-apexitsolutions-co/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
@@ -362,7 +362,7 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a href="https://devops.apexitsolutions.co/" target="_blank" rel="noopener" class="cs-portfolio cs-style1 cs-type1">
+        <a href="../case-studies/devops-apexitsolutions-co/" class="cs-portfolio cs-style1 cs-type1">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/devops-apexitsolutions-co/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
@@ -372,7 +372,7 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a href="https://www.apexitsolutions.co/usman/founder/" target="_blank" rel="noopener" class="cs-portfolio cs-style1 cs-type1">
+        <a href="../case-studies/usman-apexitsolutions-co/" class="cs-portfolio cs-style1 cs-type1">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/usman-apexitsolutions-co/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
@@ -382,7 +382,7 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a href="https://www.apexitsolutions.co/websites/zerohnyx/" target="_blank" rel="noopener" class="cs-portfolio cs-style1 cs-type1">
+        <a href="../case-studies/apexitsolutions-co-websites-zerohnyx/" class="cs-portfolio cs-style1 cs-type1">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/apexitsolutions-co-websites-zerohnyx/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
@@ -392,7 +392,7 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a href="https://www.apexitsolutions.co/websites/cloverly/" target="_blank" rel="noopener" class="cs-portfolio cs-style1 cs-type1">
+        <a href="../case-studies/apexitsolutions-co-websites-cloverly/" class="cs-portfolio cs-style1 cs-type1">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/apexitsolutions-co-websites-cloverly/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
@@ -402,57 +402,57 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item social">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../quote/?service=Social+Media+Management">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/socialmedia/1.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">IT Solutions Company</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+             <div class="cs-portfolio_subtitle">Request Campaign Quote</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item social">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../quote/?service=Social+Media+Management">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/socialmedia/2.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">Transportation Company</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+             <div class="cs-portfolio_subtitle">Request Campaign Quote</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item social">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../quote/?service=Social+Media+Management">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/socialmedia/3.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">Snacks Industry</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+             <div class="cs-portfolio_subtitle">Request Campaign Quote</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item social">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../quote/?service=Social+Media+Management">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/socialmedia/4.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">Software Company</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+             <div class="cs-portfolio_subtitle">Request Campaign Quote</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item social">
-        <a   class="cs-portfolio cs-style1 cs-type1">
+        <a   class="cs-portfolio cs-style1 cs-type1" href="../quote/?service=Social+Media+Management">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/socialmedia/5.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
-            <h2 class="cs-portfolio_title">Arm Wrestling Equipment Manufacturer</h2>
-             <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
+            <h2 class="cs-portfolio_title">Sports &amp; Fitness Manufacturer</h2>
+             <div class="cs-portfolio_subtitle">Request Campaign Quote</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
@@ -571,7 +571,16 @@
     </div>-->
   </div>
   <!-- End Portfolio -->
-  <!-- Start CTA -->
+  <section class="cs-spacing" style="padding:32px 0 56px;" data-apex-enriched="am-port-v1">
+  <div class="container">
+    <div style="background:#141820;border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:34px;">
+      <h2 class="cs-font_30 cs-white_color mb-3">Built Across Web Design, SEO, Google Ads, Meta Ads &amp; Social Growth</h2>
+      <p style="color:#d6dde6;line-height:1.75;margin-bottom:14px;">Our portfolio spans US logistics and B2B dispatch brands, UK retail platforms, UAE industrial and luxury ventures, Pakistani e-commerce stores, and SaaS initiatives. Every engagement pairs conversion-focused page hierarchy with clean Core Web Vitals, accurate conversion tracking (GA4, Meta Conversions API, Google Ads Enhanced Conversions), and measurable pipeline outcomes.</p>
+      <p style="color:#d6dde6;line-height:1.75;margin:0;">Filter projects above by Website, Social Media, or Performance Marketing campaigns, inspect full-page previews inside our <a href="../case-studies/" style="color:#e6ad02;text-decoration:underline;">case study hub</a>, or <a href="../quote/" style="color:#e6ad02;text-decoration:underline;">request a quote</a> tailored to your market and revenue goals.</p>
+    </div>
+  </div>
+</section>
+<!-- Start CTA -->
   <section>
     <div class="container">
       <div class="cs-cta cs-style1 cs-bg text-center cs-shape_wrap_1 cs-position_1"
@@ -582,8 +591,8 @@
         <div class="cs-cta_in">
           <h2 class="cs-cta_title cs-semi_bold cs-m0">Let's Discuss & Make <br>Something <i>Cool</i> Together </h2>
           <div class="cs-height_70 cs-height_lg_30"></div>
-          <a href="../contact/" class="cs-text_btn">
-            <span>Apply For Meeting</span>
+          <a href="../quote/" class="cs-text_btn">
+            <span>Request a Free Marketing Quote</span>
             <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path
                 d="M25.5307 6.53033C25.8236 6.23744 25.8236 5.76256 25.5307 5.46967L20.7577 0.696699C20.4648 0.403806 19.99 0.403806 19.6971 0.696699C19.4042 0.989593 19.4042 1.46447 19.6971 1.75736L23.9397 6L19.6971 10.2426C19.4042 10.5355 19.4042 11.0104 19.6971 11.3033C19.99 11.5962 20.4648 11.5962 20.7577 11.3033L25.5307 6.53033ZM0.000366211 6.75H25.0004V5.25H0.000366211V6.75Z"

@@ -1,9 +1,16 @@
-﻿<?php
+<?php
 require_once __DIR__ . '/../private/mail.php';
 apex_session_boot(); // must run before any output so the CSRF token persists
 
 $apex_contact_error = null;
+$apex_contact_fallback_wa = '';
 $apex_old = array('name' => '', 'email' => '', 'company' => '', 'phone' => '', 'message' => '');
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+    $prefillParts = array();
+    if (!empty($_GET['service'])) { $prefillParts[] = 'Service interest: ' . apex_str($_GET['service'], 80); }
+    if (!empty($_GET['market'])) { $prefillParts[] = 'Target Market: ' . apex_str($_GET['market'], 80); }
+    if ($prefillParts) { $apex_old['message'] = implode(' | ', $prefillParts) . "\n"; }
+}
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $apex_old['name'] = apex_str(isset($_POST['name']) ? $_POST['name'] : '', 120);
     $apex_old['email'] = apex_str(isset($_POST['email']) ? $_POST['email'] : '', 200);
@@ -42,11 +49,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             header('Location: ../thank-you/?type=contact');
             exit;
         }
-        $apex_contact_error = 'Your message could not be sent right now. Please email info@apexmarketings.com or use WhatsApp +92 339 2012739.';
+        $waText = "Hi Apex Marketings, I contacted you via website:\nName: " . $apex_old['name'] . "\nCompany: " . $apex_old['company'] . "\nMessage: " . substr($apex_old['message'], 0, 300);
+        $apex_contact_fallback_wa = 'https://wa.me/923392012739?text=' . rawurlencode($waText);
+        $apex_contact_error = 'Your message was saved, though email relay is temporarily busy. Please also tap WhatsApp below or email info@apexmarketings.com for instant response.';
     }
 }
 $seo_title = "Contact Apex Marketings – Let's Grow Your Brand";
-$seo_desc = 'Ready to grow your business? Contact Apex Marketings for expert digital marketing, SEO, and e-commerce solutions.';
+$seo_desc = 'Contact Apex Marketings for SEO, Google Ads, Meta Ads, social media, and e-commerce growth across GCC, UK, US, and Pakistan with 24-hour replies.';
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
@@ -92,9 +101,9 @@ $seo_desc = 'Ready to grow your business? Contact Apex Marketings for expert dig
     <div class="container">
       <div class="cs-page_heading_in">
         <h1 class="cs-page_title cs-font_50 cs-white_color">Contact Us</h1>
-        <h4 class="cs-hero_title wow fadeInRight" data-wow-duration="0.8s" data-wow-delay="0.2s">
+        <p class="cs-hero_title wow fadeInRight" data-wow-duration="0.8s" data-wow-delay="0.2s" style="margin:12px auto 0;">
           We Run <span class="cs-accent_color">Ads</span> That <span class="cs-accent_color">Convert</span>
-        </h4>
+        </p>
       </div>
     </div>
   </div>
@@ -104,36 +113,28 @@ $seo_desc = 'Ready to grow your business? Contact Apex Marketings for expert dig
     <div class="row">
       <div class="col-lg-6">
         <div class="cs-section_heading cs-style1">
-          <h3 class="cs-section_subtitle">Get in Touch</h3>
+          <p class="cs-section_subtitle" style="margin-bottom:8px;">Get in Touch</p>
           <h2 class="cs-section_title">Do you have a project <br>in your mind?</h2>
-          <p style="margin-top: 15px; font-size: 15px; color: #555; font-weight: 500;">
-            <span style="color:#25D366;">✔</span> No commitment required &nbsp;&nbsp;|&nbsp;&nbsp; <span style="color:#25D366;">⚡</span> We reply within 24 hours
+          <p style="margin-top: 15px; font-size: 15px; color: #cbd5e1; font-weight: 500;">
+            <span style="color:#25D366;">✔</span> No commitment required &nbsp;&nbsp;|&nbsp;&nbsp; <span style="color:#25D366;">⚡</span> We reply within 24 hours (UAE · KSA · US · UK · PK)
           </p>
           <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:24px;padding:12px 16px;border-radius:10px;border:1px solid rgba(230,173,2,0.4);background:rgba(230,173,2,0.08);font-size:14px;font-weight:600;color:#eee;">
               <span>&#10003; Published pricing</span><span>&#10003; You own your ad accounts</span><span>&#10003; Free 30-minute discovery call</span><span>&#10003; <a href="../case-studies/" style="color:#e6ad02;text-decoration:underline;">Real case studies</a></span>
           </div>
         </div>
         <div class="cs-height_55 cs-height_lg_30"></div>
+        <h3 class="cs-font_20" style="margin-bottom:14px;">Global &amp; Pakistan Desk</h3>
         <ul class="cs-contact_info cs-style1 cs-mp0">
-          <h4>Pakistan</h4>
           <li>
-            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <path
                 d="M17 12.5C15.75 12.5 14.55 12.3 13.43 11.93C13.08 11.82 12.69 11.9 12.41 12.17L10.21 14.37C7.38 12.93 5.06 10.62 3.62 7.79L5.82 5.58C6.1 5.31 6.18 4.92 6.07 4.57C5.7 3.45 5.5 2.25 5.5 1C5.5 0.45 5.05 0 4.5 0H1C0.45 0 0 0.45 0 1C0 10.39 7.61 18 17 18C17.55 18 18 17.55 18 17V13.5C18 12.95 17.55 12.5 17 12.5ZM9 0V10L12 7H18V0H9Z"
                 fill="#e6ad02"></path>
             </svg>
-          <li><a href="tel:+923392012739">+92 339 2012739</a></li>
+            <a href="tel:+923392012739">+92 339 2012739</a>
           </li>
           <li>
-            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path
-                d="M17 12.5C15.75 12.5 14.55 12.3 13.43 11.93C13.08 11.82 12.69 11.9 12.41 12.17L10.21 14.37C7.38 12.93 5.06 10.62 3.62 7.79L5.82 5.58C6.1 5.31 6.18 4.92 6.07 4.57C5.7 3.45 5.5 2.25 5.5 1C5.5 0.45 5.05 0 4.5 0H1C0.45 0 0 0.45 0 1C0 10.39 7.61 18 17 18C17.55 18 18 17.55 18 17V13.5C18 12.95 17.55 12.5 17 12.5ZM9 0V10L12 7H18V0H9Z"
-                fill="#e6ad02"></path>
-            </svg>
-          <li><a href="tel:+923095273505">+92 309 5273505</a></li>
-          </li>
-          <li>
-            <svg width="20" height="18" viewBox="0 0 20 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg width="20" height="18" viewBox="0 0 20 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <path
                 d="M20 6.98V16C20 17.1 19.1 18 18 18H2C0.9 18 0 17.1 0 16V4C0 2.9 0.9 2 2 2H12.1C12.04 2.32 12 2.66 12 3C12 4.48 12.65 5.79 13.67 6.71L10 9L2 4V6L10 11L15.3 7.68C15.84 7.88 16.4 8 17 8C18.13 8 19.16 7.61 20 6.98ZM14 3C14 4.66 15.34 6 17 6C18.66 6 20 4.66 20 3C20 1.34 18.66 0 17 0C15.34 0 14 1.34 14 3Z"
                 fill="#e6ad02"></path>
@@ -141,20 +142,23 @@ $seo_desc = 'Ready to grow your business? Contact Apex Marketings for expert dig
             <span><a href="mailto:info@apexmarketings.com">info@apexmarketings.com</a></span>
           </li>
           <li>
-            <svg width="14" height="20" viewBox="0 0 14 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg width="14" height="20" viewBox="0 0 14 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <path
                 d="M7 0C3.13 0 0 3.13 0 7C0 12.25 7 20 7 20C7 20 14 12.25 14 7C14 3.13 10.87 0 7 0ZM7 9.5C5.62 9.5 4.5 8.38 4.5 7C4.5 5.62 5.62 4.5 7 4.5C8.38 4.5 9.5 5.62 9.5 7C9.5 8.38 8.38 9.5 7 9.5Z"
                 fill="#e6ad02"></path>
             </svg>
-            <span>Office no 426, Haider plaza, Range Rd, Afshan Colony, Rawalpindi, Pakistan</span>
+            <span>Remote-first team &middot; Rawalpindi, Pakistan</span>
           </li>
         </ul>
 
       </div>
       <div class="col-lg-6">
         <?php if ($apex_contact_error): ?>
-        <div role="alert" style="background:#fdecea;border:1px solid #f5c6cb;color:#721c24;padding:12px 16px;border-radius:6px;margin-bottom:20px;">
-          <?php echo htmlspecialchars($apex_contact_error, ENT_QUOTES, 'UTF-8'); ?>
+        <div role="alert" style="background:#fdecea;border:1px solid #f5c6cb;color:#721c24;padding:14px 18px;border-radius:8px;margin-bottom:20px;">
+          <p style="margin:0;"><?php echo htmlspecialchars($apex_contact_error, ENT_QUOTES, 'UTF-8'); ?></p>
+          <?php if (!empty($apex_contact_fallback_wa)): ?>
+          <p style="margin:10px 0 0;"><a href="<?php echo htmlspecialchars($apex_contact_fallback_wa, ENT_QUOTES, 'UTF-8'); ?>" target="_blank" rel="noopener" style="display:inline-block;padding:8px 16px;background:#25D366;color:#052e16;font-weight:700;border-radius:6px;text-decoration:none;">Send Instantly via WhatsApp</a></p>
+          <?php endif; ?>
         </div>
         <?php endif; ?>
         <form id="am-contact-form" action="./" method="post" class="row">
@@ -201,7 +205,31 @@ $seo_desc = 'Ready to grow your business? Contact Apex Marketings for expert dig
     </div>
   </div>
   <!-- Start Footer -->
-  <?php include_once('../include/footer1.php'); ?>
+  <section class="cs-spacing" style="padding:56px 0;" data-apex-enriched="am-contact-v1">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-10 offset-lg-1">
+        <div style="background:#141820;border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:32px;">
+          <h2 class="cs-font_30 cs-white_color mb-3">What Happens After You Reach Out to Apex Marketings</h2>
+          <p style="color:#d6dde6;line-height:1.75;margin-bottom:18px;">International and GCC inquiries receive a direct strategist response within one business day across WhatsApp, email, or scheduled Zoom/Google Meet. Operating 1 hour ahead of Dubai and 2 hours ahead of Riyadh and Doha ensures rapid campaign turns, bilingual EN/AR creative coordination, and real-time launch support for UK and North American accounts.</p>
+          <div class="row g-4 mt-2">
+            <div class="col-md-4"><h3 class="cs-font_18" style="color:#e6ad02;margin-bottom:8px;">Free 30-Min Growth Audit</h3><p style="color:#d6dde6;font-size:15px;line-height:1.65;margin:0;">We inspect your website conversion funnel, Search Console footprint, and ad account structure before proposing a dime of spend.</p></div>
+            <div class="col-md-4"><h3 class="cs-font_18" style="color:#e6ad02;margin-bottom:8px;">Transparent Multi-Currency</h3><p style="color:#d6dde6;font-size:15px;line-height:1.65;margin:0;">Starting retainers clearly published in USD, AED, SAR, GBP, and PKR with zero markup on your Google or Meta ad bill.</p></div>
+            <div class="col-md-4"><h3 class="cs-font_18" style="color:#e6ad02;margin-bottom:8px;">Need Pricing First?</h3><p style="color:#d6dde6;font-size:15px;line-height:1.65;margin:0;">Send your target market and budget through our <a href="../quote/" style="color:#e6ad02;text-decoration:underline;">Instant Quote Form</a> or preview our <a href="../pricing/" style="color:#e6ad02;text-decoration:underline;">Pricing Guide</a>.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="container" style="margin-top:16px;" data-apex-topup="v2"><p style="color:#d6dde6;line-height:1.7;">When messaging us from the UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, UK, USA, or Canada, sharing your domain URL, current monthly ad spend range, and primary KPI (qualified leads, WhatsApp chats, demo bookings, or online checkout sales) allows our strategists to bring live benchmark opportunities directly to your kickoff call.</p></div>
+<div class="container" style="margin-top:16px;" data-apex-topup3="v3">
+  <div style="background:#141820;border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:24px;">
+    <h3 class="cs-font_20 cs-white_color mb-2">Direct Communication Across UAE, Saudi Arabia, Qatar, UK &amp; USA</h3>
+    <p style="color:#d6dde6;line-height:1.7;margin:0;">Prefer asynchronous review first? Send your site URL and growth objective via email or WhatsApp and receive a structured video Loom audit plus priority keyword, funnel, and ad-account action plan without scheduling friction. Every proposal clearly details deliverables, timelines, and exact fee structures in USD, AED, SAR, GBP, or PKR.</p>
+  </div>
+</div>
+</section>
+<?php include_once('../include/footer1.php'); ?>
   <!-- End Footer -->
 
   <span class="cs-scrollup">

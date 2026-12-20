@@ -1,6 +1,6 @@
-﻿<?php
+<?php
 $seo_title = "Marketing for Home Services Businesses | Apex Marketings";
-$seo_desc = "Marketing for Home Services Businesses from Apex Marketings. We serve clients in this vertical with proven playbooks, transparent reporting, and senior-strategy attention.";
+$seo_desc = 'Digital marketing for home services businesses from Apex Marketings, with proven playbooks, transparent reporting and senior strategists.';
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
@@ -42,7 +42,7 @@ $seo_desc = "Marketing for Home Services Businesses from Apex Marketings. We ser
               <h2 class="cs-font_36 mb-4">Real results</h2>
               <p>30-100 booked jobs per month for established service businesses; CPA typically USD 20-100 per booking; 40-60% repeat-customer rate within 24 months.</p>
               <h2 class="cs-font_36 mb-4">Recent client experience</h2>
-              <p>678 Rid Junk (USA) — junk removal service that 3x'd bookings via Google Local + Search Ads. Multiple Pakistani home-services clients.</p>
+              <p>678RidJunk (USA) — junk removal service that 3x'd bookings via Google Local + Search Ads. Multiple Pakistani home-services clients.</p>
               <h2 class="cs-font_36 mb-4">How engagements typically run</h2>
               <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><strong>Discovery (1-2 weeks):</strong> audit your current marketing, define KPIs, scope the work</li><li style="margin-bottom:10px;"><strong>Setup (weeks 2-4):</strong> launch campaigns, build landing pages, set up tracking</li><li style="margin-bottom:10px;"><strong>Optimization (months 2-12):</strong> monthly reviews, A/B testing, iteration</li><li style="margin-bottom:10px;"><strong>Reporting:</strong> weekly written status + monthly performance review with named strategist</li></ul>
             <h2 class="cs-font_36 mb-4 mt-5">Frequently Asked Questions</h2>
@@ -65,37 +65,37 @@ $seo_desc = "Marketing for Home Services Businesses from Apex Marketings. We ser
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../industries/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">All Industries</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">All Industries</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Other verticals we serve</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">All Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">All Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">What we deliver</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../case-studies/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Real client work</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Transparent rates</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../process/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Process</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Process</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">How engagements run</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free estimate</p>
           </a>
         </div>

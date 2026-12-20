@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "Performance Marketing & ROAS: Measure What Matters";
 $seo_desc = "ROAS explained with worked examples: breakeven ROAS from your margin, why platform-reported numbers overstate, and a monthly budget-reallocation routine.";
 ?>
@@ -80,37 +80,37 @@ $seo_desc = "ROAS explained with worked examples: breakeven ROAS from your margi
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../glossary/roas/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">ROAS (Glossary)</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">ROAS (Glossary)</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Quick definition</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../paid-ads-retainer-guide/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Paid Ads Retainer Guide</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Paid Ads Retainer Guide</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Fees vs ad spend</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/ppc-management/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">PPC Management</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">PPC Management</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Google + Meta together</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../ecommerce-marketing-strategy-traffic-repeat-customers/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">E-commerce Marketing Strategy</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">E-commerce Marketing Strategy</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Traffic to repeat customers</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Transparent rates</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free estimate</p>
           </a>
         </div>
@@ -118,6 +118,33 @@ $seo_desc = "ROAS explained with worked examples: breakeven ROAS from your margi
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../performance-marketing-vs-traditional-digital-marketing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Performance Marketing vs Traditional Marketing: The 2026 ROI Playbook</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Understand the fundamental difference: vanity brand metrics vs direct-response performance marketing. Learn blended…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../marketing-attribution-guide/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Marketing Attribution: Knowing What Actually Works</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Marketing attribution explained: models compared, multi-touch vs blended MER, UTM and consent tracking setup…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../paid-ads-retainer-guide/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Paid Ads Retainers: Management Fees vs Ad Spend</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">What you actually pay for with a paid ads agency: management fee vs ad spend, the common fee models, what a good…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

@@ -1,11 +1,12 @@
-﻿<?php
+<?php
 require_once __DIR__ . '/../private/mail.php';
 
 $apex_sub_error = null;
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $email = apex_str(isset($_POST['email']) ? $_POST['email'] : '', 200);
-    if (!apex_honeypot_ok('website')) {
-        // Bot: pretend success, store nothing.
+    if (!apex_honeypot_ok('website') || !apex_time_ok(1, 86400)) {
+        // Bot or blind direct POST: pretend success, store nothing, send no email.
+        apex_spam_log('newsletter', !apex_honeypot_ok('website') ? 'honeypot' : 'missing_or_fast_ts', array('Email' => $email));
         header('Location: ../thank-you/?type=newsletter');
         exit;
     }
@@ -91,6 +92,7 @@ $seo_desc = 'Subscribe to occasional, practical growth marketing tips from Apex 
         <?php endif; ?>
         <form method="post" action="./" class="cs-newsletter_form" style="max-width:420px;margin:0 auto;">
           <input type="text" name="website" autocomplete="off" tabindex="-1" aria-hidden="true" style="position:absolute;left:-9999px;">
+          <?php echo apex_time_field(); ?>
           <input type="hidden" name="source" value="subscribe-page">
           <input type="email" name="email" class="cs-newsletter_input" placeholder="you@company.com" required aria-label="Email address for newsletter">
           <button class="cs-newsletter_btn" type="submit"><span>Subscribe</span></button>

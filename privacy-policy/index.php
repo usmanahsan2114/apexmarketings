@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="no-js" lang="en">
 
 <head>
@@ -64,7 +64,7 @@
         Services.
       </p>
 
-      <h3>SUMMARY OF KEY POINTS</h3>
+      <h2>SUMMARY OF KEY POINTS</h2>
       <p class="text-justify">
         This summary provides highlights from our Privacy Policy. For more detailed information, refer to the specific
         sections listed in our Table of Contents.
@@ -205,7 +205,6 @@
       </p>
       <ul>
         <li><a href="tel:+923392012739">+92 339 2012739 (PAK)</a></li>
-        <li><a href="tel:+923095273505">+92 309 5273505 (PAK)</a></li>
         <li><a href="mailto:info@apexmarketings.com">Email: info@apexmarketings.com</a></li>
       </ul>
 

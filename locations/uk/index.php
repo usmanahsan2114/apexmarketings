@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "Digital Marketing for UK-Based Brands | Apex Marketings";
 $seo_desc = "Digital Marketing for UK-Based Brands. SEO, paid ads, social media, and full-service marketing from Apex Marketings for UK-based businesses.";
 ?>
@@ -8,7 +8,7 @@ $seo_desc = "Digital Marketing for UK-Based Brands. SEO, paid ads, social media,
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Locations","item":"https://apexmarketings.com/locations/"},{"@type":"ListItem","position":3,"name":"Uk","item":"https://apexmarketings.com/locations/uk/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":["ProfessionalService","LocalBusiness"],"@id":"https://apexmarketings.com/locations/uk/#service","name":"Apex Marketings \u2014 UK","description":"Digital marketing services for UK-based clients.","provider":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com/"},"areaServed":{"@type":"Country","name":"United Kingdom"},"url":"https://apexmarketings.com/locations/uk/"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":"https://apexmarketings.com/locations/uk/#service","name":"Apex Marketings — UK","description":"Digital marketing services for UK-based clients.","provider":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com/"},"areaServed":{"@type":"Country","name":"United Kingdom"},"url":"https://apexmarketings.com/locations/uk/"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do you have a UK office?","acceptedAnswer":{"@type":"Answer","text":"Our headquarters is in Rawalpindi, Pakistan. We don't maintain offices elsewhere; international work is delivered remotely with weekly demos and milestone check-ins. We can visit for major milestones when scope justifies travel costs."}},{"@type":"Question","name":"What's your typical engagement size?","acceptedAnswer":{"@type":"Answer","text":"Starting from USD 800/month for a focused retainer (SEO or paid ads only). Full-service retainers typically USD 2,000-6,000/month. One-off projects from USD 1,500."}},{"@type":"Question","name":"Can you serve UK business hours?","acceptedAnswer":{"@type":"Answer","text":"Yes \u2014 we maintain dedicated overlap windows with UK business hours. Daily standup calls scheduled in your time zone."}},{"@type":"Question","name":"Do you sign NDAs?","acceptedAnswer":{"@type":"Answer","text":"Yes, mutual NDAs are signed before any technical or financial discussion. Standard 3-year confidentiality term, your template or ours."}}]}</script>
 </head>
 <body>
@@ -67,37 +67,37 @@ $seo_desc = "Digital Marketing for UK-Based Brands. SEO, paid ads, social media,
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Transparent rates</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../process/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Process</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Process</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">How engagements run</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../trust/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Trust & Security</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Trust & Security</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">NDAs and data handling</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../industries/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Industries</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Industries</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Verticals we serve</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../contact/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Talk to our team</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free estimate</p>
           </a>
         </div>
@@ -105,6 +105,33 @@ $seo_desc = "Digital Marketing for UK-Based Brands. SEO, paid ads, social media,
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Other Markets We Serve</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../usa/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing for USA-Based Brands</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Digital Marketing for USA-Based Brands. SEO, paid ads, social media, and full-service marketing from Apex Marketings…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../canada/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing for Canada (Toronto, Vancouver)</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">SEO, Google and Meta Ads, and social media for Canadian brands from Apex Marketings, delivered remotely with…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../gcc/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Agency for GCC Businesses</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">SEO, Google and Meta Ads, and bilingual Arabic and English campaigns for brands in the UAE, Saudi Arabia, Qatar…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

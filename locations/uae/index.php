@@ -20,7 +20,7 @@ $seo_desc = "Digital marketing for UAE brands in Dubai, Abu Dhabi and Sharjah: r
         ]
       },
       {
-        "@type": "ProfessionalService",
+        "@type":"Service",
         "@id": "https://apexmarketings.com/locations/uae/#agency",
         "name": "Apex Marketings — UAE Digital Marketing & Real Estate Growth",
         "description": "Enterprise performance marketing, off-plan real estate lead funnels, bilingual Google & Meta advertising, and SEO for brands across Dubai, Abu Dhabi, and Sharjah.",
@@ -228,6 +228,7 @@ $seo_desc = "Digital marketing for UAE brands in Dubai, Abu Dhabi and Sharjah: r
               </p>
             </div>
 
+            <p>Working across the Gulf? Our <a href="../gcc/">GCC marketing overview</a> compares all six markets and covers Qatar, Kuwait, Oman and Bahrain.</p>
             <div style="margin-top:60px;padding:30px;background:#151515;border-radius:12px;border:1px solid #262626;text-align:center;">
               <h3 class="cs-font_28 cs-white_color" style="margin-top:0;margin-bottom:12px;">Scale Your UAE Brand with Precision Marketing</h3>
               <p style="max-width:600px;margin:0 auto 20px;color:#aaa;">
@@ -243,6 +244,39 @@ $seo_desc = "Digital marketing for UAE brands in Dubai, Abu Dhabi and Sharjah: r
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Other Markets We Serve</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../gcc/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Agency for GCC Businesses</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">SEO, Google and Meta Ads, and bilingual Arabic and English campaigns for brands in the UAE, Saudi Arabia, Qatar…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../saudi-arabia/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing for Saudi Arabia (Riyadh, Jeddah)</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Arabic-first SEO, Google and Meta Ads, and social media for Saudi brands from Apex Marketings, delivered remotely…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../qatar/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing for Qatar (Doha)</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Bilingual SEO, Google and Meta Ads, and LinkedIn campaigns for brands in Doha and across Qatar, from Apex Marketings…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../oman/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing for Oman (Muscat)</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Bilingual SEO, Google and Meta Ads for tourism, logistics and B2B brands in Muscat and across Oman, from Apex…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

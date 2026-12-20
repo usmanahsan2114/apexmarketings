@@ -1051,3 +1051,179 @@ pre, code {
   }
 }
 
+/* ==========================================================================
+   GLOBAL UI/UX, HEADER, HERO FOLD, CONTRAST & RESPONSIVE FIXES
+   ========================================================================== */
+
+/* 1. Brand logo square/proportional box across header and drawer */
+.cs-site_branding img,
+.cs-main_header .cs-site_branding img {
+  width: auto !important;
+  height: 46px !important;
+  max-height: 46px !important;
+  object-fit: contain;
+  display: block;
+}
+.cs-side_header .cs-site_branding img,
+.cs-footer_item .cs-text_widget img {
+  width: auto !important;
+  max-width: 140px;
+  height: auto !important;
+  object-fit: contain;
+}
+@media (max-width: 991px) {
+  .cs-site_branding img,
+  .cs-main_header .cs-site_branding img {
+    height: 36px !important;
+    max-height: 36px !important;
+  }
+  .cs-main_header_in {
+    position: relative;
+    min-height: 70px;
+  }
+  /* Keep hamburger anchored inside the header bar rather than fixed mid-screen */
+  .cs-site_header.cs-style1 .cs-munu_toggle {
+    position: absolute !important;
+    top: 50% !important;
+    right: 12px !important;
+    transform: translateY(-50%) !important;
+    margin-top: 0 !important;
+    z-index: 20 !important;
+  }
+  .cs-site_header.cs-style1 .cs-main_header_right {
+    padding-right: 48px;
+  }
+  .cs-site_header.cs-style1 .apex-header-cta {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}
+
+/* 2. Mobile / tablet hero: never clip H1 above viewport and keep CTAs reachable */
+@media (max-width: 1199px) {
+  .cs-hero.cs-style1 {
+    height: auto !important;
+    min-height: min(640px, 90svh) !important;
+    padding: 136px 0 88px !important;
+    display: flex !important;
+    align-items: center !important;
+  }
+  .cs-hero.cs-style1 .cs-hero_title {
+    font-size: clamp(34px, 5.4vw, 60px) !important;
+    line-height: 1.2 !important;
+    margin-bottom: 22px !important;
+  }
+}
+@media (max-width: 767px) {
+  .cs-hero.cs-style1 {
+    display: block !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 104px 0 84px !important;
+  }
+  .cs-hero.cs-style1 .container,
+  .cs-hero.cs-style1 .cs-hero_text {
+    height: auto !important;
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+  .cs-hero.cs-style1 .cs-hero_title {
+    font-size: clamp(26px, 7.1vw, 36px) !important;
+    line-height: 1.18 !important;
+    margin-bottom: 14px !important;
+  }
+  .cs-hero.cs-style1 .cs-hero_subtitle {
+    font-size: 14.5px !important;
+    line-height: 1.55 !important;
+    margin-bottom: 16px !important;
+  }
+  .cs-hero.cs-style1 .cs-hero_btns {
+    margin-top: 18px !important;
+    gap: 10px !important;
+  }
+  .cs-hero.cs-style1 .cs-down_btn {
+    display: none !important;
+  }
+}
+
+/* 3. WCAG contrast fixes for amber CTA buttons & dark-theme card subtitles */
+.cs-btn.cs-style1:not(.cs-type1):not([style*="background:#1"]):not([style*="background: #1"]):not([style*="background:transparent"]):not([style*="background: transparent"]):not([style*="background:#0"]):not([style*="background: #0"]),
+.cs-newsletter.cs-style1 .cs-newsletter_btn,
+.cs-newsletter_btn {
+  background-color: #e6ad02;
+  color: #111111 !important;
+  font-weight: 700;
+}
+.cs-btn.cs-style1:not(.cs-type1):not([style*="background:#1"]):not([style*="background: #1"]):not([style*="background:transparent"]):not([style*="background: transparent"]) > *,
+.cs-btn.cs-style1:not(.cs-type1):not([style*="background:#1"]):not([style*="background: #1"]):not([style*="background:transparent"]):not([style*="background: transparent"]) span,
+.cs-newsletter_btn > *,
+.cs-newsletter_btn span {
+  color: #111111 !important;
+}
+.cs-btn.cs-style1[style*="background:#1478be"],
+.cs-btn.cs-style1[style*="background:#1e1e1e"] {
+  color: #ffffff !important;
+}
+.cs-btn.cs-style1[style*="background:#1478be"] span,
+.cs-btn.cs-style1[style*="background:#1e1e1e"] span {
+  color: #ffffff !important;
+}
+.cs-btn.cs-style1:not(.cs-type1):hover,
+.cs-btn.cs-style1:not(.cs-type1):hover span {
+  color: #ffffff !important;
+}
+.cs-btn.cs-style1.cs-type1,
+.cs-btn.cs-style1.cs-type1 span {
+  color: #ffffff !important;
+}
+.cs-btn.cs-style1.cs-type1:hover,
+.cs-btn.cs-style1.cs-type1:hover span {
+  color: #111111 !important;
+}
+.cs-newsletter_btn:hover,
+.cs-newsletter_btn:hover span,
+.cs-newsletter.cs-style1 .cs-newsletter_btn:hover,
+.cs-newsletter.cs-style1 .cs-newsletter_btn:hover span {
+  color: #111111 !important;
+}
+.cs-iconbox .cs-iconbox_subtitle,
+.cs-iconbox.cs-style1 .cs-iconbox_subtitle {
+  color: #d6dde6 !important;
+  opacity: 1 !important;
+}
+.hover-icon {
+  color: #e6ad02 !important;
+}
+
+/* 4. Portfolio titles visible on touch devices without hover */
+@media (hover: none), (max-width: 991px) {
+  .cs-portfolio.cs-style1 .cs-portfolio_info,
+  .cs-portfolio.cs-style1 .cs-portfolio_title,
+  .cs-portfolio.cs-style1 .cs-portfolio_subtitle,
+  .cs-portfolio.cs-style1 .cs-portfolio_info_bg {
+    opacity: 1 !important;
+    transform: none !important;
+    left: 0 !important;
+  }
+  .cs-portfolio.cs-style1 .cs-portfolio_info_bg {
+    background: linear-gradient(180deg, rgba(10, 14, 20, 0.15) 0%, rgba(10, 14, 20, 0.88) 70%, rgba(10, 14, 20, 0.96) 100%) !important;
+  }
+}
+
+/* 5. Responsive table wrappers & overflow guards */
+html, body {
+  overflow-x: clip;
+}
+.aur-table-wrap,
+.table-responsive {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+@media (max-width: 768px) {
+  body {
+    padding-bottom: 68px;
+  }
+}
+

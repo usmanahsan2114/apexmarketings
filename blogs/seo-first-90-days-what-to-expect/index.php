@@ -82,37 +82,37 @@ $seo_type = "article";
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../services/seo-services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Technical, local and content SEO</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/local-seo/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local SEO</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local SEO</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Rank in Maps and near-me searches</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../zero-to-page-one-gcc-2-month-b2b-seo-playbook/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">GCC SEO Case Study</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">GCC SEO Case Study</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Zero to page one in two months</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../seo-vs-paid-ads-which-growth-channel/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO vs Paid Ads</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO vs Paid Ads</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Which channel to start with</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/seo/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is SEO?</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is SEO?</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Plain-English definition</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free 30-minute consultation</p>
           </a>
         </div>
@@ -120,6 +120,45 @@ $seo_type = "article";
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../zero-to-page-one-gcc-2-month-b2b-seo-playbook/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Zero to Page One in the GCC: A 2-Month B2B SEO Playbook</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">How a B2B exporter went from 0 organic visitors to 124 sessions/month and page-1 GCC rankings in two months — the…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../digital-marketing-checklist-new-website/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Checklist for a New Website: The First 90 Days</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Complete 90-day digital marketing checklist for a new website. Setup, technical foundations, content, paid ads…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../local-seo-pakistani-businesses/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local SEO for Pakistani Businesses: A Practical 2026 Guide</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Practical local SEO playbook for Pakistani businesses in 2026: Google Business Profile, local citations, reviews…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../international-seo-guide-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">International SEO: Ranking Across Multiple Countries</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Practical international SEO guide: hreflang, ccTLD vs subdomain vs subfolder, geo-targeting, localization, local…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../ecommerce-seo-guide-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">E-Commerce SEO: A Practical 2026 Guide</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Practical e-commerce SEO guide for 2026: site architecture, faceted navigation, category vs product pages, Product…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

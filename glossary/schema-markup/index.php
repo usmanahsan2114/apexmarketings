@@ -1,5 +1,5 @@
-﻿<?php
-$seo_title = "What is Schema Markup (Structured Data)? | Apex Marketings Glossary";
+<?php
+$seo_title = 'What Is Schema Markup (Structured Data)? | Apex Marketings';
 $seo_desc = "Schema markup is structured data code that helps search engines and AI engines understand your page content so it can earn richer, more visible results.";
 ?>
 <!DOCTYPE html>
@@ -81,37 +81,37 @@ $seo_desc = "Schema markup is structured data code that helps search engines and
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../glossary/technical-seo/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Technical SEO</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Technical SEO</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">The engineering side of SEO, including where schema markup is implemented.</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/seo/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">The broader practice of ranking higher in unpaid search results.</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/serp/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SERP</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SERP</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">The results page where rich results from schema markup appear.</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/seo-services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Related Apex Marketings service</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">All marketing terms</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free consultation</p>
           </a>
         </div>
@@ -119,6 +119,33 @@ $seo_desc = "Schema markup is structured data code that helps search engines and
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Related Terms</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../technical-seo/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is Technical SEO?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Technical SEO is the engineering side of SEO — site speed, mobile experience, schema markup, indexability, and the…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../featured-snippet/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is a featured snippet?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A featured snippet is the boxed answer Google shows at the top of search results, position zero. Learn the types and…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../serp/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is the SERP (Search Engine Results Page)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">The SERP is the page Google or Bing shows after a search — mixing organic links, ads, map packs, featured snippets…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

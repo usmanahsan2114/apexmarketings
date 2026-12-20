@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "Marketing Glossary | Apex Marketings — Plain-English Definitions";
 $seo_desc = "Plain-English definitions of common digital marketing, SEO, paid-ads, and analytics terms. Maintained by the Apex Marketings team.";
 ?>
@@ -59,37 +59,37 @@ $seo_desc = "Plain-English definitions of common digital marketing, SEO, paid-ad
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">What we deliver</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../blogs/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Blog</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Blog</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Long-form articles</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../case-studies/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Real client work</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Transparent rates</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../contact/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Talk to our team</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free estimate</p>
           </a>
         </div>

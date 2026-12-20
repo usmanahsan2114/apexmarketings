@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "Instagram Growth for Brands in 2026: A Working Playbook";
 $seo_desc = "Practical Instagram growth playbook for brands in 2026. Reels, collaborations, hashtag strategy, content cadence, and the metrics that actually matter.";
 ?>
@@ -75,37 +75,37 @@ $seo_desc = "Practical Instagram growth playbook for brands in 2026. Reels, coll
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../services/instagram-growth/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Instagram Growth Service</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Instagram Growth Service</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Dedicated Instagram retainer</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/social-media-management/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Social Media Management</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Social Media Management</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Full social retainer</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../blogs/social-media-management-pricing-guide-small-businesses/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Social Media Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Social Media Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;"><a href="/pricing/" style="text-decoration:underline;">Pricing</a> breakdown</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/meta-ads-management/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Meta Ads Management</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Meta Ads Management</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Paid Instagram + Facebook</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../blogs/ecommerce-marketing-strategy-traffic-repeat-customers/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">E-Commerce Marketing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">E-Commerce Marketing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">E-commerce social play</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free Instagram audit</p>
           </a>
         </div>
@@ -113,6 +113,33 @@ $seo_desc = "Practical Instagram growth playbook for brands in 2026. Reels, coll
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../social-media-management-pricing-guide-small-businesses/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Social Media Management Pricing Guide for Small Businesses 2026</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Real social media management pricing for small businesses in 2026. PKR, USD, GBP rates for Instagram, Facebook…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../ecommerce-marketing-strategy-traffic-repeat-customers/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">E-Commerce Marketing Strategy: From First Visit to Repeat Customer</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Real e-commerce marketing playbook for 2026: traffic acquisition, conversion optimization, retention loops, and the…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../google-ads-vs-meta-ads-which-platform-converts-better/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Google Ads vs Meta Ads: Which Platform Converts Better in 2026?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Honest 2026 comparison of Google Ads and Meta Ads: when each converts better, real CPC and CPA benchmarks, and how to…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

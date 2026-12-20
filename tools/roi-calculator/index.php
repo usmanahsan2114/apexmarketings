@@ -1,5 +1,5 @@
 <?php
-$seo_title = "Marketing ROI, ROAS & Break-Even Calculator (Free) | Apex Marketings";
+$seo_title = 'Free ROI, ROAS & Break-Even Calculator | Apex Marketings';
 $seo_desc = "Free marketing ROI calculator: enter ad spend, fees, revenue and gross margin to see ROAS, MER, profit-based ROI and your break-even ROAS in seconds.";
 ?>
 <!DOCTYPE html>

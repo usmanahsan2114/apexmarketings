@@ -1,6 +1,6 @@
 <?php
 $seo_title = "Marketing Budget & ROAS Calculator (Free) | Apex Marketings";
-$seo_desc = "Free interactive marketing budget calculator: estimate your optimal monthly ad spend, agency management retainer, projected CPL, and target ROAS by industry. No signup required.";
+$seo_desc = 'Free marketing budget calculator: estimate monthly ad spend, agency retainer, projected cost per lead and target ROAS by industry. No signup needed.';
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">

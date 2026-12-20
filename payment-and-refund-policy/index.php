@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="no-js" lang="en">
 
 <head>
@@ -66,7 +66,7 @@
       </p>
       <div class="cs-height_30"></div>
 
-      <h3 class="cs-font_28">Eligibility for Refund</h3>
+      <h2 class="cs-font_28">Eligibility for Refund</h2>
       <p class="cs-m0 text-just">
         Clients may be eligible for a refund under the following circumstances:
       </p>

@@ -84,37 +84,37 @@ $seo_type = "article";
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../services/meta-ads-management/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Meta Ads Management</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Meta Ads Management</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Facebook, Instagram and click-to-WhatsApp</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/lead-generation/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Lead Generation</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Lead Generation</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Done-for-you enquiry campaigns</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../how-to-lower-cost-per-lead/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Lower Your Cost Per Lead</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Lower Your Cost Per Lead</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Optimise for qualified leads</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../google-business-profile-optimization-guide/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Google Business Profile Guide</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Google Business Profile Guide</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Win more local enquiries</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../locations/uae/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Marketing in the UAE</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Marketing in the UAE</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Our UAE services</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free 30-minute consultation</p>
           </a>
         </div>
@@ -122,6 +122,39 @@ $seo_type = "article";
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../real-estate-lead-generation-pakistan-dubai/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Real Estate Lead Generation in Pakistan &amp; Dubai (Playbook)</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">How property developers and agencies in Pakistan and Dubai can generate qualified buyer leads with Google Ads, Meta…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../digital-marketing-for-small-businesses-rawalpindi-islamabad/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing for Small Businesses in Rawalpindi &amp; Islamabad</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A practical guide for small businesses in Rawalpindi and Islamabad: Google Business Profile, local SEO, area-targeted…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../email-marketing-automation-guide-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Email Marketing &amp; Automation: A Practical 2026 Guide</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A practical 2026 email marketing guide: ethical list building, segmentation, lifecycle automation (welcome, nurture…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../google-business-profile-optimization-guide/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Google Business Profile Optimization: 2026 Guide</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Step-by-step Google Business Profile optimization for 2026: verify, pick categories, add photos, earn reviews…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

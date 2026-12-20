@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $apex_ty_type = isset($_GET['type']) ? preg_replace('/[^a-z\-]/', '', strtolower((string) $_GET['type'])) : 'contact';
 $apex_ty_copy = array(
     'contact' => array(

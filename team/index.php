@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "Team | Apex Marketings — Senior Strategists & Specialists";
 $seo_desc = "Meet the senior strategists, paid-ads specialists, SEO experts, and creative team behind Apex Marketings. Based in Rawalpindi, serving clients worldwide.";
 ?>
@@ -56,7 +56,7 @@ $seo_desc = "Meet the senior strategists, paid-ads specialists, SEO experts, and
               <h2 class="cs-font_36 mb-4">How we hire</h2>
               <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><strong>Portfolio review:</strong> past work, real client examples, measurable results</li><li style="margin-bottom:10px;"><strong>Strategy interview:</strong> 60-90 min with a senior strategist — diagnose a sample brief</li><li style="margin-bottom:10px;"><strong>Take-home assignment:</strong> small but representative project (4-8 hours)</li><li style="margin-bottom:10px;"><strong>Reference check:</strong> always; we call former employers and clients</li><li style="margin-bottom:10px;"><strong>Culture fit:</strong> written-first communication, agency to flag risk, intellectual honesty</li></ul>
               <h2 class="cs-font_36 mb-4">Working at Apex Marketings</h2>
-              <p>We don't operate as a body shop. Strategists at Apex own their accounts from kickoff to renewal, write proposals, lead client reviews, and contribute to internal tooling. Our team includes specialists who have grown into senior roles over multiple years. If that sounds like the kind of agency you want to work at, see <a href="https://www.linkedin.com/company/apex-itsolutions-pvt-ltd/" target="_blank" rel="noopener">our LinkedIn careers</a> for open roles.</p>
+              <p>We don't operate as a body shop. Strategists at Apex own their accounts from kickoff to renewal, write proposals, lead client reviews, and contribute to internal tooling. Our team includes specialists who have grown into senior roles over multiple years. If that sounds like the kind of agency you want to work at, <a href="../contact/">reach out to our hiring team</a> or email <a href="mailto:info@apexmarketings.com">info@apexmarketings.com</a> with your portfolio.</p>
               <h2 class="cs-font_36 mb-4">Cross-team with Apex IT Solutions</h2>
               <p>Many marketing engagements need technical work too — landing pages, custom analytics, website rebuilds, marketing automation backends. For those, we collaborate with our sister company <a href="https://www.apexitsolutions.co/" target="_blank" rel="noopener">Apex IT Solutions</a>, which handles software engineering, DevOps, custom development, and 3D production. The two firms share leadership and engineering DNA but specialize separately so that each delivers expert work in its lane.</p>
             <h2 class="cs-font_36 mb-4 mt-5">Frequently Asked Questions</h2>
@@ -79,37 +79,37 @@ $seo_desc = "Meet the senior strategists, paid-ads specialists, SEO experts, and
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../about/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">About Apex Marketings</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">About Apex Marketings</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Company background</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../process/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Our Process</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Our Process</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">How engagements run</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">What we deliver</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../locations/rawalpindi/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Locations</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Locations</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Our Rawalpindi HQ</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../contact/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Start a conversation</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../case-studies/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Work the team has shipped</p>
           </a>
         </div>

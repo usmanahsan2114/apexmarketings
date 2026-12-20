@@ -1,6 +1,6 @@
-﻿<?php
+<?php
 $seo_title = "Marketing Attribution: Knowing What Actually Works";
-$seo_desc = "Marketing attribution explained: models compared, multi-touch vs blended MER, UTM and consent tracking setup, server-side caveats, and the mistakes that waste budget.";
+$seo_desc = 'Marketing attribution explained: multi-touch models, blended MER vs ROAS, UTM standards, server-side tracking, and avoiding ad-spend waste.';
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
@@ -88,37 +88,37 @@ $seo_desc = "Marketing attribution explained: models compared, multi-touch vs bl
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../glossary/attribution-model/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Attribution Model</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Attribution Model</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">What it means</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/roas/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">ROAS</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">ROAS</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Return on ad spend</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/utm-tracking/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">UTM Tracking</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">UTM Tracking</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Campaign tagging</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/ppc-management/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">PPC Management</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">PPC Management</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Paid ads, managed</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/conversion-rate-optimization/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Conversion Rate Optimization</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Conversion Rate Optimization</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Turn traffic into sales</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Marketing Glossary</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Marketing Glossary</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Plain-English terms</p>
           </a>
         </div>
@@ -126,6 +126,33 @@ $seo_desc = "Marketing attribution explained: models compared, multi-touch vs bl
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../performance-marketing-roas-guide/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Performance Marketing &amp; ROAS: Measure What Matters</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">ROAS explained with worked examples: breakeven ROAS from your margin, why platform-reported numbers overstate, and a…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../performance-marketing-vs-traditional-digital-marketing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Performance Marketing vs Traditional Marketing: The 2026 ROI Playbook</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Understand the fundamental difference: vanity brand metrics vs direct-response performance marketing. Learn blended…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../paid-ads-retainer-guide/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Paid Ads Retainers: Management Fees vs Ad Spend</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">What you actually pay for with a paid ads agency: management fee vs ad spend, the common fee models, what a good…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

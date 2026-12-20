@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="no-js" lang="en">
 
 <head>
@@ -57,23 +57,21 @@
       <div class="row">
         <div class="col-lg-6">
           <div class="cs-section_heading cs-style1">
-            <h3 class="cs-section_subtitle">
+            <p class="cs-section_subtitle">
               Marketing
-            </h3>
+            </p>
             <h1 class="cs-section_title">
               Leads Generation for Consulting Company
             </h1>
             <div class="cs-height_40 cs-height_lg_20"></div>
-            <p>
-
-              We executed a targeted ad campaign to generate leads for a consulting company, focusing on maximizing reach and engagement while optimizing ad spend.
+            <p>We executed a targeted ad campaign to generate leads for a consulting company, focusing on maximizing reach and engagement while optimizing ad spend.
 
 
-              <li>Total Amount Spent: Rs8,360.67</li>
+              </p><ul class="cs-mp0" style="padding-left:20px;list-style:disc;margin:12px 0;line-height:1.8;"><li>Total Amount Spent: Rs8,360.67</li>
               <li>Messaging Conversations Started: 325</li>
               <li>Cost Per Messaging Conversation: Rs25.73</li>
 
-              <br>
+              </ul><p><br>
               Increased lead generation and potential client engagement.
               <br>
               Enhanced brand visibility and reputation within the consulting industry.            
@@ -155,6 +153,43 @@
   </section>
   <!-- End CTA -->
   <!-- Start Footer -->
+  <section class="cs-spacing" style="padding:10px 0 40px;" data-apex-enriched="am-port-detail-v1">
+  <div class="container">
+    <div style="background:#141820;border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:30px;">
+      <h2 class="cs-font_28 cs-white_color mb-3">Campaign Execution &amp; Scaling Methodology</h2>
+      <p style="color:#d6dde6;line-height:1.75;margin-bottom:14px;">Every paid campaign at Apex Marketings follows a strict testing cadence: separating cold prospecting creatives from dynamic retargeting, validating UTM and server-side pixel attribution, pruning non-converting placements weekly, and tightening landing-page messaging so higher click intent translates directly into qualified leads and lower cost per acquisition.</p>
+      <p style="color:#d6dde6;line-height:1.75;margin:0;">Launching paid acquisition in the UAE, Saudi Arabia, UK, US, or Pakistan? Review our <a href="../../pricing/" style="color:#e6ad02;text-decoration:underline;">retainer pricing</a> or <a href="../../quote/?service=Performance+Marketing" style="color:#e6ad02;text-decoration:underline;">request a campaign proposal</a> within 24 hours.</p>
+    </div>
+  </div>
+<div class="container" style="margin-top:12px;" data-apex-topup="v2"><p style="color:#d6dde6;line-height:1.7;">Beyond top-line campaign clicks or lead volume, our optimization workflow audits post-click page speed, mobile thumb-zone CTA visibility, form friction, and CRM qualification feedback loops so ad budgets compound smoothly across competitive Gulf, Western, and regional audiences.</p></div>
+</section>
+<!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">More Campaign Results</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../link-clicks-performance/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Link Clicks Performance – Apex Marketings</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Apex Marketings drove high link click rates and engagement for an e-commerce store with a cost-efficient digital ad…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../monthly-revenue-of-e-commerce-store/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Monthly Revenue Growth Case Study – E-Commerce Store Scaling</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">How Apex Marketings achieved an 806% monthly revenue increase and 1.8% conversion rate for an online store through…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../shopify-store-sales/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Shopify Store Sales Scaling &amp; Performance Case Study</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Discover how Apex Marketings generated Rs 688,275 in sales across 152 orders and 10,701 store sessions with…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
   <!-- End Footer -->
 

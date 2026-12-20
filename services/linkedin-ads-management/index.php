@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "LinkedIn Ads Management for B2B | Apex Marketings";
 $seo_desc = "LinkedIn Ads management for B2B: role and industry targeting, lead gen forms, and pipeline-focused reporting. Custom-scoped retainers. Pakistan, USA, UK, UAE.";
 ?>

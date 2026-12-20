@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "Marketing Automation – CRM, Email & Lead Nurture";
 $seo_desc = "CRM setup, email sequences, lead scoring, and follow-up automation that stops leads going cold. Scoped per project. Pakistan, USA, UK, UAE.";
 ?>

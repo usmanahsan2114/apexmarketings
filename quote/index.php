@@ -1,13 +1,28 @@
-﻿<?php
+<?php
 require_once __DIR__ . '/../private/mail.php';
 apex_session_boot(); // must run before any output so the CSRF token persists
 
 $apex_quote_error = null;
+$apex_quote_fallback_wa = '';
 $apex_q_types = array('SEO services', 'Google Ads / PPC management', 'Meta Ads (Facebook + Instagram)', 'Social media management', 'E-commerce marketing', 'Lead generation campaign', 'Branding and positioning', 'Website development', 'Marketing automation', 'Full digital strategy', 'Not sure / other');
 $apex_q_budgets = array('Under USD 500 / month', 'USD 500 - 1,500 / month', 'USD 1,500 - 5,000 / month', 'USD 5,000 - 15,000 / month', 'USD 15,000+ / month', 'One-time project budget (no monthly commit)', 'Need help estimating');
 $apex_q_timelines = array('ASAP — within 2 weeks', '1 month', '2-3 months', '3-6 months', 'Flexible');
-$apex_q_locations = array('Pakistan', 'United States', 'United Kingdom', 'UAE', 'Saudi Arabia', 'Canada', 'Other');
+$apex_q_locations = array('UAE', 'Saudi Arabia', 'Qatar', 'Kuwait', 'Oman', 'Bahrain', 'United States', 'United Kingdom', 'Canada', 'Europe', 'Pakistan', 'Other');
 $apex_old = array('project_type' => '', 'budget' => '', 'timeline' => '', 'location' => '', 'description' => '', 'name' => '', 'email' => '', 'company' => '', 'phone' => '');
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+    $q_svc = isset($_GET['service']) ? apex_str($_GET['service'], 80) : '';
+    $q_bud = isset($_GET['budget']) ? apex_str($_GET['budget'], 80) : '';
+    $q_mkt = isset($_GET['market']) ? apex_str($_GET['market'], 80) : '';
+    foreach ($apex_q_types as $t) {
+        if ($q_svc !== '' && (strcasecmp($t, $q_svc) === 0 || stripos($t, $q_svc) !== false)) { $apex_old['project_type'] = $t; break; }
+    }
+    foreach ($apex_q_budgets as $b) {
+        if ($q_bud !== '' && (strcasecmp($b, $q_bud) === 0 || stripos($b, $q_bud) !== false)) { $apex_old['budget'] = $b; break; }
+    }
+    foreach ($apex_q_locations as $loc) {
+        if ($q_mkt !== '' && (strcasecmp($loc, $q_mkt) === 0 || stripos($loc, $q_mkt) !== false)) { $apex_old['location'] = $loc; break; }
+    }
+}
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $apex_old['project_type'] = apex_str(isset($_POST['project_type']) ? $_POST['project_type'] : '', 80);
     $apex_old['budget'] = apex_str(isset($_POST['budget']) ? $_POST['budget'] : '', 80);
@@ -58,7 +73,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             header('Location: ../thank-you/?type=quote');
             exit;
         }
-        $apex_quote_error = 'Your quote request could not be sent right now. Please email info@apexmarketings.com or use WhatsApp +92 339 2012739.';
+        $waText = "Hi Apex Marketings, I submitted a quote request:\nName: " . $apex_old['name'] . "\nProject: " . $apex_old['project_type'] . "\nBudget: " . $apex_old['budget'] . "\nMarket: " . $apex_old['location'] . "\nGoals: " . substr($apex_old['description'], 0, 300);
+        $apex_quote_fallback_wa = 'https://wa.me/923392012739?text=' . rawurlencode($waText);
+        $apex_quote_error = 'Your brief was saved, though email relay is temporarily busy. Please also tap WhatsApp below or email info@apexmarketings.com for instant response.';
     }
 }
 
@@ -100,24 +117,27 @@ $seo_desc = "Get a free digital marketing project quote from Apex Marketings. An
             </div>
             <style>article a {color:rgb(20,120,190);text-decoration:underline;} article h2 {margin-top:48px;} article h3 {margin-top:32px;}</style>
             <h2 class="cs-font_36 mb-4">Quick quote request</h2>
-            <p style="font-size: 15px; color: #555; font-weight: 500; margin-bottom: 20px;">
-              <span style="color:#25D366;">✔</span> No commitment required &nbsp;&nbsp;|&nbsp;&nbsp; <span style="color:#25D366;">⚡</span> We reply within 24 hours
+            <p style="font-size: 15px; color: #cbd5e1; font-weight: 500; margin-bottom: 20px;">
+              <span style="color:#25D366;">✔</span> No commitment required &nbsp;&nbsp;|&nbsp;&nbsp; <span style="color:#25D366;">⚡</span> We reply within 24 hours (USD · AED · SAR · GBP invoicing)
             </p>
             <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-bottom:24px;padding:12px 16px;border-radius:10px;border:1px solid rgba(230,173,2,0.4);background:rgba(230,173,2,0.08);font-size:14px;font-weight:600;color:#eee;">
                 <span>&#10003; Published pricing</span><span>&#10003; You own your ad accounts</span><span>&#10003; Free 30-minute discovery call</span><span>&#10003; <a href="../case-studies/" style="color:#e6ad02;text-decoration:underline;">Real case studies</a></span>
             </div>
 <?php if ($apex_quote_error): ?>
-<div role="alert" style="background:#fdecea;border:1px solid #f5c6cb;color:#721c24;padding:12px 16px;border-radius:6px;max-width:760px;margin:0 auto 20px;">
-  <?php echo htmlspecialchars($apex_quote_error, ENT_QUOTES, 'UTF-8'); ?>
+<div role="alert" style="background:#fdecea;border:1px solid #f5c6cb;color:#721c24;padding:14px 18px;border-radius:8px;max-width:760px;margin:0 auto 20px;">
+  <p style="margin:0;"><?php echo htmlspecialchars($apex_quote_error, ENT_QUOTES, 'UTF-8'); ?></p>
+  <?php if (!empty($apex_quote_fallback_wa)): ?>
+  <p style="margin:10px 0 0;"><a href="<?php echo htmlspecialchars($apex_quote_fallback_wa, ENT_QUOTES, 'UTF-8'); ?>" target="_blank" rel="noopener" style="display:inline-block;padding:8px 16px;background:#25D366;color:#052e16;font-weight:700;border-radius:6px;text-decoration:none;">Send Instantly via WhatsApp</a></p>
+  <?php endif; ?>
 </div>
 <?php endif; ?>
-<form action="./" method="post" id="apex-quote-form" style="background:transparent;padding:32px;border-radius:12px;border:1px solid #eee;max-width:760px;margin:0 auto;">
+<form action="./" method="post" id="apex-quote-form" style="background:transparent;padding:32px;border-radius:12px;border:1px solid #333;max-width:760px;margin:0 auto;">
   <input type="text" name="website" autocomplete="off" tabindex="-1" aria-hidden="true" style="position:absolute;left:-9999px;">
   <?php echo apex_csrf_field(); ?>
 
   <div style="margin-bottom:20px;">
-    <label style="display:block;font-weight:600;margin-bottom:8px;">1. What kind of project?</label>
-    <select name="project_type" required style="width:100%;padding:12px;border:1px solid #ddd;border-radius:6px;font-size:15px;background:#1a1a1a;">
+    <label for="am-q-type" style="display:block;font-weight:600;margin-bottom:8px;">1. What kind of project?</label>
+    <select id="am-q-type" name="project_type" required style="width:100%;padding:12px;border:1px solid #555;border-radius:6px;font-size:15px;background:#1a1a1a;color:#fff;">
       <option value="">Choose…</option>
       <?php foreach ($apex_q_types as $apex_opt): ?>
       <option<?php echo $apex_opt === $apex_old['project_type'] ? ' selected' : ''; ?>><?php echo htmlspecialchars($apex_opt, ENT_QUOTES, 'UTF-8'); ?></option>
@@ -126,8 +146,8 @@ $seo_desc = "Get a free digital marketing project quote from Apex Marketings. An
   </div>
 
   <div style="margin-bottom:20px;">
-    <label style="display:block;font-weight:600;margin-bottom:8px;">2. Approximate monthly marketing budget?</label>
-    <select name="budget" required style="width:100%;padding:12px;border:1px solid #ddd;border-radius:6px;font-size:15px;background:#1a1a1a;">
+    <label for="am-q-budget" style="display:block;font-weight:600;margin-bottom:8px;">2. Approximate monthly marketing budget? <span style="font-weight:400;color:#94a3b8;font-size:13px;">(USD 1,500 ≈ AED 5,500 / SAR 5,625)</span></label>
+    <select id="am-q-budget" name="budget" required style="width:100%;padding:12px;border:1px solid #555;border-radius:6px;font-size:15px;background:#1a1a1a;color:#fff;">
       <option value="">Choose…</option>
       <?php foreach ($apex_q_budgets as $apex_opt): ?>
       <option<?php echo $apex_opt === $apex_old['budget'] ? ' selected' : ''; ?>><?php echo htmlspecialchars($apex_opt, ENT_QUOTES, 'UTF-8'); ?></option>
@@ -136,8 +156,8 @@ $seo_desc = "Get a free digital marketing project quote from Apex Marketings. An
   </div>
 
   <div style="margin-bottom:20px;">
-    <label style="display:block;font-weight:600;margin-bottom:8px;">3. Timeline?</label>
-    <select name="timeline" required style="width:100%;padding:12px;border:1px solid #ddd;border-radius:6px;font-size:15px;background:#1a1a1a;">
+    <label for="am-q-timeline" style="display:block;font-weight:600;margin-bottom:8px;">3. Timeline?</label>
+    <select id="am-q-timeline" name="timeline" required style="width:100%;padding:12px;border:1px solid #555;border-radius:6px;font-size:15px;background:#1a1a1a;color:#fff;">
       <option value="">Choose…</option>
       <?php foreach ($apex_q_timelines as $apex_opt): ?>
       <option<?php echo $apex_opt === $apex_old['timeline'] ? ' selected' : ''; ?>><?php echo htmlspecialchars($apex_opt, ENT_QUOTES, 'UTF-8'); ?></option>
@@ -146,8 +166,8 @@ $seo_desc = "Get a free digital marketing project quote from Apex Marketings. An
   </div>
 
   <div style="margin-bottom:20px;">
-    <label style="display:block;font-weight:600;margin-bottom:8px;">4. Where are you located?</label>
-    <select name="location" required style="width:100%;padding:12px;border:1px solid #ddd;border-radius:6px;font-size:15px;background:#1a1a1a;">
+    <label for="am-q-location" style="display:block;font-weight:600;margin-bottom:8px;">4. Target market / country?</label>
+    <select id="am-q-location" name="location" required style="width:100%;padding:12px;border:1px solid #555;border-radius:6px;font-size:15px;background:#1a1a1a;color:#fff;">
       <option value="">Choose…</option>
       <?php foreach ($apex_q_locations as $apex_opt): ?>
       <option<?php echo $apex_opt === $apex_old['location'] ? ' selected' : ''; ?>><?php echo htmlspecialchars($apex_opt, ENT_QUOTES, 'UTF-8'); ?></option>
@@ -156,25 +176,24 @@ $seo_desc = "Get a free digital marketing project quote from Apex Marketings. An
   </div>
 
   <div style="margin-bottom:20px;">
-    <label style="display:block;font-weight:600;margin-bottom:8px;">5. Tell us about your business and goals (2-4 sentences)</label>
-    <textarea name="description" rows="4" required minlength="20" style="width:100%;padding:12px;border:1px solid #ddd;border-radius:6px;font-size:15px;font-family:inherit;background:#1a1a1a;" placeholder="What do you sell? Who is your customer? What growth result would make this engagement a win?"><?php echo htmlspecialchars($apex_old['description'], ENT_QUOTES, 'UTF-8'); ?></textarea>
+    <label for="am-q-desc" style="display:block;font-weight:600;margin-bottom:8px;">5. Tell us about your business and goals (2-4 sentences)</label>
+    <textarea id="am-q-desc" name="description" rows="4" required minlength="20" style="width:100%;padding:12px;border:1px solid #555;border-radius:6px;font-size:15px;font-family:inherit;background:#1a1a1a;color:#fff;" placeholder="What do you sell? Which GCC/international cities are you targeting? What growth result would make this a win?"><?php echo htmlspecialchars($apex_old['description'], ENT_QUOTES, 'UTF-8'); ?></textarea>
   </div>
 
   <div style="margin-bottom:24px;">
-    <label style="display:block;font-weight:600;margin-bottom:8px;">6. Your contact info</label>
-    <input type="text" name="name" required placeholder="Your name" aria-label="Your name" autocomplete="name" value="<?php echo htmlspecialchars($apex_old['name'], ENT_QUOTES, 'UTF-8'); ?>" style="width:100%;padding:12px;border:1px solid #ddd;border-radius:6px;font-size:15px;margin-bottom:10px;background:#1a1a1a;">
-    <input type="email" name="email" required placeholder="Email" aria-label="Email" autocomplete="email" value="<?php echo htmlspecialchars($apex_old['email'], ENT_QUOTES, 'UTF-8'); ?>" style="width:100%;padding:12px;border:1px solid #ddd;border-radius:6px;font-size:15px;margin-bottom:10px;background:#1a1a1a;">
-    <input type="text" name="company" placeholder="Company (optional)" aria-label="Company" autocomplete="organization" value="<?php echo htmlspecialchars($apex_old['company'], ENT_QUOTES, 'UTF-8'); ?>" style="width:100%;padding:12px;border:1px solid #ddd;border-radius:6px;font-size:15px;margin-bottom:10px;background:#1a1a1a;">
-    <input type="tel" name="phone" placeholder="Phone (optional)" aria-label="Phone" autocomplete="tel" value="<?php echo htmlspecialchars($apex_old['phone'], ENT_QUOTES, 'UTF-8'); ?>" style="width:100%;padding:12px;border:1px solid #ddd;border-radius:6px;font-size:15px;background:#1a1a1a;">
+    <label for="am-q-name" style="display:block;font-weight:600;margin-bottom:8px;">6. Your contact info</label>
+    <input id="am-q-name" type="text" name="name" required placeholder="Your name" aria-label="Your name" autocomplete="name" value="<?php echo htmlspecialchars($apex_old['name'], ENT_QUOTES, 'UTF-8'); ?>" style="width:100%;padding:12px;border:1px solid #555;border-radius:6px;font-size:15px;margin-bottom:10px;background:#1a1a1a;color:#fff;">
+    <input type="email" name="email" required placeholder="Work email" aria-label="Email" autocomplete="email" value="<?php echo htmlspecialchars($apex_old['email'], ENT_QUOTES, 'UTF-8'); ?>" style="width:100%;padding:12px;border:1px solid #555;border-radius:6px;font-size:15px;margin-bottom:10px;background:#1a1a1a;color:#fff;">
+    <input type="text" name="company" placeholder="Company / Website (optional)" aria-label="Company" autocomplete="organization" value="<?php echo htmlspecialchars($apex_old['company'], ENT_QUOTES, 'UTF-8'); ?>" style="width:100%;padding:12px;border:1px solid #555;border-radius:6px;font-size:15px;margin-bottom:10px;background:#1a1a1a;color:#fff;">
+    <input type="tel" name="phone" placeholder="WhatsApp / Phone (e.g. +971 / +966 / +1)" aria-label="Phone" autocomplete="tel" value="<?php echo htmlspecialchars($apex_old['phone'], ENT_QUOTES, 'UTF-8'); ?>" style="width:100%;padding:12px;border:1px solid #555;border-radius:6px;font-size:15px;background:#1a1a1a;color:#fff;">
   </div>
 
   <button type="submit" style="background:rgb(20,120,190);color:#fff;border:none;padding:14px 40px;border-radius:30px;font-size:16px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px;">
     Submit Quote Request
     <svg width="20" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M25.5307 6.53033C25.8236 6.23744 25.8236 5.76256 25.5307 5.46967L20.7577 0.696699C20.4648 0.403806 19.99 0.403806 19.6971 0.696699C19.4042 0.989593 19.4042 1.46447 19.6971 1.75736L23.9397 6L19.6971 10.2426C19.4042 10.5355 19.4042 11.0104 19.6971 11.3033C19.99 11.5962 20.4648 11.5962 20.7577 11.3033L25.5307 6.53033ZM0.000366211 6.75H25.0004V5.25H0.000366211V6.75Z" fill="white"/></svg>
   </button>
-  <p style="margin-top:16px;font-size:13px;color:#888;">By submitting, you agree to our <a href="../privacy-policy/">Privacy Policy</a>. We will respond within 24 hours.</p>
+  <p style="margin-top:16px;font-size:13px;color:#cbd5e1;">By submitting, you agree to our <a href="../privacy-policy/">Privacy Policy</a>. We will respond within 24 hours.</p>
 </form>
-</p>
               <h2 class="cs-font_36 mb-4">What happens after you submit</h2>
               <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><strong>Within 24 hours:</strong> we acknowledge your request and confirm a discovery call time.</li><li style="margin-bottom:10px;"><strong>Within 48 hours:</strong> free 30-minute discovery call with a senior strategist.</li><li style="margin-bottom:10px;"><strong>Within 3-5 days:</strong> written starting-from estimate based on the call.</li><li style="margin-bottom:10px;"><strong>If we proceed:</strong> we run a paid 1-week Discovery Sprint to produce a detailed scope (USD 500-2,000).</li></ul>
               <h2 class="cs-font_36 mb-4">What we will not do</h2>
@@ -199,37 +218,37 @@ $seo_desc = "Get a free digital marketing project quote from Apex Marketings. An
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Starting-from rates for context</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">What we offer</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../process/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Process</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Process</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">How engagements run</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../trust/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Trust & Security</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Trust &amp; Security</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">NDAs and data handling</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../case-studies/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Real work</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../contact/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Or just email us</p>
           </a>
         </div>

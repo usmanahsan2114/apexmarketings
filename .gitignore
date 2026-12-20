@@ -1,3 +1,13 @@
 private/config.php
+private/*.local.php
+private/storage/
+.env
+.env.*
 *.zip
+*.tar.gz
+*.bak
+*.log
 node_modules/
+.claude/
+.codex/
+email_backups/

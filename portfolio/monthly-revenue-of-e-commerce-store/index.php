@@ -79,11 +79,11 @@
       <div class="row">
         <div class="col-lg-7">
           <div class="cs-section_heading cs-style1">
-            <h3 class="cs-section_subtitle">E-Commerce Growth Case Study</h3>
+            <p class="cs-section_subtitle">E-Commerce Growth Case Study</p>
             <h1 class="cs-section_title">Monthly Revenue of E-Commerce Store</h1>
             <div class="cs-height_30 cs-height_lg_20"></div>
             
-            <h3 class="cs-font_24 cs-font_20_sm" style="color: #fff; margin-bottom: 12px;">Executive Overview & Challenge</h3>
+            <h2 class="cs-font_24 cs-font_20_sm" style="color: #fff; margin-bottom: 12px;">Executive Overview & Challenge</h2>
             <p style="font-size: 16px; line-height: 1.7; color: rgba(255,255,255,0.8); margin-bottom: 25px;">
               The client operated an emerging direct-to-consumer e-commerce brand experiencing stagnant monthly revenue and rising customer acquisition costs (CAC). Prior marketing efforts relied heavily on unsegmented cold traffic ads with no retargeting structure or automated abandoned cart flows, leaving qualified shoppers abandoning their carts without converting.
             </p>
@@ -102,7 +102,7 @@
           </h2>
           <div class="apex-kpi-grid">
             <div class="apex-kpi-card">
-              <h4>Rs 287,175.00</h4>
+              <h3>Rs 287,175.00</h3>
               <p>Total Scaled Sales</p>
               <span>+806% Growth</span>
             </div>
@@ -234,10 +234,38 @@
   <div class="cs-height_145 cs-height_lg_80"></div>
   
   <!-- Start Footer -->
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">More Campaign Results</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../shopify-store-sales/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Shopify Store Sales Scaling &amp; Performance Case Study</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Discover how Apex Marketings generated Rs 688,275 in sales across 152 orders and 10,701 store sessions with…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../website-purchases-performance/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Website Purchases &amp; Fulfillment Efficiency Case Study</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Examining website purchase conversions, order processing volume, and fulfillment velocity improvements executed by…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../digital-ad-campaign-for-e-commerce-store/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Ad Campaign for E-Commerce – Apex Marketings</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Apex Marketings boosted traffic and engagement for an e-commerce store with a digital ad campaign, achieving 169 link…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
   <!-- End Footer -->
 
   <!-- Script -->
-  <?php include_once('../../include/script2.php'); ?>
+  <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>
+  <script src="../../assets/js/main.js?v=20260820-aurora1"></script>
 </body>
 </html>

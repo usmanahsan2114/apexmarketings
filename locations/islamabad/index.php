@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "Digital Marketing Agency in Islamabad | Apex Marketings";
 $seo_desc = "Digital Marketing Agency in Islamabad. SEO, paid ads, social media, and full-service marketing from Apex Marketings for Islamabad-based businesses.";
 ?>
@@ -8,7 +8,7 @@ $seo_desc = "Digital Marketing Agency in Islamabad. SEO, paid ads, social media,
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Locations","item":"https://apexmarketings.com/locations/"},{"@type":"ListItem","position":3,"name":"Islamabad","item":"https://apexmarketings.com/locations/islamabad/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":["ProfessionalService","LocalBusiness"],"@id":"https://apexmarketings.com/locations/islamabad/#service","name":"Apex Marketings \u2014 Islamabad","description":"Digital marketing services for Islamabad-based clients.","provider":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com/"},"areaServed":{"@type":"City","name":"Islamabad"},"url":"https://apexmarketings.com/locations/islamabad/"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":"https://apexmarketings.com/locations/islamabad/#service","name":"Apex Marketings — Islamabad","description":"Digital marketing services for Islamabad-based clients.","provider":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com/"},"areaServed":{"@type":"City","name":"Islamabad"},"url":"https://apexmarketings.com/locations/islamabad/"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do you have a Islamabad office?","acceptedAnswer":{"@type":"Answer","text":"Our headquarters is in Rawalpindi, Pakistan. We don't maintain offices elsewhere; international work is delivered remotely with weekly demos and milestone check-ins. We can visit for major milestones when scope justifies travel costs."}},{"@type":"Question","name":"What's your typical engagement size?","acceptedAnswer":{"@type":"Answer","text":"Starting from USD 800/month for a focused retainer (SEO or paid ads only). Full-service retainers typically USD 2,000-6,000/month. One-off projects from USD 1,500."}},{"@type":"Question","name":"Can you serve Islamabad business hours?","acceptedAnswer":{"@type":"Answer","text":"Yes."}},{"@type":"Question","name":"Do you sign NDAs?","acceptedAnswer":{"@type":"Answer","text":"Yes, mutual NDAs are signed before any technical or financial discussion. Standard 3-year confidentiality term, your template or ours."}}]}</script>
 </head>
 <body>
@@ -67,43 +67,43 @@ $seo_desc = "Digital Marketing Agency in Islamabad. SEO, paid ads, social media,
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../blogs/digital-marketing-for-small-businesses-rawalpindi-islamabad/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Small Business Marketing Guide</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Small Business Marketing Guide</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Rawalpindi &amp; Islamabad playbook</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Transparent rates</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../process/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Process</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Process</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">How engagements run</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../trust/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Trust & Security</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Trust & Security</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">NDAs and data handling</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../industries/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Industries</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Industries</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Verticals we serve</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../contact/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Talk to our team</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free estimate</p>
           </a>
         </div>
@@ -111,6 +111,39 @@ $seo_desc = "Digital Marketing Agency in Islamabad. SEO, paid ads, social media,
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Other Markets We Serve</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../rawalpindi/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Agency in Rawalpindi</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Rawalpindi's results-driven digital marketing agency. SEO, Google &amp; Meta Ads, and social media that bring local…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../lahore/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Agency in Lahore</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Performance marketing for Lahore brands: Meta and Google Ads, SEO and e-commerce growth for D2C, fashion and tech…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../karachi/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Agency in Karachi</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Performance marketing for Karachi businesses: B2B and export SEO, Google Ads and e-commerce growth from Apex…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../gcc/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Agency for GCC Businesses</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">SEO, Google and Meta Ads, and bilingual Arabic and English campaigns for brands in the UAE, Saudi Arabia, Qatar…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

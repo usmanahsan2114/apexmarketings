@@ -36,7 +36,9 @@ if (!defined('APEX_MAIL_LOADED')) {
             'SMTP_PASSWORD' => '', 'SMTP_ENCRYPTION' => 'tls',
             'MAIL_FROM' => '', 'MAIL_FROM_NAME' => '',
             'AUTORESPONDER_ENABLED' => false,
+            'AUTORESPONDER_REQUIRE_TURNSTILE' => true,
             'AUTORESPONDER_SUBJECT' => '', 'AUTORESPONDER_BODY' => '',
+            'TURNSTILE_SITE_KEY' => '', 'TURNSTILE_SECRET_KEY' => '',
         );
         $site = is_file(__DIR__ . '/site.php') ? include __DIR__ . '/site.php' : array();
         $local = is_file(__DIR__ . '/config.php') ? include __DIR__ . '/config.php' : array();
@@ -87,19 +89,180 @@ if (!defined('APEX_MAIL_LOADED')) {
         return $_SESSION['apex_csrf'];
     }
 
-    /** Hidden input markup for forms. */
+    /** Per-site deterministic HMAC secret (no session required). */
+    function apex_hmac_secret()
+    {
+        $config = apex_mail_config();
+        return hash('sha256', __DIR__ . '|' . (string) $config['SMTP_PASSWORD'] . '|' . (isset($config['SITE_DOMAIN']) ? (string) $config['SITE_DOMAIN'] : 'apex'));
+    }
+
+    /** Signed render timestamp input — blocks blind direct POSTs & instant bots without sessions. */
+    function apex_time_field()
+    {
+        $ts = (string) time();
+        $sig = hash_hmac('sha256', $ts, apex_hmac_secret());
+        return '<input type="hidden" name="_apex_ts" value="' . $ts . '.' . $sig . '">';
+    }
+
+    /** Verify the signed form timestamp is present, authentic, and within [minSeconds, maxSeconds]. */
+    function apex_time_ok($minSeconds = 2, $maxSeconds = 86400)
+    {
+        $raw = isset($_POST['_apex_ts']) ? (string) $_POST['_apex_ts'] : '';
+        if ($raw === '' || strpos($raw, '.') === false) {
+            return false;
+        }
+        list($tsStr, $sig) = explode('.', $raw, 2);
+        if (!ctype_digit($tsStr)) {
+            return false;
+        }
+        $expected = hash_hmac('sha256', $tsStr, apex_hmac_secret());
+        if (!hash_equals($expected, $sig)) {
+            return false;
+        }
+        $age = time() - (int) $tsStr;
+        return $age >= (int) $minSeconds && $age <= (int) $maxSeconds;
+    }
+
+    /** Optional Cloudflare Turnstile widget — auto-activates when TURNSTILE_SITE_KEY is set in config.php. */
+    function apex_turnstile_field()
+    {
+        $config = apex_mail_config();
+        $siteKey = trim((string) $config['TURNSTILE_SITE_KEY']);
+        if ($siteKey === '') {
+            return '';
+        }
+        static $scriptEmitted = false;
+        $out = '';
+        if (!$scriptEmitted) {
+            $scriptEmitted = true;
+            $out .= '<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>';
+        }
+        $out .= '<div class="cf-turnstile" data-sitekey="' . htmlspecialchars($siteKey, ENT_QUOTES, 'UTF-8') . '" data-theme="auto" style="margin:12px 0;"></div>';
+        return $out;
+    }
+
+    /** Verify Cloudflare Turnstile response when TURNSTILE_SECRET_KEY is configured in config.php. */
+    function apex_turnstile_check()
+    {
+        $config = apex_mail_config();
+        $secret = trim((string) $config['TURNSTILE_SECRET_KEY']);
+        if ($secret === '') {
+            return true;
+        }
+        $resp = isset($_POST['cf-turnstile-response']) ? trim((string) $_POST['cf-turnstile-response']) : '';
+        if ($resp === '') {
+            return false;
+        }
+        $payload = http_build_query(array(
+            'secret'   => $secret,
+            'response' => $resp,
+            'remoteip' => isset($_SERVER['REMOTE_ADDR']) ? (string) $_SERVER['REMOTE_ADDR'] : '',
+        ));
+        $ctx = stream_context_create(array(
+            'http' => array(
+                'method'  => 'POST',
+                'header'  => "Content-Type: application/x-www-form-urlencoded\r\n",
+                'content' => $payload,
+                'timeout' => 6,
+            ),
+        ));
+        $raw = @file_get_contents('https://challenges.cloudflare.com/turnstile/v0/siteverify', false, $ctx);
+        if ($raw === false) {
+            return false;
+        }
+        $decoded = json_decode($raw, true);
+        return is_array($decoded) && !empty($decoded['success']);
+    }
+
+    /**
+     * Precision spam-content filter to prevent bots abusing website forms & triggering
+     * Hostinger/Titan abuse complaints. Returns reason string if spam, or null if clean.
+     */
+    function apex_spam_check(array $fields)
+    {
+        $blob = '';
+        $msg = '';
+        $email = '';
+        $phone = '';
+        foreach ($fields as $k => $v) {
+            $sv = (string) $v;
+            $blob .= ' ' . $sv;
+            $kl = strtolower((string) $k);
+            if ($kl === 'message' || $kl === 'project' || $kl === 'details') {
+                $msg .= ' ' . $sv;
+            } elseif ($kl === 'email') {
+                $email = strtolower(trim($sv));
+            } elseif ($kl === 'phone') {
+                $phone = preg_replace('/\D/', '', $sv);
+            }
+        }
+        $rules = array(
+            'spam_shortener_url' => '/(?:telegra\.ph|t\.me\/|bit\.ly\/|tinyurl\.com\/|rb\.gy\/|cutt\.ly\/)/i',
+            'spam_money_scam'    => '/(?:(?:earn|discover|yield\s+results\s+of)\s+\$\s*[0-9,]{4,}|\$\s*[0-9,]{8,}\s*(?:per\s*month|\/\s*mo|monthly|opportunity|effortlessly))/i',
+            'spam_news_scam'     => '/read\s+the\s+news\s+and\s+(?:discover|yield|earn|note)/i',
+            'spam_cold_pitch'    => '/(?:ai\s+voice\s+calling\s+starting\s+from|backlink\s+gives\s+no\s+warning|introducing\s+free\s+b2b\s+data|uk-only\s+database\s+covering)/i',
+            'spam_bot_family'    => '/(?:new\s+york\s+savings|scituate\s+capital).*@team\.[a-z0-9-]+\.co/is',
+        );
+        foreach ($rules as $reason => $pattern) {
+            if (preg_match($pattern, $blob)) {
+                return $reason;
+            }
+        }
+        if ($phone === '9147049869' && preg_match('/@team\.[a-z0-9-]+\.co$/i', $email)) {
+            return 'spam_bot_rotating_domain';
+        }
+        if ($msg !== '' && preg_match_all('/https?:\/\/[^\s]+/i', $msg, $m) >= 3) {
+            return 'spam_excessive_urls';
+        }
+        // Strip URLs before checking extreme keyboard-mash gibberish (e.g. jfeuwgduwefhw / fuhefyugewfhqwyfuewu)
+        $noUrls = preg_replace('/https?:\/\/[^\s]+/i', ' ', $msg);
+        if ($noUrls !== '' && (preg_match('/[bcdfghjklmnpqrstvwxz]{7,}/i', $noUrls) || preg_match('/(?:fhqw|qwyf|wgdu|efhw|uhwf)/i', $noUrls))) {
+            return 'spam_gibberish';
+        }
+        return null;
+    }
+
+    /** Record blocked spam attempt safely in private/storage/spam-blocked.log. */
+    function apex_spam_log($formType, $reason, array $fields)
+    {
+        $dir = apex_private_dir() . '/storage';
+        if (!is_dir($dir) && !@mkdir($dir, 0775, true)) {
+            return;
+        }
+        $entry = array(
+            'time'   => date('c'),
+            'form'   => $formType,
+            'reason' => $reason,
+            'ip'     => isset($_SERVER['REMOTE_ADDR']) ? $_SERVER['REMOTE_ADDR'] : '',
+            'email'  => isset($fields['Email']) ? (string) $fields['Email'] : '',
+            'name'   => isset($fields['Name']) ? (string) $fields['Name'] : '',
+        );
+        @file_put_contents($dir . '/spam-blocked.log', json_encode($entry) . "\n", FILE_APPEND | LOCK_EX);
+    }
+
+    /** Hidden input markup for forms (CSRF + signed time-trap + optional Turnstile widget). */
     function apex_csrf_field()
     {
         return '<input type="hidden" name="_token" value="'
-            . htmlspecialchars(apex_csrf_token(), ENT_QUOTES, 'UTF-8') . '">';
+            . htmlspecialchars(apex_csrf_token(), ENT_QUOTES, 'UTF-8') . '">'
+            . apex_time_field()
+            . apex_turnstile_field();
     }
 
-    /** Validate the posted CSRF token. */
+    /** Validate posted CSRF token, minimum human fill time, and optional Turnstile token. */
     function apex_csrf_check($posted)
     {
         apex_session_boot();
-        return is_string($posted) && !empty($_SESSION['apex_csrf'])
-            && hash_equals($_SESSION['apex_csrf'], $posted);
+        if (!is_string($posted) || empty($_SESSION['apex_csrf']) || !hash_equals($_SESSION['apex_csrf'], $posted)) {
+            return false;
+        }
+        if (isset($_POST['_apex_ts']) && !apex_time_ok(2, 86400)) {
+            return false;
+        }
+        if (!apex_turnstile_check()) {
+            return false;
+        }
+        return true;
     }
 
     /** True when the honeypot field is untouched (i.e. probably human). */
@@ -275,6 +438,12 @@ if (!defined('APEX_MAIL_LOADED')) {
         $replyToName = isset($opts['replyToName']) ? apex_str($opts['replyToName'], 120) : '';
         $to = !empty($opts['to']) ? apex_str($opts['to'], 200) : $config['RECIPIENT'];
 
+        $spamReason = apex_spam_check($fields);
+        if ($spamReason !== null) {
+            apex_spam_log($formType, $spamReason, $fields);
+            return array('ok' => true, 'error' => null, 'transport' => 'spam-blocked');
+        }
+
         if (!apex_valid_email($to)) {
             apex_lead_log($formType, $fields, false);
             return array('ok' => false, 'error' => 'Recipient not configured.', 'transport' => 'none');
@@ -287,10 +456,10 @@ if (!defined('APEX_MAIL_LOADED')) {
         require_once __DIR__ . '/lib/phpmailer/PHPMailer.php';
         require_once __DIR__ . '/lib/phpmailer/SMTP.php';
 
-        $mailer = new \PHPMailer\PHPMailer\PHPMailer(true);
-        $transport = 'mail';
-        try {
-            if (!empty($config['SMTP_HOST'])) {
+        $buildMailer = function ($useSmtp) use ($config, $subject, $html, $text, $formType, $to, $replyToEmail, $replyToName) {
+            $mailer = new \PHPMailer\PHPMailer\PHPMailer(true);
+            $transport = 'mail';
+            if ($useSmtp && !empty($config['SMTP_HOST'])) {
                 $mailer->isSMTP();
                 $mailer->Host = $config['SMTP_HOST'];
                 $mailer->Port = (int) $config['SMTP_PORT'];
@@ -303,12 +472,13 @@ if (!defined('APEX_MAIL_LOADED')) {
                 } elseif ($enc === 'tls') {
                     $mailer->SMTPSecure = \PHPMailer\PHPMailer\PHPMailer::ENCRYPTION_STARTTLS;
                 }
-                $mailer->Timeout = 15;
+                $mailer->Timeout = 10;
                 $transport = 'smtp';
             } else {
                 $mailer->isMail();
             }
             $mailer->CharSet = 'UTF-8';
+            $mailer->Sender = $config['MAIL_FROM'];
             $mailer->setFrom($config['MAIL_FROM'], $config['MAIL_FROM_NAME']);
             $mailer->addAddress($to);
             if (apex_valid_email($replyToEmail)) {
@@ -319,16 +489,57 @@ if (!defined('APEX_MAIL_LOADED')) {
             $mailer->Body = $html;
             $mailer->AltBody = $text;
             $mailer->addCustomHeader('X-Apex-Form', $formType);
-            $sent = $mailer->send();
-            apex_lead_log($formType, $fields, $sent);
-            if ($sent && !empty($opts['autorespond'])) {
-                apex_send_autoresponder($replyToEmail, $replyToName);
+            return array($mailer, $transport);
+        };
+
+        $sent = false;
+        $errorMsg = null;
+        $transport = !empty($config['SMTP_HOST']) ? 'smtp' : 'mail';
+
+        if (!empty($config['SMTP_HOST'])) {
+            try {
+                list($mailer, $transport) = $buildMailer(true);
+                $sent = (bool) $mailer->send();
+                if (!$sent) {
+                    $errorMsg = $mailer->ErrorInfo;
+                }
+            } catch (\Exception $e) {
+                $sent = false;
+                $errorMsg = $e->getMessage();
             }
-            return array('ok' => (bool) $sent, 'error' => $sent ? null : $mailer->ErrorInfo, 'transport' => $transport);
-        } catch (\Exception $e) {
-            apex_lead_log($formType, $fields, false);
-            return array('ok' => false, 'error' => $e->getMessage(), 'transport' => $transport);
         }
+
+        if (!$sent) {
+            try {
+                list($fallbackMailer, $fbTransport) = $buildMailer(false);
+                $transport = !empty($config['SMTP_HOST']) ? 'mail-fallback' : $fbTransport;
+                $sent = (bool) $fallbackMailer->send();
+                if ($sent) {
+                    $errorMsg = null;
+                } elseif (!$errorMsg) {
+                    $errorMsg = $fallbackMailer->ErrorInfo;
+                }
+            } catch (\Exception $e2) {
+                $sent = false;
+                $errorMsg = ($errorMsg ? $errorMsg . ' | mail-fallback: ' : '') . $e2->getMessage();
+            }
+        }
+
+        if (!$sent && $errorMsg) {
+            @file_put_contents(
+                apex_private_dir() . '/storage/mail-errors.log',
+                '[' . date('c') . '] [' . $formType . '] [' . $transport . '] ' . $errorMsg . "\n",
+                FILE_APPEND | LOCK_EX
+            );
+        }
+
+        apex_lead_log($formType, $fields, $sent);
+        $canAutorespond = !empty($opts['autorespond'])
+            && (empty($config['AUTORESPONDER_REQUIRE_TURNSTILE']) || trim((string) $config['TURNSTILE_SECRET_KEY']) !== '');
+        if ($sent && $canAutorespond) {
+            apex_send_autoresponder($replyToEmail, $replyToName);
+        }
+        return array('ok' => $sent, 'error' => $sent ? null : $errorMsg, 'transport' => $transport);
     }
 
     /** Autoresponder — only fires when AUTORESPONDER_ENABLED is true in config.php. */
@@ -338,9 +549,9 @@ if (!defined('APEX_MAIL_LOADED')) {
         if (empty($config['AUTORESPONDER_ENABLED']) || !apex_valid_email($toEmail)) {
             return false;
         }
-        try {
+        $sendOnce = function ($useSmtp) use ($config, $toEmail, $toName) {
             $mailer = new \PHPMailer\PHPMailer\PHPMailer(true);
-            if (!empty($config['SMTP_HOST'])) {
+            if ($useSmtp && !empty($config['SMTP_HOST'])) {
                 $mailer->isSMTP();
                 $mailer->Host = $config['SMTP_HOST'];
                 $mailer->Port = (int) $config['SMTP_PORT'];
@@ -351,16 +562,30 @@ if (!defined('APEX_MAIL_LOADED')) {
                 $mailer->SMTPSecure = ($enc === 'ssl' || (int) $config['SMTP_PORT'] === 465)
                     ? \PHPMailer\PHPMailer\PHPMailer::ENCRYPTION_SMTPS
                     : \PHPMailer\PHPMailer\PHPMailer::ENCRYPTION_STARTTLS;
-                $mailer->Timeout = 15;
+                $mailer->Timeout = 10;
             } else {
                 $mailer->isMail();
             }
             $mailer->CharSet = 'UTF-8';
+            $mailer->Sender = $config['MAIL_FROM'];
             $mailer->setFrom($config['MAIL_FROM'], $config['MAIL_FROM_NAME']);
             $mailer->addAddress($toEmail, apex_str($toName, 120));
             $mailer->Subject = apex_str($config['AUTORESPONDER_SUBJECT'], 180);
             $mailer->Body = apex_text($config['AUTORESPONDER_BODY'], 4000);
-            return $mailer->send();
+            return (bool) $mailer->send();
+        };
+
+        if (!empty($config['SMTP_HOST'])) {
+            try {
+                if ($sendOnce(true)) {
+                    return true;
+                }
+            } catch (\Exception $e) {
+                // Fall back cleanly to local sendmail.
+            }
+        }
+        try {
+            return $sendOnce(false);
         } catch (\Exception $e) {
             return false;
         }

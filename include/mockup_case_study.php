@@ -56,7 +56,7 @@ if (!isset($apex_mockup_cases[$caseKey])) {
 $case = $apex_mockup_cases[$caseKey];
 apex_img_dims(null, $caseKey); // bind the gallery-dimension helper to this case
 $seo_title = $case["title"] . " Growth Case Study - Apex Marketings";
-$seo_desc = "See how Apex Marketings presents " . $case["title"] . " with premium website visuals, conversion positioning, and responsive proof for portfolio and sales use.";
+$seo_desc = "See how Apex Marketings presents " . $case["title"] . " with custom website mockups, responsive UX proof, and conversion design built for growth.";
 $mockupBase = "../../assets/img/portfolio/mockups/" . $caseKey . "/";
 $caseUrl = "https://apexmarketings.com/case-studies/" . $caseKey . "/";
 $caseOgImage = "https://apexmarketings.com/assets/img/portfolio/mockups/" . $caseKey . "/hero-mockup-1200x630.webp";
@@ -94,6 +94,7 @@ $caseFacts = [
 <html class="no-js" lang="en">
 <head>
   <?php include_once(__DIR__ . '/head2.php'); ?>
+  <?php if (!empty($apex_robots)) { echo '<meta name="robots" content="' . htmlspecialchars($apex_robots, ENT_QUOTES) . '">' . "\n"; } ?>
   <script type="application/ld+json">
   <?php echo json_encode([
       "@context" => "https://schema.org",
@@ -197,15 +198,16 @@ $caseFacts = [
       </div>
       <div class="cs-height_70 cs-height_lg_45"></div>
       <div class="apex-am-visual-grid">
-        <img src="<?php echo $mockupBase; ?>responsive-combo-1600x1000.webp" alt="<?php echo htmlspecialchars($case["title"]); ?> responsive mockup" loading="lazy" decoding="async" width="1600" height="1000">
-        <img src="<?php echo $mockupBase; ?>fullpage-scroll.webp" alt="<?php echo htmlspecialchars($case["title"]); ?> full-page scroll mockup" loading="lazy" decoding="async" width="1600" height="1000">
-        <img src="<?php echo $mockupBase; ?>clean-desktop.webp" alt="<?php echo htmlspecialchars($case["title"]); ?> clean desktop screenshot" loading="lazy" decoding="async" width="1600" height="1000">
+        <img src="<?php echo $mockupBase; ?>responsive-combo-1600x1000.webp" alt="<?php echo htmlspecialchars($case["title"]); ?> responsive mockup" loading="lazy" decoding="async"<?php echo apex_img_dims("responsive-combo-1600x1000.webp"); ?>>
+        <img src="<?php echo $mockupBase; ?>fullpage-scroll.webp" alt="<?php echo htmlspecialchars($case["title"]); ?> full-page scroll mockup" loading="lazy" decoding="async"<?php echo apex_img_dims("fullpage-scroll.webp"); ?>>
+        <img src="<?php echo $mockupBase; ?>clean-desktop.webp" alt="<?php echo htmlspecialchars($case["title"]); ?> clean desktop screenshot" loading="lazy" decoding="async"<?php echo apex_img_dims("clean-desktop.webp"); ?>>
       </div>
       <div class="apex-am-case-cta">
         <h2>Want this level of presentation for your brand?</h2>
         <p>Apex Marketings can help package your website, ads, SEO, and proof assets into a sharper conversion journey.</p>
-        <a href="../../contact/" class="cs-btn cs-style1"><span>Discuss Your Project</span></a>
-        <a href="<?php echo htmlspecialchars($case["url"]); ?>" target="_blank" rel="noopener" class="cs-text_btn">Visit Live Website</a>
+        <a href="../../quote/?project=<?php echo rawurlencode($case["title"]); ?>" class="cs-btn cs-style1"><span>Get a Similar Quote</span></a>
+        <a href="../../contact/" class="cs-btn cs-style1 cs-type1"><span>Discuss Your Project</span></a>
+        <?php if (empty($case["offline"])): ?><a href="<?php echo htmlspecialchars($case["url"]); ?>" target="_blank" rel="noopener" class="cs-text_btn">Visit Live Website</a><?php endif; ?>
       </div>
     </div>
   </section>
@@ -218,6 +220,37 @@ $caseFacts = [
   if (is_file($apex_case_extra)) { include $apex_case_extra; }
   ?>
 
+  <?php
+  /* More case studies: next three public client cases (internal/demo items excluded). */
+  $apex_more_exclude = ['apexitsolutions-co', 'apexitsolutions-co-websites-cloverly', 'apexitsolutions-co-websites-starlabs', 'apexitsolutions-co-websites-zerohnyx', 'apexmarketings-com', 'devops-apexitsolutions-co', 'inventory-apexitsolutions-co', 'usman-apexitsolutions-co', 'altrgroup-com'];
+  $apex_more_keys = array_values(array_filter(array_keys($apex_mockup_cases), function ($k) use ($apex_more_exclude) {
+      return !in_array($k, $apex_more_exclude, true) && is_file(__DIR__ . '/../case-studies/' . $k . '/index.php');
+  }));
+  $apex_more_pos = array_search($caseKey, $apex_more_keys, true);
+  $apex_more = [];
+  $apex_more_n = count($apex_more_keys);
+  for ($i = 1; $apex_more_n > 1 && count($apex_more) < 3 && $i < $apex_more_n; $i++) {
+      $apex_more[] = $apex_more_keys[((int) $apex_more_pos + $i) % $apex_more_n];
+  }
+  if ($apex_more): ?>
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">More Case Studies</h2>
+      <div class="row">
+        <?php foreach ($apex_more as $apex_k): $apex_c = $apex_mockup_cases[$apex_k]; ?>
+        <div class="col-md-4 mb-4">
+          <a href="../<?php echo htmlspecialchars($apex_k); ?>/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;"><?php echo htmlspecialchars($apex_c['title']); ?></h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;"><?php echo htmlspecialchars($apex_c['category'] . (isset($apex_c['location']) ? ' · ' . $apex_c['location'] : '')); ?></p>
+          </a>
+        </div>
+        <?php endforeach; ?>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
+  <?php endif; ?>
   <?php include_once(__DIR__ . '/footer2.php'); ?>
   <span class="cs-scrollup"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 10L1.7625 11.7625L8.75 4.7875V20H11.25V4.7875L18.225 11.775L20 10L10 0L0 10Z" fill="currentColor" /></svg></span>
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

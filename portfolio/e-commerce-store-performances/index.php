@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="no-js" lang="en">
 
 <head>
@@ -30,9 +30,9 @@
       <div class="row">
         <div class="col-lg-6">
           <div class="cs-section_heading cs-style1">
-            <h3 class="cs-section_subtitle">
+            <p class="cs-section_subtitle">
               Marketing
-            </h3>
+            </p>
             <h1 class="cs-section_title">
               E-Commerce Store Performance
             </h1>

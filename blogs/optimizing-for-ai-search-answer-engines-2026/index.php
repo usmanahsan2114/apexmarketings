@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "Answer Engine Optimization: Getting Cited by AI";
 $seo_desc = "A practical 2026 AEO guide to getting cited by ChatGPT, Google AI Overviews, Perplexity, and Copilot: structured data, answer-first writing, and llms.txt.";
 ?>
@@ -86,37 +86,37 @@ $seo_desc = "A practical 2026 AEO guide to getting cited by ChatGPT, Google AI O
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../services/seo-services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Rank and get cited</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/content-marketing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Content Marketing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Content Marketing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Topical authority clusters</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/conversion-rate-optimization/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Conversion Rate Optimization</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Conversion Rate Optimization</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Turn AI traffic into leads</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../blogs/seo-vs-paid-ads-which-growth-channel/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO vs Paid Ads</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO vs Paid Ads</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Choosing a growth channel</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../blogs/local-seo-pakistani-businesses/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local SEO Guide</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local SEO Guide</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Practical 2026 playbook</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Plan your AEO program</p>
           </a>
         </div>
@@ -124,6 +124,33 @@ $seo_desc = "A practical 2026 AEO guide to getting cited by ChatGPT, Google AI O
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../generative-engine-optimization-geo-aeo-playbook-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Generative Engine Optimization (GEO) &amp; AEO Strategy: 2026 B2B Playbook</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">How B2B brands get cited in ChatGPT Search, Perplexity, Gemini, and Google AI Overviews. Actionable scoring rubric…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../zero-to-page-one-gcc-2-month-b2b-seo-playbook/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Zero to Page One in the GCC: A 2-Month B2B SEO Playbook</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">How a B2B exporter went from 0 organic visitors to 124 sessions/month and page-1 GCC rankings in two months — the…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../b2b-seo-industrial-exporter-gcc-case-study/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">B2B SEO for an Industrial Exporter: A GCC Case Study</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">How to rank an industrial exporter in the GCC: answer-first content, country and Arabic pages, clean technical SEO…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

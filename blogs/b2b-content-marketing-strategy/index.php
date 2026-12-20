@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "B2B Content Marketing Strategy That Generates Leads";
 $seo_desc = "A B2B content marketing strategy that generates leads: map content to the funnel and search demand, build clusters, distribute, repurpose, and measure ROI.";
 ?>
@@ -97,37 +97,37 @@ $seo_desc = "A B2B content marketing strategy that generates leads: map content 
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../services/content-marketing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Content Marketing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Content Marketing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Apex content service</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/seo-services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Rank for buyer demand</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/organic-traffic/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Organic Traffic Glossary</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Organic Traffic Glossary</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">What is organic traffic</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/conversion-rate-optimization/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Conversion Rate Optimization</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Conversion Rate Optimization</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Turn traffic into leads</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/ppc-management/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">PPC Management</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">PPC Management</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Promote your best content</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Plan your content engine</p>
           </a>
         </div>
@@ -135,6 +135,33 @@ $seo_desc = "A B2B content marketing strategy that generates leads: map content 
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../meta-ads-b2b-lead-generation-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Meta Ads for B2B Lead Generation: The 2026 Playbook</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">When Facebook and Instagram ads work for B2B lead generation, how to target and qualify business buyers, and how to…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../b2b-lead-generation-strategy-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">B2B Lead Generation Strategy for 2026: A Playbook</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A practical B2B lead generation playbook for 2026: define your ICP, pick channels by deal size, build an offer…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../b2b-saas-marketing-playbook/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">B2B SaaS Marketing: A Growth Playbook for 2026</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A practical B2B SaaS marketing playbook for 2026: ICP, positioning, channel mix, free-trial vs demo funnels, PLG vs…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

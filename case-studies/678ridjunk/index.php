@@ -1,15 +1,15 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="no-js" lang="en">
 
 <head>
   <!-- Meta Tags -->
   <?php
-  $seo_title = '678Junk Removal Website Modernization – Apex Marketings';
-  $seo_desc = 'Apex Marketings modernized 678Junk Removal\'s website, boosting engagement and brand credibility with a sleek, user-friendly, eco-friendly design.';
+  $seo_title = '678RidJunk Website Modernization – Apex Marketings';
+  $seo_desc = 'Apex Marketings modernized 678RidJunk\'s website, boosting engagement and brand credibility with a sleek, user-friendly, eco-friendly design.';
   ?>
   <?php include_once('../../include/head2.php'); ?>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Case Studies","item":"https://apexmarketings.com/case-studies/"},{"@type":"ListItem","position":3,"name":"678Junk Removal Website Modernization","item":"https://apexmarketings.com/case-studies/678ridjunk/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","@id":"https://apexmarketings.com/case-studies/678ridjunk/#case-study","headline":"678Junk Removal Website Modernization","description":"Apex Marketings modernized 678Junk Removal\\'s website, boosting engagement and brand credibility with a sleek, user-friendly, eco-friendly design.","url":"https://apexmarketings.com/case-studies/678ridjunk/","author":{"@type":"Organization","name":"Apex Marketings"},"publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"mainEntityOfPage":"https://apexmarketings.com/case-studies/678ridjunk/"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Case Studies","item":"https://apexmarketings.com/case-studies/"},{"@type":"ListItem","position":3,"name":"678RidJunk Website Modernization","item":"https://apexmarketings.com/case-studies/678ridjunk/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","@id":"https://apexmarketings.com/case-studies/678ridjunk/#case-study","headline":"678RidJunk Website Modernization","description":"Apex Marketings modernized 678RidJunk\\'s website, boosting engagement and brand credibility with a sleek, user-friendly, eco-friendly design.","url":"https://apexmarketings.com/case-studies/678ridjunk/","author":{"@type":"Organization","name":"Apex Marketings"},"publisher":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com"},"mainEntityOfPage":"https://apexmarketings.com/case-studies/678ridjunk/"}</script>
 </head>
 
 <body>
@@ -26,11 +26,11 @@
   <div class="cs-height_145 cs-height_lg_80"></div>
   <div class="container">
     <div class="cs-section_heading cs-style1 text-center">
-      <h3 class="cs-section_subtitle">
+      <p class="cs-section_subtitle">
         USA
-      </h3>
+      </p>
       <h1 class="cs-section_title wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">
-        678Junk Removal Website Modernization Project
+        678RidJunk Website Modernization Project
       </h1>
     </div>
     <div class="cs-height_90 cs-height_lg_45"></div>
@@ -40,7 +40,7 @@
       Overview</h2>
     <div class="cs-height_60 cs-height_lg_45"></div>
     <p class="cs-m0 text-just">
-      678Junk Removal, a leader in eco-friendly junk removal services, partnered with <a href="https://apexmarketings.com/" style="color: #e6ad02;"> Apex Marketings </a> to modernize their
+      678RidJunk, a leader in eco-friendly junk removal services, partnered with <a href="https://apexmarketings.com/" style="color: #e6ad02;"> Apex Marketings </a> to modernize their
       outdated website and enhance customer engagement. The project aimed to create a sleek, user-friendly platform that
       not only showcased their services but also streamlined operations and improved brand credibility. By combining
       cutting-edge web development with a bold branding refresh, <a href="https://apexmarketings.com/" style="color: #e6ad02;"> Apex Marketings </a> transformed their digital presence,
@@ -138,7 +138,7 @@
       </h2>
       <div class="cs-height_60 cs-height_lg_45"></div>
       <p class="cs-m0 text-just">
-        678Junk Removal, a leader in eco-friendly junk removal services, partnered with <a href="https://apexmarketings.com/" style="color: #e6ad02;"> Apex Marketings </a> to modernize
+        678RidJunk, a leader in eco-friendly junk removal services, partnered with <a href="https://apexmarketings.com/" style="color: #e6ad02;"> Apex Marketings </a> to modernize
         their outdated website and enhance customer engagement. The project aimed to create a sleek, user-friendly
         platform that not only showcased their services but also streamlined operations and improved brand credibility.
         By combining cutting-edge web development with a bold branding refresh, <a href="https://apexmarketings.com/" style="color: #e6ad02;"> Apex Marketings </a> transformed their
@@ -217,13 +217,13 @@
         
         <div style="margin-bottom:48px;padding:28px;background:#1a1a1a;border-radius:12px;box-shadow:none;border:1px solid #333;">
           <h3 style="font-size:22px;font-weight:600;margin-bottom:12px;color:rgb(20,120,190);">Client snapshot</h3>
-          <p style="margin:0 0 8px;"><strong>Company:</strong> 678 Rid Junk</p>
+          <p style="margin:0 0 8px;"><strong>Company:</strong> 678RidJunk</p>
           <p style="margin:0 0 8px;"><strong>Location:</strong> Atlanta, Georgia, USA</p>
           <p style="margin:0;"><strong>Industry:</strong> Junk Removal & Hauling Services</p>
         </div>
 
         <h3 style="font-size:24px;font-weight:600;margin:40px 0 18px;line-height:1.3;">The challenge</h3>
-        <p style="line-height:1.7;font-size:16px;color:#ddd;">678 Rid Junk operated a successful junk-removal business in Atlanta but their legacy website was hurting bookings — slow page loads, poor mobile experience, no transparent pricing, and a complicated booking flow that confused customers. They needed a modernized digital presence that converted local search traffic into booked jobs.</p>
+        <p style="line-height:1.7;font-size:16px;color:#ddd;">678RidJunk operated a successful junk-removal business in Atlanta but their legacy website was hurting bookings — slow page loads, poor mobile experience, no transparent pricing, and a complicated booking flow that confused customers. They needed a modernized digital presence that converted local search traffic into booked jobs.</p>
 
         <h3 style="font-size:24px;font-weight:600;margin:40px 0 18px;line-height:1.3;">Our approach</h3>
         <ul style="line-height:1.7;font-size:16px;color:#ddd;padding-left:22px;">

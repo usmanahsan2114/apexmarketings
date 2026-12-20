@@ -3,17 +3,14 @@
    paths so there is ONE head to maintain. $seo_title/$seo_desc are set by each page
    BEFORE its head include. Entity JSON-LD lives in schema-org.php. */
 if (!isset($p)) { $p = ''; }
-$asset_version = '20260927-quote1';
+$asset_version = '20261219-perf1';
 ?>
 <meta charset="utf-8">
 <meta http-equiv="x-ua-compatible" content="ie=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="author" content="Apex Marketings">
 <meta http-equiv="content-language" content="en-US">
-<meta name="geo.region" content="PK-PB">
-<meta name="geo.placename" content="Rawalpindi, Pakistan">
-<meta name="geo.position" content="33.5973;73.0479">
-<meta name="ICBM" content="33.5973, 73.0479">
+<!-- Dynamic geo meta populated below from route -->
 <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
 <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 <link rel="dns-prefetch" href="https://www.google-analytics.com">
@@ -45,6 +42,44 @@ $page_type = isset($seo_type) ? $seo_type : "website";
 <meta name="twitter:image" content="<?php echo htmlspecialchars($page_image); ?>">
 <link rel="canonical" href="<?php echo htmlspecialchars($current_url); ?>">
 <link rel="alternate" hreflang="en" href="<?php echo htmlspecialchars($current_url); ?>" />
+<link rel="alternate" hreflang="x-default" href="<?php echo htmlspecialchars($current_url); ?>" />
+<?php
+$apex_geo_map = [
+    '/locations/uae/' => ['AE', 'United Arab Emirates', '25.2048;55.2708'],
+    '/locations/dubai/' => ['AE-DU', 'Dubai, United Arab Emirates', '25.2048;55.2708'],
+    '/locations/abu-dhabi/' => ['AE-AZ', 'Abu Dhabi, United Arab Emirates', '24.4539;54.3773'],
+    '/locations/saudi-arabia/' => ['SA', 'Saudi Arabia', '24.7136;46.6753'],
+    '/locations/riyadh/' => ['SA-01', 'Riyadh, Saudi Arabia', '24.7136;46.6753'],
+    '/locations/qatar/' => ['QA-DA', 'Doha, Qatar', '25.2854;51.5310'],
+    '/locations/doha/' => ['QA-DA', 'Doha, Qatar', '25.2854;51.5310'],
+    '/locations/kuwait/' => ['KW-KU', 'Kuwait City, Kuwait', '29.3759;47.9774'],
+    '/locations/oman/' => ['OM-MA', 'Muscat, Oman', '23.5880;58.3829'],
+    '/locations/bahrain/' => ['BH-13', 'Manama, Bahrain', '26.2285;50.5860'],
+    '/locations/usa/' => ['US', 'United States', '40.7128;-74.0060'],
+    '/locations/new-york/' => ['US-NY', 'New York, United States', '40.7128;-74.0060'],
+    '/locations/uk/' => ['GB', 'United Kingdom', '51.5074;-0.1278'],
+    '/locations/london/' => ['GB-LND', 'London, United Kingdom', '51.5074;-0.1278'],
+    '/locations/canada/' => ['CA', 'Canada', '43.6532;-79.3832'],
+    '/locations/toronto/' => ['CA-ON', 'Toronto, Canada', '43.6532;-79.3832'],
+    '/locations/rawalpindi/' => ['PK-PB', 'Rawalpindi, Pakistan', '33.5973;73.0479'],
+    '/locations/islamabad/' => ['PK-IS', 'Islamabad, Pakistan', '33.6844;73.0479'],
+    '/locations/lahore/' => ['PK-PB', 'Lahore, Pakistan', '31.5204;74.3587'],
+    '/locations/karachi/' => ['PK-SD', 'Karachi, Pakistan', '24.8607;67.0011'],
+];
+$apex_geo_lookup = preg_replace('~^/(?:apexit|apexmarketings)(?=/)~', '', $raw_path);
+$apex_geo_vals = $apex_geo_map[$apex_geo_lookup] ?? null;
+if (!empty($apex_geo_region)) {
+    $apex_geo_vals = [$apex_geo_region, $apex_geo_placename ?? '', $apex_geo_position ?? ''];
+}
+if ($apex_geo_vals):
+?>
+<meta name="geo.region" content="<?php echo htmlspecialchars($apex_geo_vals[0]); ?>">
+<?php if (!empty($apex_geo_vals[1])): ?><meta name="geo.placename" content="<?php echo htmlspecialchars($apex_geo_vals[1]); ?>">
+<?php endif; ?>
+<?php if (!empty($apex_geo_vals[2])): ?><meta name="geo.position" content="<?php echo htmlspecialchars($apex_geo_vals[2]); ?>">
+<meta name="ICBM" content="<?php echo htmlspecialchars(str_replace(';', ', ', $apex_geo_vals[2])); ?>">
+<?php endif; ?>
+<?php endif; ?>
 <!-- Resource hints for performance -->
 <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
 <link rel="preconnect" href="https://www.google-analytics.com" crossorigin>
@@ -80,12 +115,18 @@ $page_type = isset($seo_type) ? $seo_type : "website";
 <link rel="stylesheet" href="<?php echo $p; ?>assets/css/plugins/bootstrap.min.css">
 <link rel="stylesheet" href="<?php echo $p; ?>assets/css/plugins/fontawesome.min.css">
 <link rel="stylesheet" href="<?php echo $p; ?>assets/css/plugins/slick.css">
-<link rel="stylesheet" href="<?php echo $p; ?>assets/css/plugins/lightgallery.min.css">
-<link rel="stylesheet" href="<?php echo $p; ?>assets/css/plugins/animate.css">
-<link rel="stylesheet" href="<?php echo $p; ?>assets/css/style.css?v=<?php echo rawurlencode($asset_version); ?>">
+<link rel="stylesheet" href="<?php echo $p; ?>assets/css/style.min.css?v=<?php echo rawurlencode($asset_version); ?>">
 <link rel="stylesheet" href="<?php echo $p; ?>assets/css/motion-system.css?v=<?php echo rawurlencode($asset_version); ?>">
-<link rel="stylesheet" href="<?php echo $p; ?>assets/css/plugins/boxicons.min.css">
 <link rel="stylesheet" href="<?php echo $p; ?>assets/css/apex-aurora.css?v=<?php echo rawurlencode($asset_version); ?>">
+<!-- Non-critical stylesheets loaded asynchronously to eliminate render-blocking CSS -->
+<link rel="stylesheet" href="<?php echo $p; ?>assets/css/plugins/lightgallery.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="<?php echo $p; ?>assets/css/plugins/animate.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="<?php echo $p; ?>assets/css/plugins/boxicons.min.css" media="print" onload="this.media='all'">
+<noscript>
+  <link rel="stylesheet" href="<?php echo $p; ?>assets/css/plugins/lightgallery.min.css">
+  <link rel="stylesheet" href="<?php echo $p; ?>assets/css/plugins/animate.css">
+  <link rel="stylesheet" href="<?php echo $p; ?>assets/css/plugins/boxicons.min.css">
+</noscript>
 
 <!-- WebVitals real-user monitoring (uses GA4) -->
 <script src="<?php echo $p; ?>assets/js/web-vitals.js" defer></script>

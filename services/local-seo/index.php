@@ -1,6 +1,6 @@
-﻿<?php
+<?php
 $seo_title = "Local SEO Services — Rank in the Map Pack | Apex Marketings";
-$seo_desc = "Local SEO from Apex Marketings: Google Business Profile optimization, citations, and reviews earned honestly. Retainers from USD 800/month. Pakistan, USA, UK, UAE.";
+$seo_desc = "Local SEO from Apex Marketings: Google Business Profile optimization, local citations, and honest reviews. Retainers from USD 800/mo across GCC, US, UK & PK.";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">

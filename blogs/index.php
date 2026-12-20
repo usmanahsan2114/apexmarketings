@@ -5,7 +5,7 @@
   <!-- Meta Tags -->
   <?php
   $seo_title = 'Digital Marketing Blog – SEO, Ads & Growth Guides';
-  $seo_desc = 'Practical guides on SEO, Google Ads, Meta Ads, social media, and e-commerce growth from the Apex Marketings team.';
+  $seo_desc = 'Actionable playbooks on international SEO, AEO, Google Ads, Meta Ads, B2B lead generation, and e-commerce scaling from Apex Marketings.';
 
   $apex_posts = array(
       array('slug' => 'generative-engine-optimization-geo-aeo-playbook-2026', 'cat' => 'Search & AEO', 'date' => 'October 2026',
@@ -157,9 +157,9 @@
     <div class="container">
       <div class="cs-page_heading_in">
         <h1 class="cs-page_title cs-font_50 cs-white_color">Digital Marketing Blog</h1>
-        <h4 class="cs-hero_title wow fadeInRight" data-wow-duration="0.8s" data-wow-delay="0.2s">
+        <p class="cs-hero_title wow fadeInRight" data-wow-duration="0.8s" data-wow-delay="0.2s" style="font-size:clamp(20px,2.4vw,28px);line-height:1.4;margin-top:8px;">
           Practical <span class="cs-accent_color">Guides</span>, No <span class="cs-accent_color">Fluff</span>
-        </h4>
+        </p>
       </div>
     </div>
   </div>
@@ -198,11 +198,11 @@
           <div class="cs-height_0 cs-height_lg_80"></div>
           <div class="cs-sidebar cs-right_sidebar cs-accent_5_bg_2">
             <div class="cs-sidebar_item">
-              <h4 class="cs-sidebar_widget_title">About this blog</h4>
+              <h3 class="cs-sidebar_widget_title">About this blog</h3>
               <p>Written by the Apex Marketings team — the same strategists who run SEO, Google Ads, and Meta Ads campaigns for clients in Pakistan, the USA, the UK, and the UAE. Pricing numbers and benchmarks come from real engagements.</p>
             </div>
             <div class="cs-sidebar_item">
-              <h4 class="cs-sidebar_widget_title">Start here</h4>
+              <h3 class="cs-sidebar_widget_title">Start here</h3>
               <ul class="cs-recent_posts">
                 <li><a href="digital-marketing-cost-pakistan-usa-uk-uae/">What digital marketing costs in 2026</a></li>
                 <li><a href="seo-vs-paid-ads-which-growth-channel/">SEO vs paid ads: where to start</a></li>
@@ -210,7 +210,7 @@
               </ul>
             </div>
             <div class="cs-sidebar_item widget_categories">
-              <h4 class="cs-sidebar_widget_title">Put it into practice</h4>
+              <h3 class="cs-sidebar_widget_title">Put it into practice</h3>
               <ul>
                 <li class="cat-item"><a href="../services/seo-services/">SEO Services</a></li>
                 <li class="cat-item"><a href="../services/google-ads-management/">Google Ads Management</a></li>
@@ -221,7 +221,7 @@
               </ul>
             </div>
             <div class="cs-sidebar_item">
-              <h4 class="cs-sidebar_widget_title">Get a quote</h4>
+              <h3 class="cs-sidebar_widget_title">Get a quote</h3>
               <p>Six questions, a starting-from estimate within 24 hours, and a free 30-minute discovery call.</p>
               <a href="../quote/" class="cs-text_btn"><span>Request a quote</span></a>
             </div>

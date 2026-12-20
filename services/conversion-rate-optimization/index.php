@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "Conversion Rate Optimization (CRO) Services | Apex Marketings";
 $seo_desc = "CRO audits and optimization from Apex Marketings: funnel analysis, form friction, landing-page rebuilds, and honest measurement.";
 ?>

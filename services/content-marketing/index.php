@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "Content Marketing Services — SEO Content That Sells";
 $seo_desc = "Content marketing from Apex Marketings: keyword-mapped strategy, writing, on-page optimization, and refreshes. Included in SEO retainers from USD 800/month.";
 ?>

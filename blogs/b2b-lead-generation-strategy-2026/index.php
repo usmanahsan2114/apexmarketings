@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "B2B Lead Generation Strategy for 2026: A Playbook";
 $seo_desc = "A practical B2B lead generation playbook for 2026: define your ICP, pick channels by deal size, build an offer ladder, and measure cost per qualified lead.";
 ?>
@@ -82,37 +82,37 @@ $seo_desc = "A practical B2B lead generation playbook for 2026: define your ICP,
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../services/lead-generation/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Lead Generation Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Lead Generation Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Full-funnel, done for you</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../how-to-generate-qualified-leads-service-business-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Qualified Leads for Service Businesses</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Qualified Leads for Service Businesses</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Companion guide</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/linkedin-ads-management/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">LinkedIn Ads Management</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">LinkedIn Ads Management</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">B2B targeting by role</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Transparent rates</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../case-studies/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Real delivery work</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free estimate</p>
           </a>
         </div>
@@ -120,6 +120,45 @@ $seo_desc = "A practical B2B lead generation playbook for 2026: define your ICP,
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../b2b-saas-marketing-playbook/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">B2B SaaS Marketing: A Growth Playbook for 2026</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A practical B2B SaaS marketing playbook for 2026: ICP, positioning, channel mix, free-trial vs demo funnels, PLG vs…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../meta-ads-b2b-lead-generation-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Meta Ads for B2B Lead Generation: The 2026 Playbook</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">When Facebook and Instagram ads work for B2B lead generation, how to target and qualify business buyers, and how to…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../how-to-lower-cost-per-lead/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">How to Lower Your Cost Per Lead Without Losing Quality</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A practical guide to lowering cost per lead without losing quality: diagnose high CPL, fix landing pages and offers…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../high-converting-landing-page-paid-campaigns/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">How to Build a High-Converting Landing Page for Paid Campaigns in 2026</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Real playbook for landing pages that convert paid traffic in 2026. Headlines, hero sections, CTAs, social proof…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../b2b-content-marketing-strategy/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">B2B Content Marketing Strategy That Generates Leads</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A B2B content marketing strategy that generates leads: map content to the funnel and search demand, build clusters…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

@@ -24,7 +24,8 @@
     <h1>That page does not exist</h1>
     <p>The link may be outdated or the address mistyped. Try the search page, or jump straight to what most visitors are looking for.</p>
     <nav class="links" aria-label="Helpful links">
-      <a href="/">Homepage</a>
+      <a href="/quote/">Get a Free Quote</a>
+      <a class="alt" href="/">Homepage</a>
       <a class="alt" href="/services/">Services</a>
       <a class="alt" href="/case-studies/">Case Studies</a>
       <a class="alt" href="/pricing/">Pricing</a>

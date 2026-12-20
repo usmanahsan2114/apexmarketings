@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="no-js" lang="en">
 
 <head>
@@ -57,19 +57,18 @@
       <div class="row">
         <div class="col-lg-6">
           <div class="cs-section_heading cs-style1">
-            <h3 class="cs-section_subtitle">
+            <p class="cs-section_subtitle">
               Marketing
-            </h3>
+            </p>
             <h1 class="cs-section_title">
               Digital Ad Campaign for E-Commerce Store
             </h1>
             <div class="cs-height_40 cs-height_lg_20"></div>
-            <p>
-            A detailed performance analysis of a digital ad campaign designed to boost link clicks and drive traffic to an e-commerce store.
-            <li>Total Amount Spent: Rs30,452.52</li>
+            <p>A detailed performance analysis of a digital ad campaign designed to boost link clicks and drive traffic to an e-commerce store.
+            </p><ul class="cs-mp0" style="padding-left:20px;list-style:disc;margin:12px 0;line-height:1.8;"><li>Total Amount Spent: Rs30,452.52</li>
             <li>Cost Per Link Click: Rs180.19</li>
             <li>Link Clicks: 169</li>
-            <br>
+            </ul><p><br>
             Increased website traffic and potential customer engagement.
             <br>Improved visibility and online presence of the e-commerce store.  
           </p>
@@ -152,6 +151,43 @@
   </section>
   <!-- End CTA -->
   <!-- Start Footer -->
+  <section class="cs-spacing" style="padding:10px 0 40px;" data-apex-enriched="am-port-detail-v1">
+  <div class="container">
+    <div style="background:#141820;border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:30px;">
+      <h2 class="cs-font_28 cs-white_color mb-3">Campaign Execution &amp; Scaling Methodology</h2>
+      <p style="color:#d6dde6;line-height:1.75;margin-bottom:14px;">Every paid campaign at Apex Marketings follows a strict testing cadence: separating cold prospecting creatives from dynamic retargeting, validating UTM and server-side pixel attribution, pruning non-converting placements weekly, and tightening landing-page messaging so higher click intent translates directly into qualified leads and lower cost per acquisition.</p>
+      <p style="color:#d6dde6;line-height:1.75;margin:0;">Launching paid acquisition in the UAE, Saudi Arabia, UK, US, or Pakistan? Review our <a href="../../pricing/" style="color:#e6ad02;text-decoration:underline;">retainer pricing</a> or <a href="../../quote/?service=Performance+Marketing" style="color:#e6ad02;text-decoration:underline;">request a campaign proposal</a> within 24 hours.</p>
+    </div>
+  </div>
+<div class="container" style="margin-top:12px;" data-apex-topup="v2"><p style="color:#d6dde6;line-height:1.7;">Beyond top-line campaign clicks or lead volume, our optimization workflow audits post-click page speed, mobile thumb-zone CTA visibility, form friction, and CRM qualification feedback loops so ad budgets compound smoothly across competitive Gulf, Western, and regional audiences.</p></div>
+</section>
+<!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">More Campaign Results</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../e-commerce-store-performance/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">E-Commerce Store Performance &amp; Revenue Acceleration Case Study</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">See how Apex Marketings drove Rs 471,625 in sales, 7,071 store sessions, and a 115% lift in conversion rate through…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../international-leads-generation/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">International Lead Generation – Apex Marketings</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Apex Marketings helped an international client generate 71 leads and expand their global presence with a…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../leads-generation-for-consulting-company/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Consulting Company Lead Generation – Apex Marketings</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">See how Apex Marketings generated 325 leads for a consulting company with targeted digital ads, boosting engagement…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
   <!-- End Footer -->
 

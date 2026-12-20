@@ -1,5 +1,5 @@
 <?php
-$seo_title = "What is Customer Acquisition Cost (CAC)? | Apex Marketings Glossary";
+$seo_title = 'What Is Customer Acquisition Cost (CAC)? | Apex Marketings';
 $seo_desc = "Customer acquisition cost (CAC) is total sales and marketing spend divided by the number of new customers acquired in the same period.";
 ?>
 <!DOCTYPE html>
@@ -67,37 +67,37 @@ $seo_desc = "Customer acquisition cost (CAC) is total sales and marketing spend 
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../glossary/customer-lifetime-value/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Customer Lifetime Value</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Customer Lifetime Value</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">The total revenue a customer generates over their entire relationship with your ...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/cpa/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">CPA</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">CPA</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Cost per acquisition — what you pay for each conversion from a paid channel...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/conversion-rate-optimization/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Conversion Rate Optimization</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Conversion Rate Optimization</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Improving your site so more of the same traffic turns into customers...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Our Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Our Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Related Apex Marketings services</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">All marketing terms</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free consultation</p>
           </a>
         </div>
@@ -119,6 +119,45 @@ $seo_desc = "Customer acquisition cost (CAC) is total sales and marketing spend 
 </section>
 
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Related Terms</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../customer-lifetime-value/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is Customer Lifetime Value (LTV)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Customer Lifetime Value (LTV) is the total profit a business earns from one customer across the whole relationship…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../cost-per-lead/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is Cost Per Lead (CPL)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Cost per lead (CPL) is total marketing spend divided by the number of leads generated in the same period — the…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../cpa/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is CPA (Cost Per Acquisition)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">CPA is what you pay to acquire one customer or complete one valuable action (form fill, signup, purchase) through…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../mql-vs-sql/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">MQL vs SQL: What Is the Difference?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">An MQL is a lead showing marketing-fit signals like content engagement; an SQL is a lead sales has vetted as ready…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../white-label-marketing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is White-Label Marketing?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">White-label marketing is when one company delivers the marketing work and another sells it to the client under its…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

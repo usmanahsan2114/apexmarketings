@@ -83,37 +83,37 @@ $seo_type = "article";
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../industries/real-estate/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Real Estate Marketing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Real Estate Marketing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Campaigns for developers and agencies</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/meta-ads-management/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Meta Ads Management</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Meta Ads Management</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Lead forms and click-to-WhatsApp</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/google-ads-management/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Google Ads Management</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Google Ads Management</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Capture active property searches</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../whatsapp-marketing-guide-pakistan-uae/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">WhatsApp Marketing Guide</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">WhatsApp Marketing Guide</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Turn chats into site visits</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../locations/uae/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Marketing in the UAE</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Marketing in the UAE</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Dubai and Abu Dhabi</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free 30-minute consultation</p>
           </a>
         </div>
@@ -121,6 +121,33 @@ $seo_type = "article";
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../meta-ads-b2b-lead-generation-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Meta Ads for B2B Lead Generation: The 2026 Playbook</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">When Facebook and Instagram ads work for B2B lead generation, how to target and qualify business buyers, and how to…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../whatsapp-marketing-guide-pakistan-uae/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">WhatsApp Marketing Guide for Pakistan &amp; UAE (2026)</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">How to use WhatsApp Business, the Business Platform and click-to-WhatsApp ads to win customers in Pakistan and the…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../digital-marketing-for-small-businesses-rawalpindi-islamabad/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing for Small Businesses in Rawalpindi &amp; Islamabad</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A practical guide for small businesses in Rawalpindi and Islamabad: Google Business Profile, local SEO, area-targeted…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

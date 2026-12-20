@@ -1,5 +1,5 @@
-﻿<?php
-$seo_title = "Resources | Apex Marketings — Blog, Glossary, Guides, Case Studies";
+<?php
+$seo_title = 'Marketing Resources: Blog, Glossary, Guides | Apex Marketings';
 $seo_desc = "All Apex Marketings content in one place: 10 blog posts, 15 glossary entries, 7 case studies, 7 industries, 6 locations, conversion guides.";
 ?>
 <!DOCTYPE html>
@@ -48,7 +48,7 @@ $seo_desc = "All Apex Marketings content in one place: 10 blog posts, 15 glossar
               <h2 class="cs-font_36 mb-4">Locations</h2>
               <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><a href="../locations/rawalpindi/"><strong>Rawalpindi</strong></a> (HQ)</li><li style="margin-bottom:10px;"><a href="../locations/islamabad/"><strong>Islamabad</strong></a></li><li style="margin-bottom:10px;"><a href="../locations/lahore/"><strong>Lahore</strong></a></li><li style="margin-bottom:10px;"><a href="../locations/karachi/"><strong>Karachi</strong></a></li><li style="margin-bottom:10px;"><a href="../locations/usa/"><strong>USA</strong></a></li><li style="margin-bottom:10px;"><a href="../locations/uk/"><strong>UK</strong></a></li></ul>
               <h2 class="cs-font_36 mb-4">Case studies</h2>
-              <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><a href="../case-studies/678ridjunk/"><strong>678 Rid Junk</strong></a> (USA junk removal)</li><li style="margin-bottom:10px;"><a href="../case-studies/delivrex/"><strong>Delivrex</strong></a> (USA logistics)</li><li style="margin-bottom:10px;"><a href="../case-studies/szk/"><strong>SZK Technical Services</strong></a> (UAE)</li><li style="margin-bottom:10px;"><a href="../case-studies/homesware/"><strong>Homesware</strong></a> (UK e-commerce)</li><li style="margin-bottom:10px;"><a href="../case-studies/altr/"><strong>ALTR Group</strong></a> (Pakistan)</li><li style="margin-bottom:10px;"><a href="../case-studies/atslco/"><strong>ATSLCO</strong></a> (Saudi Arabia)</li><li style="margin-bottom:10px;"><a href="../case-studies/fatima/"><strong>Fatima Home Decor</strong></a> (Pakistan)</li></ul>
+              <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><a href="../case-studies/678ridjunk/"><strong>678RidJunk</strong></a> (USA junk removal)</li><li style="margin-bottom:10px;"><a href="../case-studies/delivrex/"><strong>Delivrex</strong></a> (USA logistics)</li><li style="margin-bottom:10px;"><a href="../case-studies/szk/"><strong>SZK Technical Services</strong></a> (UAE)</li><li style="margin-bottom:10px;"><a href="../case-studies/homesware/"><strong>Homesware</strong></a> (UK e-commerce)</li><li style="margin-bottom:10px;"><a href="../case-studies/altr/"><strong>ALTR Group</strong></a> (Pakistan)</li><li style="margin-bottom:10px;"><a href="../case-studies/atslco/"><strong>ATSLCO</strong></a> (Saudi Arabia)</li><li style="margin-bottom:10px;"><a href="../case-studies/fatima/"><strong>Fatima Home Decor</strong></a> (Pakistan)</li></ul>
               <h2 class="cs-font_36 mb-4">Glossary (marketing terms)</h2>
               <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><a href="../glossary/"><strong>Glossary Index</strong></a> — all terms</li><li style="margin-bottom:10px;"><a href="../glossary/seo/">SEO</a>, <a href="../glossary/local-seo/">Local SEO</a>, <a href="../glossary/technical-seo/">Technical SEO</a></li><li style="margin-bottom:10px;"><a href="../glossary/ppc/">PPC</a>, <a href="../glossary/cpc/">CPC</a>, <a href="../glossary/cpa/">CPA</a>, <a href="../glossary/roas/">ROAS</a>, <a href="../glossary/ctr/">CTR</a></li><li style="margin-bottom:10px;"><a href="../glossary/conversion-rate-optimization/">CRO</a>, <a href="../glossary/landing-page/">Landing Page</a></li><li style="margin-bottom:10px;"><a href="../glossary/retargeting/">Retargeting</a>, <a href="../glossary/lookalike-audience/">Lookalike Audience</a></li><li style="margin-bottom:10px;"><a href="../glossary/marketing-funnel/">Marketing Funnel</a>, <a href="../glossary/lead-magnet/">Lead Magnet</a>, <a href="../glossary/utm-tracking/">UTM Tracking</a></li></ul>
               <h2 class="cs-font_36 mb-4">For engineering work — sister company</h2>
@@ -69,37 +69,37 @@ $seo_desc = "All Apex Marketings content in one place: 10 blog posts, 15 glossar
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">What we offer</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../team/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Team</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Team</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Who runs Apex Marketings</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../trust/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Trust & Security</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Trust & Security</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">NDAs and security</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../process/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Process</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Process</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">How engagements work</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Transparent rates</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free 30-minute call</p>
           </a>
         </div>

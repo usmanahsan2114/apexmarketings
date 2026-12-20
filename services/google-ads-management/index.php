@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "Google Ads Management from USD 600/month | Apex Marketings";
 $seo_desc = "Search, Shopping, and Performance Max campaigns managed by humans, not scripts. From USD 600/month + ad spend. Pakistan, USA, UK, UAE.";
 ?>

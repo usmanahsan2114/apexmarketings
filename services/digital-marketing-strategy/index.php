@@ -1,11 +1,11 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="no-js" lang="en">
 
 <head>
   <!-- Meta Tags -->
   <?php
   $seo_title = 'Digital Marketing Strategy – Boost Your Brand';
-  $seo_desc = 'Grow your business with custom digital marketing strategies from Apex Marketings. We specialize in SEO, brand building, and data-driven campaigns to maximize ROI.';
+  $seo_desc = 'Grow your business with custom digital marketing strategies from Apex Marketings: SEO, paid media, brand positioning, and data-driven campaigns built for ROI.';
   ?>
   <?php include_once('../../include/head2.php'); ?>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://apexmarketings.com/services/"},{"@type":"ListItem","position":3,"name":"Digital Marketing Strategy – Boost Your Brand","item":"https://apexmarketings.com/services/digital-marketing-strategy/"}]}</script>
@@ -377,7 +377,7 @@
   <!-- Start Icon Box -->
   <div class="container" style="margin-top: 40px;">
     <div class="cs-section_heading cs-style1 text-center">
-      <h3 class="cs-section_subtitle">Digital Marketing</h3>
+      <p class="cs-section_subtitle">Digital Marketing</p>
       <h2 class="cs-section_title">Steps We Follow</h2>
     </div>
     <div class="cs-height_90 cs-height_lg_45"></div>
@@ -663,7 +663,7 @@
       <div class="row">
         <div class="col-xl-5 col-lg-6">
           <div class="cs-section_heading cs-style1">
-            <h3 class="cs-section_subtitle">FAQ's</h3>
+            <p class="cs-section_subtitle">FAQ's</p>
             <h2 class="cs-section_title">Some Pre Questions And Answers</h2>
             <div class="cs-height_90 cs-height_lg_45"></div>
           </div>

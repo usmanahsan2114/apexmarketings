@@ -23,13 +23,13 @@
       "description": "Full-funnel digital marketing, performance advertising, SEO, and e-commerce growth.",
       "telephone": "+923392012739",
       "email": "info@apexmarketings.com",
+      "currenciesAccepted": "USD, AED, SAR, GBP, PKR",
+      "makesOffer": {"@type": "Offer", "name": "Free 30-Minute Growth Audit & Proposal", "price": "0", "priceCurrency": "USD", "url": "https://apexmarketings.com/quote/"},
       "priceRange": "$$$",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Office no 426, Haider Plaza, Range Road, Afshan Colony",
         "addressLocality": "Rawalpindi",
         "addressRegion": "Punjab",
-        "postalCode": "46000",
         "addressCountry": "PK"
       },
       "geo": {
@@ -37,13 +37,17 @@
         "latitude": "33.5973",
         "longitude": "73.0479"
       },
-      "director": {
-        "@type": "Person",
-        "@id": "https://apexmarketings.com/#usman-ahsan",
-        "name": "Usman Ahsan Pervez",
-        "jobTitle": "Director",
-        "sameAs": "https://www.linkedin.com/in/usmanahsanpervez/"
-      },
+      "hasMap": "https://www.google.com/maps?cid=16775034877156165672",
+      "employee": [
+        {
+          "@type": "Person",
+          "@id": "https://apexmarketings.com/#usman-ahsan",
+          "name": "Usman Ahsan Pervez",
+          "jobTitle": "Co-Founder & Chief Technology Officer",
+          "url": "https://usman.apexitsolutions.co/",
+          "sameAs": ["https://www.linkedin.com/in/usmanahsanpervez/", "https://usman.apexitsolutions.co/"]
+        }
+      ],
       "founder": {
         "@type": "Person",
         "@id": "https://www.apexitsolutions.co/#hamza-khan",
@@ -56,11 +60,20 @@
         {"@type": "Country", "name": "United Kingdom"},
         {"@type": "Country", "name": "United Arab Emirates"},
         {"@type": "Country", "name": "Saudi Arabia"},
+        {"@type": "Country", "name": "Qatar"},
+        {"@type": "Country", "name": "Kuwait"},
+        {"@type": "Country", "name": "Oman"},
+        {"@type": "Country", "name": "Bahrain"},
         {"@type": "Country", "name": "Canada"},
         {"@type": "City", "name": "Rawalpindi"},
         {"@type": "City", "name": "Islamabad"},
         {"@type": "City", "name": "Lahore"},
-        {"@type": "City", "name": "Karachi"}
+        {"@type": "City", "name": "Karachi"},
+        {"@type": "City", "name": "Dubai"},
+        {"@type": "City", "name": "Riyadh"},
+        {"@type": "City", "name": "Doha"},
+        {"@type": "City", "name": "London"},
+        {"@type": "City", "name": "New York"}
       ],
       "knowsAbout": [
         "Search Engine Optimization","Local SEO","Pay-Per-Click Advertising","Google Ads","Meta Ads",
@@ -74,15 +87,20 @@
         "closes": "19:00"
       }],
       "contactPoint": [
-        {"@type": "ContactPoint", "telephone": "+92-339-2012739", "contactType": "sales", "areaServed": ["PK","US","GB","AE","SA","CA"], "availableLanguage": ["en","ur"]},
-        {"@type": "ContactPoint", "telephone": "+92-309-5273505", "contactType": "customer support", "areaServed": ["PK","US","GB","AE","SA","CA"], "availableLanguage": ["en","ur"]}
+        {"@type": "ContactPoint", "telephone": "+92-339-2012739", "contactType": "sales", "areaServed": ["PK","US","GB","AE","SA","QA","KW","OM","BH","CA"], "availableLanguage": ["en","ur"]}
       ],
       "sameAs": [
+        "https://www.linkedin.com/company/apexmarketings/",
+        "https://clutch.co/profile/apex-marketings",
+        "https://themanifest.com/company/apex-marketings",
+        "https://www.goodfirms.co/company/apex-marketings",
+        "https://techbehemoths.com/company/apex-marketings",
+        "https://www.sortlist.com/agency/apex-marketings",
+        "https://selectedfirms.co/agency/apex-marketings",
+        "https://www.trustpilot.com/review/apexmarketings.com",
         "https://www.facebook.com/profile.php?id=100093508323539",
-        "https://www.linkedin.com/company/apex-marketings",
         "https://www.instagram.com/apexmarketings/"
-      ],
-      "relatedLink": ["https://www.apexitsolutions.co/"]
+      ]
     },
     {
       "@type": "WebSite",

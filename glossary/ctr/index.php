@@ -1,6 +1,6 @@
-﻿<?php
+<?php
 $seo_title = "What is CTR (Click-Through Rate)? | Apex Marketings Glossary";
-$seo_desc = "CTR is the percentage of people who click your ad after seeing it. CTR = clicks / impressions.";
+$seo_desc = 'Click-Through Rate (CTR) measures the percentage of ad or search impressions that earn a click. Learn benchmarks and how to lift paid & organic CTR.';
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
@@ -61,43 +61,43 @@ $seo_desc = "CTR is the percentage of people who click your ad after seeing it. 
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../glossary/cpc/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">CPC</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">CPC</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">CPC is the amount you pay each time someone clicks your paid ad. Average CPCs va...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/cpa/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">CPA</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">CPA</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">CPA is what you pay to acquire one customer or complete one valuable action (for...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/roas/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">ROAS</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">ROAS</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">ROAS is revenue divided by ad spend. ROAS of 4 means you earn USD 4 for every US...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/ppc/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">PPC</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">PPC</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">PPC is a paid advertising model where you pay every time someone clicks your ad....</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/meta-ads-management/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Meta Ads Management</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Meta Ads Management</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Related Apex Marketings service</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">All marketing terms</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free consultation</p>
           </a>
         </div>
@@ -105,6 +105,33 @@ $seo_desc = "CTR is the percentage of people who click your ad after seeing it. 
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Related Terms</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../ppc/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is PPC (Pay-Per-Click)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">PPC is a paid advertising model where you pay every time someone clicks your ad. Google Ads, Meta Ads, and LinkedIn…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../cpc/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is CPC (Cost Per Click)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">CPC is the amount you pay each time someone clicks your paid ad. Average CPCs vary wildly by industry and platform.</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../quality-score/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is Quality Score?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Quality Score is Google Ads' 1-10 rating of your keyword, ad and landing page relevance — higher scores lower your…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

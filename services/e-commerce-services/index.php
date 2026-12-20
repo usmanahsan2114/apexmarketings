@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="no-js" lang="en">
 
 <head>
@@ -316,7 +316,7 @@
   <!-- Start Icon Box -->
   <div class="container" style="margin-top: 40px;">
     <div class="cs-section_heading cs-style1 text-center">
-      <h3 class="cs-section_subtitle">E-Commerce Services</h3>
+      <p class="cs-section_subtitle">E-Commerce Services</p>
       <h2 class="cs-section_title">Steps We Follow</h2>
     </div>
     <div class="cs-height_90 cs-height_lg_45"></div>
@@ -608,7 +608,7 @@
   <section>
     <div class="container">
       <div class="cs-section_heading cs-style1 text-center">
-        <h3 class="cs-section_subtitle">E-Commerce Marketing Agency</h3>
+        <p class="cs-section_subtitle">E-Commerce Marketing Agency</p>
         <h2 class="cs-section_title">More Than a Store Build &mdash; The Marketing Behind the Sales</h2>
       </div>
       <div class="cs-height_30 cs-height_lg_20"></div>
@@ -674,7 +674,7 @@
       <div class="row">
         <div class="col-xl-5 col-lg-6">
           <div class="cs-section_heading cs-style1">
-            <h3 class="cs-section_subtitle">FAQ's</h3>
+            <p class="cs-section_subtitle">FAQ's</p>
             <h2 class="cs-section_title">Some Pre Questions And Answers</h2>
             <div class="cs-height_90 cs-height_lg_45"></div>
           </div>

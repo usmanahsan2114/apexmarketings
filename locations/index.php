@@ -1,6 +1,6 @@
-﻿<?php
-$seo_title = "Locations | Apex Marketings — Pakistan, USA, UK Digital Marketing";
-$seo_desc = "Apex Marketings serves digital marketing clients across Pakistan (Rawalpindi, Islamabad, Lahore, Karachi) and internationally in the USA and UK.";
+<?php
+$seo_title = "Locations | Digital Marketing Across GCC, UK, US & Pakistan";
+$seo_desc = "Apex Marketings serves brands across Dubai, Abu Dhabi, Riyadh, Doha, London, New York, UAE, Saudi Arabia, UK, USA, Canada, and Pakistan.";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
@@ -37,10 +37,13 @@ $seo_desc = "Apex Marketings serves digital marketing clients across Pakistan (R
             <style>article a {color:rgb(20,120,190);text-decoration:underline;} article h2 {margin-top:48px;} article h3 {margin-top:32px;}</style>
             <h2 class="cs-font_36 mb-4">Pakistan</h2>
               <p>Our home market. Headquarters in Rawalpindi, with clients across all four major Pakistani metros.</p>
-              <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><a href="rawalpindi/"><strong>Rawalpindi</strong></a> — our headquarters at Haider Plaza, Range Road</li><li style="margin-bottom:10px;"><a href="islamabad/"><strong>Islamabad</strong></a> — clients in government-adjacent, telecom, and real estate</li><li style="margin-bottom:10px;"><a href="lahore/"><strong>Lahore</strong></a> — e-commerce and creative agency partnerships</li><li style="margin-bottom:10px;"><a href="karachi/"><strong>Karachi</strong></a> — fintech, shipping, and large-enterprise B2B</li></ul>
+              <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><a href="rawalpindi/"><strong>Rawalpindi</strong></a> — our headquarters city (our team works remote-first)</li><li style="margin-bottom:10px;"><a href="islamabad/"><strong>Islamabad</strong></a> — clients in government-adjacent, telecom, and real estate</li><li style="margin-bottom:10px;"><a href="lahore/"><strong>Lahore</strong></a> — e-commerce and creative agency partnerships</li><li style="margin-bottom:10px;"><a href="karachi/"><strong>Karachi</strong></a> — fintech, shipping, and large-enterprise B2B</li></ul>
               <h2 class="cs-font_36 mb-4">International</h2>
-              <p>We work remotely with clients across the USA, UK, UAE, Saudi Arabia, and Canada in e-commerce, real estate, and service businesses.</p>
-              <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><a href="usa/"><strong>USA</strong></a> — clients across the East and West Coast in e-commerce, real estate, home services</li><li style="margin-bottom:10px;"><a href="uk/"><strong>UK</strong></a> — UK e-commerce brands, real estate, professional services</li><li style="margin-bottom:10px;"><a href="uae/"><strong>UAE</strong></a> — Dubai, Abu Dhabi, and Sharjah brands, one hour from our time zone</li><li style="margin-bottom:10px;"><a href="saudi-arabia/"><strong>Saudi Arabia</strong></a> — Arabic-first e-commerce and brand growth under Vision 2030, two hours from our time zone</li><li style="margin-bottom:10px;"><a href="canada/"><strong>Canada</strong></a> — CASL-compliant marketing for D2C, real estate, and B2B across Toronto, Vancouver, and beyond</li></ul>
+              <p>We work remotely with clients across the USA, UK, Canada and all six GCC countries (UAE, Saudi Arabia, Qatar, Kuwait, Oman and Bahrain) in e-commerce, real estate, and service businesses.</p>
+              <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><a href="usa/"><strong>USA</strong></a> — clients across the East and West Coast in e-commerce, real estate, home services</li><li style="margin-bottom:10px;"><a href="uk/"><strong>UK</strong></a> — UK e-commerce brands, real estate, professional services</li><li style="margin-bottom:10px;"><a href="uae/"><strong>UAE</strong></a> — Dubai, Abu Dhabi, and Sharjah brands, one hour from our time zone</li><li style="margin-bottom:10px;"><a href="saudi-arabia/"><strong>Saudi Arabia</strong></a> — Arabic-first e-commerce and brand growth under Vision 2030, two hours from our time zone</li><li style="margin-bottom:10px;"><a href="gcc/"><strong>GCC overview</strong></a> — all six Gulf markets compared side by side</li><li style="margin-bottom:10px;"><a href="qatar/"><strong>Qatar</strong></a> — bilingual campaigns for Doha brands, hospitality and B2B</li><li style="margin-bottom:10px;"><a href="kuwait/"><strong>Kuwait</strong></a> — Instagram-led retail, food and B2B growth</li><li style="margin-bottom:10px;"><a href="oman/"><strong>Oman</strong></a> — tourism, logistics and industrial suppliers</li><li style="margin-bottom:10px;"><a href="bahrain/"><strong>Bahrain</strong></a> — fintech, B2B and retail, including Eastern Province reach</li><li style="margin-bottom:10px;"><a href="canada/"><strong>Canada</strong></a> — CASL-compliant marketing for D2C, real estate, and B2B across Toronto, Vancouver, and beyond</li></ul>
+              <h2 class="cs-font_36 mb-4">Major GCC &amp; Global City Hubs</h2>
+              <p>City-level strategy guides with local currency pricing (AED, SAR, QAR, GBP, USD) and sector playbooks:</p>
+              <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><a href="dubai/"><strong>Dubai</strong></a> — real estate, luxury e-commerce, DIFC/DMCC B2B, and WhatsApp lead funnels (AED pricing)</li><li style="margin-bottom:10px;"><a href="abu-dhabi/"><strong>Abu Dhabi</strong></a> — ADGM enterprise B2B, private clinics, hospitality, and bilingual Arabic/English SEO</li><li style="margin-bottom:10px;"><a href="riyadh/"><strong>Riyadh</strong></a> — Vision 2030 B2B, Arabic-first SEO, Google Ads, and paid social (SAR pricing)</li><li style="margin-bottom:10px;"><a href="doha/"><strong>Doha</strong></a> — Qatar hospitality, luxury retail, QFC B2B, and Lusail/The Pearl real estate (QAR pricing)</li><li style="margin-bottom:10px;"><a href="london/"><strong>London</strong></a> — UK GDPR-compliant SEO, Shopify CRO, Google Ads, and Meta Ads (GBP pricing)</li><li style="margin-bottom:10px;"><a href="new-york/"><strong>New York</strong></a> — high-CPC US B2B, logistics, home services, and e-commerce growth (USD pricing)</li></ul>
               <h2 class="cs-font_36 mb-4">Why location matters less than fit</h2>
               <p>In 2026, geography is largely irrelevant to marketing-execution quality. Time zone overlap matters more than physical proximity. Apex Marketings overlaps 5+ hours with UK and 4 hours with US East Coast business hours, which is enough for daily collaboration on every active engagement.</p>
               <p>What you actually want from a marketing agency: clear scope, weekly performance reporting, written communication, sensible attribution. We do those four things from Rawalpindi exactly the way the best US/UK agencies do them.</p>
@@ -60,37 +63,37 @@ $seo_desc = "Apex Marketings serves digital marketing clients across Pakistan (R
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Our Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Our Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">What we deliver across regions</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../process/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Process</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Process</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">How we run engagements</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Transparent rates</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../case-studies/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Real client work</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../contact/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact Us</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact Us</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Talk to our team</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free estimate in 24 hours</p>
           </a>
         </div>

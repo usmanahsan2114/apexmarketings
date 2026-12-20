@@ -1,6 +1,6 @@
-﻿<?php
+<?php
 $seo_title = "What is Domain Authority? | Apex Marketings Glossary";
-$seo_desc = "Domain Authority (DA) is a third-party score from 1-100 that predicts how well a site may rank. It is not a Google ranking factor. Here is how to read it honestly.";
+$seo_desc = "Domain Authority (DA) is a 1–100 third-party score estimating ranking strength. It is not a Google ranking factor — here is how to interpret it honestly.";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
@@ -98,37 +98,37 @@ $seo_desc = "Domain Authority (DA) is a third-party score from 1-100 that predic
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../glossary/seo/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">SEO is the practice of optimizing a website to rank higher in unpaid search resu...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/technical-seo/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Technical SEO</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Technical SEO</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Technical SEO is the engineering side of SEO &mdash; site speed, crawlability, schema...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/local-seo/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local SEO</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local SEO</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Local SEO is the practice of optimizing a business to rank in local map results....</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/seo-services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Related Apex Marketings service</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">All marketing terms</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free consultation</p>
           </a>
         </div>
@@ -136,6 +136,33 @@ $seo_desc = "Domain Authority (DA) is a third-party score from 1-100 that predic
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Related Terms</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../backlink/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is a backlink?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A backlink is a link from one website to another. Learn why backlinks build authority, quality vs quantity, and how…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../e-e-a-t/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is E-E-A-T?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">E-E-A-T stands for Experience, Expertise, Authoritativeness, and Trust — the signals Google uses to judge whether…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../quality-score/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is Quality Score?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Quality Score is Google Ads' 1-10 rating of your keyword, ad and landing page relevance — higher scores lower your…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

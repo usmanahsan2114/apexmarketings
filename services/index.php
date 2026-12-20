@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="no-js" lang="en">
 
 <head>
@@ -84,9 +84,9 @@
     <div class="container">
       <div class="cs-page_heading_in">
         <h1 class="cs-page_title cs-font_50 cs-white_color">Services</h1>
-        <h4 class="cs-hero_title wow fadeInRight" data-wow-duration="0.8s" data-wow-delay="0.2s">
+        <p class="cs-hero_title wow fadeInRight" data-wow-duration="0.8s" data-wow-delay="0.2s" style="font-size:clamp(20px,2.4vw,28px);line-height:1.4;margin-top:8px;">
           <span class="cs-accent_color">Marketing </span> That Levels Up Your <span class="cs-accent_color">Brand</span>
-        </h4>
+        </p>
         <ol class="breadcrumb" style="background:transparent;justify-content:center;color:rgba(255,255,255,0.7);font-size:14px;margin-top:14px;"><a href="../">Home</a> <span style="opacity:0.5;margin:0 8px;">/</span> <span aria-current="page">Services</span></ol>
       </div>
     </div>
@@ -132,7 +132,7 @@
       <div class="row">
         <div class="col-xl-4">
           <div class="cs-section_heading cs-style1">
-            <h3 class="cs-section_subtitle">What Can We Do</h3>
+            <p class="cs-section_subtitle">What Can We Do</p>
             <h2 class="cs-section_title">Boost Your Brand with Our Services</h2>
           </div>
           <div class="cs-height_90 cs-height_lg_45"></div>
@@ -263,7 +263,7 @@
   <div class="container">
     <div class="cs-height_70 cs-height_lg_40"></div>
     <div class="cs-section_heading cs-style1">
-      <h3 class="cs-section_subtitle">Questions</h3>
+      <p class="cs-section_subtitle">Questions</p>
       <h2 class="cs-section_title">Frequently asked questions</h2>
     </div>
     <div class="cs-height_45 cs-height_lg_30"></div>

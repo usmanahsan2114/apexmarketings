@@ -1,6 +1,6 @@
-﻿<?php
+<?php
 $seo_title = "Digital Marketing for Canada (Toronto, Vancouver)";
-$seo_desc = "SEO, Google and Meta Ads, and social media for Canadian brands from Apex Marketings, delivered remotely with CASL-aware outreach, morning overlap and CAD invoicing.";
+$seo_desc = "SEO, Google & Meta Ads, and social growth for Canadian brands from Apex Marketings — remote delivery, CASL-aware outreach, morning overlap, and CAD invoicing.";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
@@ -8,7 +8,7 @@ $seo_desc = "SEO, Google and Meta Ads, and social media for Canadian brands from
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Locations","item":"https://apexmarketings.com/locations/"},{"@type":"ListItem","position":3,"name":"Canada","item":"https://apexmarketings.com/locations/canada/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":["ProfessionalService","LocalBusiness"],"@id":"https://apexmarketings.com/locations/canada/#service","name":"Apex Marketings — Canada","description":"Digital marketing services for Canada-based clients, delivered remotely with CASL-compliant outreach.","provider":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com/"},"areaServed":{"@type":"Country","name":"Canada"},"url":"https://apexmarketings.com/locations/canada/"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":"https://apexmarketings.com/locations/canada/#service","name":"Apex Marketings — Canada","description":"Digital marketing services for Canada-based clients, delivered remotely with CASL-compliant outreach.","provider":{"@type":"Organization","name":"Apex Marketings","url":"https://apexmarketings.com/"},"areaServed":{"@type":"Country","name":"Canada"},"url":"https://apexmarketings.com/locations/canada/"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do you have a Canada office?","acceptedAnswer":{"@type":"Answer","text":"Our headquarters is in Rawalpindi, Pakistan. We don't maintain offices elsewhere; work for Canadian brands is delivered remotely with weekly demos and milestone check-ins, scheduled in your time zone."}},{"@type":"Question","name":"Do you handle CASL and Canadian privacy rules?","acceptedAnswer":{"@type":"Answer","text":"Yes. Email and SMS outreach is built to be CASL-compliant (express or implied consent, clear identification, and one-click unsubscribe), and we handle personal data in line with PIPEDA. Where data residency matters, builds can be hosted in Canadian cloud regions through our sister company Apex IT Solutions."}},{"@type":"Question","name":"Can you market in both English and French?","acceptedAnswer":{"@type":"Answer","text":"We run English campaigns across Canada and can support French-language campaigns for Quebec and bilingual markets, with native French content produced by French-speaking writers."}},{"@type":"Question","name":"What does it cost, and how do payments work from Canada?","acceptedAnswer":{"@type":"Answer","text":"Published starting-from rates: SEO from USD 800/month, paid-ads management from USD 600/month plus ad spend, full-service retainers from USD 2,000/month. Invoicing in CAD or USD via Wise or Stripe; clients always own their ad accounts and analytics."}}]}</script>
 </head>
 <body>
@@ -67,37 +67,37 @@ $seo_desc = "SEO, Google and Meta Ads, and social media for Canadian brands from
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Transparent rates</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../usa/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">USA Marketing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">USA Marketing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Our North America coverage</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">What we offer</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../industries/ecommerce/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">E-commerce</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">E-commerce</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Online store growth</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../contact/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Talk to our team</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free estimate</p>
           </a>
         </div>
@@ -105,6 +105,33 @@ $seo_desc = "SEO, Google and Meta Ads, and social media for Canadian brands from
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Other Markets We Serve</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../usa/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing for USA-Based Brands</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Digital Marketing for USA-Based Brands. SEO, paid ads, social media, and full-service marketing from Apex Marketings…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../uk/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing for UK-Based Brands</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Digital Marketing for UK-Based Brands. SEO, paid ads, social media, and full-service marketing from Apex Marketings…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../gcc/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Agency for GCC Businesses</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">SEO, Google and Meta Ads, and bilingual Arabic and English campaigns for brands in the UAE, Saudi Arabia, Qatar…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

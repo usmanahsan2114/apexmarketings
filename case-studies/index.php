@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="no-js" lang="en">
 
 <head>
@@ -42,10 +42,10 @@
         <div class="swiper-slide">
           <div class="cs-hero cs-style5">
             <figure class="cs-swiper_parallax_bg" data-src="../assets/img/casestudy/678.webp"><img loading="lazy" decoding="async" width="1920" height="1000"
-                src="../assets/img/casestudy/678.webp" alt="678 Junk Removal case study" class="cs-entity_img"></figure>
+                src="../assets/img/casestudy/678.webp" alt="678RidJunk case study" class="cs-entity_img"></figure>
             <div class="cs-hero_text">
               <h2 class="cs-hero_title">
-                <span style="color: #e6ad02;">678 Junk Removal </span> <span style="color: #fff;"> Website Modernization</span>
+                <span style="color: #e6ad02;">678RidJunk </span> <span style="color: #fff;"> Website Modernization</span>
               </h2>
               <a href="678ridjunk/" class="cs-btn cs-style1 cs-type1"><span>View Case Study</span></a>
             </div>
@@ -151,7 +151,7 @@
     <div class="container">
       <div class="cs-height_90 cs-height_lg_50"></div>
       <div class="cs-section_heading cs-style1 text-center">
-        <h3 class="cs-section_subtitle">Case Studies</h3>
+        <p class="cs-section_subtitle">Case Studies</p>
         <h1 class="cs-section_title">Marketing and Website Case Studies</h1>
       </div>
       <div class="cs-height_45 cs-height_lg_30"></div>
@@ -187,16 +187,11 @@
   <section class="apex-am-case-library">
     <div class="container">
       <div class="cs-section_heading cs-style1 text-center">
-        <h3 class="cs-section_subtitle">More Case Studies</h3>
+        <p class="cs-section_subtitle">More Case Studies</p>
         <h2 class="cs-section_title">Website projects with premium visual proof</h2>
       </div>
       <div class="cs-height_70 cs-height_lg_40"></div>
       <div class="apex-am-visual-grid apex-am-case-list">
-        <a href="apexitsolutions-co/"><img width="1600" height="1000" src="../assets/img/portfolio/mockups/apexitsolutions-co/hero-mockup-1600x1000.webp" alt="Apex IT Solutions case study mockup" loading="lazy" decoding="async"><span>Apex IT Solutions</span></a>
-        <a href="apexmarketings-com/"><img width="1600" height="1000" src="../assets/img/portfolio/mockups/apexmarketings-com/hero-mockup-1600x1000.webp" alt="Apex Marketings case study mockup" loading="lazy" decoding="async"><span>Apex Marketings</span></a>
-        <a href="usman-apexitsolutions-co/"><img width="1600" height="1000" src="../assets/img/portfolio/mockups/usman-apexitsolutions-co/hero-mockup-1600x1000.webp" alt="Usman Founder Portfolio case study mockup" loading="lazy" decoding="async"><span>Usman Founder Portfolio</span></a>
-        <a href="inventory-apexitsolutions-co/"><img width="1600" height="1000" src="../assets/img/portfolio/mockups/inventory-apexitsolutions-co/hero-mockup-1600x1000.webp" alt="Inventory Platform case study mockup" loading="lazy" decoding="async"><span>Inventory Platform</span></a>
-        <a href="devops-apexitsolutions-co/"><img width="1600" height="1000" src="../assets/img/portfolio/mockups/devops-apexitsolutions-co/hero-mockup-1600x1000.webp" alt="DevOps Apex case study mockup" loading="lazy" decoding="async"><span>DevOps Apex</span></a>
         <a href="readkhanabadosh-com/"><img width="1600" height="1000" src="../assets/img/portfolio/mockups/readkhanabadosh-com/hero-mockup-1600x1000.webp" alt="Read Khanabadosh case study mockup" loading="lazy" decoding="async"><span>Read Khanabadosh</span></a>
         <a href="pakgusu-com/"><img width="1600" height="1000" src="../assets/img/portfolio/mockups/pakgusu-com/hero-mockup-1600x1000.webp" alt="Pakgusu case study mockup" loading="lazy" decoding="async"><span>Pakgusu</span></a>
         <a href="rekrutify-com/"><img width="1600" height="1000" src="../assets/img/portfolio/mockups/rekrutify-com/hero-mockup-1600x1000.webp" alt="Rekrutify case study mockup" loading="lazy" decoding="async"><span>Rekrutify</span></a>
@@ -211,13 +206,21 @@
         <a href="altr/"><img width="1600" height="1000" src="../assets/img/portfolio/mockups/altrgroup-com/hero-mockup-1600x1000.webp" alt="ALTR Group case study mockup" loading="lazy" decoding="async"><span>ALTR Group</span></a>
         <a href="educonsultancy-site/"><img width="1600" height="1000" src="../assets/img/portfolio/mockups/educonsultancy-site/hero-mockup-1600x1000.webp" alt="Edu Consultancy case study mockup" loading="lazy" decoding="async"><span>Edu Consultancy</span></a>
         <a href="tyremart-site/"><img width="1600" height="1000" src="../assets/img/portfolio/mockups/tyremart-site/hero-mockup-1600x1000.webp" alt="Tyremart case study mockup" loading="lazy" decoding="async"><span>Tyremart</span></a>
-        <a href="apexitsolutions-co-websites-starlabs/"><img width="1600" height="1000" src="../assets/img/portfolio/mockups/apexitsolutions-co-websites-starlabs/hero-mockup-1600x1000.webp" alt="StarLabs Demo case study mockup" loading="lazy" decoding="async"><span>StarLabs Demo</span></a>
-        <a href="apexitsolutions-co-websites-zerohnyx/"><img width="1600" height="1000" src="../assets/img/portfolio/mockups/apexitsolutions-co-websites-zerohnyx/hero-mockup-1600x1000.webp" alt="Zerohnyx Demo case study mockup" loading="lazy" decoding="async"><span>Zerohnyx Demo</span></a>
-        <a href="apexitsolutions-co-websites-cloverly/"><img width="1600" height="1000" src="../assets/img/portfolio/mockups/apexitsolutions-co-websites-cloverly/hero-mockup-1600x1000.webp" alt="Cloverly Demo case study mockup" loading="lazy" decoding="async"><span>Cloverly Demo</span></a>
       </div>
     </div>
   </section>
 
+  <section class="cs-spacing" style="padding:24px 0 56px;" data-apex-enriched="am-cases-v1">
+    <div class="container">
+      <div style="background:#141820;border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:32px;">
+        <h2 class="cs-font_28 cs-white_color mb-3">How Apex Marketings Structures &amp; Verifies Client Growth</h2>
+        <p style="color:#d6dde6;line-height:1.75;margin-bottom:14px;">Every case study combines conversion-ready web presentation with honest commercial context across B2B exporters, logistics providers, SaaS tools, healthcare clinics, and e-commerce stores serving Gulf, Western, and Pakistani markets. Metrics like organic Search Console impressions, click velocity lifts, and qualified lead counts are cited strictly from real verified client dashboards.</p>
+        <p style="color:#d6dde6;line-height:1.75;margin:0;">Want comparable conversion polish, SEO authority, and paid funnel efficiency for your business? Explore our <a href="../pricing/" style="color:#e6ad02;text-decoration:underline;">transparent multi-currency pricing</a> or <a href="../quote/" style="color:#e6ad02;text-decoration:underline;">request a bespoke growth proposal</a> within 24 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <?php include_once('../include/footer1.php'); ?>
 
   <!-- Start Video Popup -->
   <div class="cs-video_popup">

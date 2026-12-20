@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "How to Choose a Digital Marketing Agency: A Checklist";
 $seo_desc = "A buyer's checklist for hiring a digital marketing agency: who owns your ad accounts and data, pricing transparency, lead-tied reporting, and red flags.";
 ?>
@@ -96,37 +96,37 @@ $seo_desc = "A buyer's checklist for hiring a digital marketing agency: who owns
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Transparent Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Transparent Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Published starting-from rates</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/ppc-management/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">PPC Management</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">PPC Management</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Accounts stay yours</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../blogs/paid-ads-retainer-guide/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Paid Ads Retainer Guide</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Paid Ads Retainer Guide</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">How retainers should work</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../blogs/seo-vs-paid-ads-which-growth-channel/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO vs Paid Ads</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO vs Paid Ads</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Pick the right channel</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../case-studies/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Case Studies</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">See the work</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../contact/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Contact</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free 30-minute call</p>
           </a>
         </div>
@@ -134,6 +134,39 @@ $seo_desc = "A buyer's checklist for hiring a digital marketing agency: who owns
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../paid-ads-retainer-guide/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Paid Ads Retainers: Management Fees vs Ad Spend</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">What you actually pay for with a paid ads agency: management fee vs ad spend, the common fee models, what a good…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../how-to-choose-digital-marketing-agency-pakistan-uae/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">How to Choose a Digital Marketing Agency in Pakistan &amp; UAE (2026 Guide)</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Vetting guide for hiring a marketing agency in Pakistan and UAE: realistic 2026 pricing in PKR, AED &amp; USD, contract…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../social-media-management-pricing-guide-small-businesses/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Social Media Management Pricing Guide for Small Businesses 2026</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Real social media management pricing for small businesses in 2026. PKR, USD, GBP rates for Instagram, Facebook…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../digital-marketing-cost-pakistan-usa-uk-uae/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">How Much Does Digital Marketing Cost in Pakistan, USA, UK, and UAE in 2026?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Real digital marketing pricing for 2026 in PKR, USD, GBP, AED. SEO, Google Ads, Meta Ads, social media, and…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

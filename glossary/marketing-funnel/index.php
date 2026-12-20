@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "What is a Marketing Funnel? | Apex Marketings Glossary";
 $seo_desc = "The marketing funnel maps a customer's journey from first awareness through final purchase (and ideally beyond, into retention and advocacy).";
 ?>
@@ -61,43 +61,43 @@ $seo_desc = "The marketing funnel maps a customer's journey from first awareness
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../glossary/lead-magnet/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Lead Magnet</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Lead Magnet</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">A lead magnet is a valuable free resource (ebook, checklist, template, course) g...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/conversion-rate-optimization/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">CRO</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">CRO</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">CRO is the practice of systematically testing and improving website pages to con...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/retargeting/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Retargeting</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Retargeting</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Retargeting shows ads to people who already visited your site or interacted with...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/utm-tracking/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">UTM Tracking</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">UTM Tracking</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">UTM parameters are tags added to URLs that let analytics tools attribute traffic...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/digital-marketing-strategy/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Strategy</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Strategy</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Related Apex Marketings service</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">All marketing terms</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free consultation</p>
           </a>
         </div>
@@ -105,6 +105,45 @@ $seo_desc = "The marketing funnel maps a customer's journey from first awareness
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Related Terms</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../utm-tracking/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is UTM Tracking (UTM Parameters)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">UTM parameters are tags added to URLs that let analytics tools attribute traffic to specific marketing sources.</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../conversion-rate-optimization/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is CRO (Conversion Rate Optimization)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">CRO is the practice of systematically testing and improving website pages to convert more visitors into customers or…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../lead-magnet/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is a Lead Magnet?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A lead magnet is a valuable free resource (ebook, checklist, template, course) given in exchange for an email address.</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../lookalike-audience/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is a Lookalike Audience?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A lookalike audience is a paid-ad targeting feature that finds new people similar to your existing customers.</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../retargeting/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is Retargeting (Remarketing)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Retargeting shows ads to people who already visited your site or interacted with your brand but didn't convert.</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

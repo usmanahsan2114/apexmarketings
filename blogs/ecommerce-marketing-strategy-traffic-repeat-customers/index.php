@@ -1,5 +1,5 @@
-﻿<?php
-$seo_title = "E-Commerce Marketing Strategy: From First Visit to Repeat Customer";
+<?php
+$seo_title = 'E-Commerce Marketing Strategy: First Visit to Repeat Customer';
 $seo_desc = "Real e-commerce marketing playbook for 2026: traffic acquisition, conversion optimization, retention loops, and the channels that deliver 3-5x ROAS.";
 ?>
 <!DOCTYPE html>
@@ -76,37 +76,37 @@ $seo_desc = "Real e-commerce marketing playbook for 2026: traffic acquisition, c
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../blogs/google-ads-vs-meta-ads-which-platform-converts-better/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Google Ads vs Meta Ads</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Google Ads vs Meta Ads</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Which platform wins</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/e-commerce-services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">E-Commerce Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">E-Commerce Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Our e-commerce retainer</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../industries/ecommerce/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">E-Commerce Industry</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">E-Commerce Industry</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Industry-specific approach</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../blogs/high-converting-landing-page-paid-campaigns/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Landing Pages</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Landing Pages</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Conversion-focused landing pages</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Apex Marketings rates</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free estimate</p>
           </a>
         </div>
@@ -114,6 +114,45 @@ $seo_desc = "Real e-commerce marketing playbook for 2026: traffic acquisition, c
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../digital-marketing-checklist-new-website/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Checklist for a New Website: The First 90 Days</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Complete 90-day digital marketing checklist for a new website. Setup, technical foundations, content, paid ads…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../instagram-growth-for-brands-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Instagram Growth for Brands in 2026: A Working Playbook</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Practical Instagram growth playbook for brands in 2026. Reels, collaborations, hashtag strategy, content cadence, and…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../how-to-generate-qualified-leads-service-business-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">How to Generate Qualified Leads for a Service Business in 2026</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Real playbook for service businesses (lawyers, agencies, contractors, consultants) to generate qualified leads in…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../b2b-ecommerce-growth-strategy-wholesale-portals/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">B2B eCommerce Growth Strategy: Wholesale Portals &amp; Lead Generation</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Complete 2026 B2B eCommerce strategy: architecting gated wholesale portals, automating Request-for-Quote (RFQ)…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../instagram-ads-vs-tiktok-ads/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Instagram Ads vs TikTok Ads: Who Wins Your Budget?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A decision framework for Instagram Ads vs TikTok Ads: audience fit, creative demands, funnel roles, production…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

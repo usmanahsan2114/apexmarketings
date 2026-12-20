@@ -7,89 +7,7 @@ $seo_desc = "Performance marketing for Lahore brands: Meta and Google Ads, SEO a
 <head>
   <meta charset="utf-8">
   <?php include_once('../../include/head2.php'); ?>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://apexmarketings.com/"},
-          {"@type": "ListItem", "position": 2, "name": "Locations", "item": "https://apexmarketings.com/locations/"},
-          {"@type": "ListItem", "position": 3, "name": "Lahore", "item": "https://apexmarketings.com/locations/lahore/"}
-        ]
-      },
-      {
-        "@type": ["ProfessionalService", "LocalBusiness"],
-        "@id": "https://apexmarketings.com/locations/lahore/#agency",
-        "name": "Apex Marketings — Lahore Performance & E-Commerce Agency",
-        "description": "High-growth digital marketing, Meta Ads scaling, Shopify conversion optimization, and technical SEO for Lahore's D2C retail brands, tech startups, and creative agencies.",
-        "url": "https://apexmarketings.com/locations/lahore/",
-        "telephone": "+923392012739",
-        "priceRange": "$$$",
-        "provider": {
-          "@type": "Organization",
-          "@id": "https://apexmarketings.com/#agency"
-        },
-        "areaServed": [
-          {"@type": "City", "name": "Lahore", "sameAs": "https://en.wikipedia.org/wiki/Lahore"},
-          {"@type": "AdministrativeArea", "name": "Gulberg"},
-          {"@type": "AdministrativeArea", "name": "DHA Lahore"},
-          {"@type": "AdministrativeArea", "name": "Johar Town"},
-          {"@type": "AdministrativeArea", "name": "Model Town"},
-          {"@type": "AdministrativeArea", "name": "Bahria Town Lahore"}
-        ],
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": "31.5204",
-          "longitude": "74.3587"
-        },
-        "hasMap": "https://maps.google.com/?q=31.5204,74.3587",
-        "parentOrganization": {
-          "@id": "https://apexmarketings.com/#agency"
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://apexmarketings.com/locations/lahore/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How does Apex Marketings scale Meta Ads (Facebook & Instagram) ROAS for Lahore D2C brands?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We implement full-funnel creative testing frameworks, combining broad Advantage+ audience targeting with dynamic catalog ads and retention remarketing. We test 15-20 creative hooks monthly (UGC, founder stories, comparison tables) to scale monthly ad spend step by step while keeping ROAS above your break-even point."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What conversion optimization services do you provide for Shopify and WooCommerce stores?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We conduct full quantitative UX audits, checkout funnel streamlining, sub-2-second mobile speed optimization, and automated abandoned cart recovery flows (SMS and WhatsApp integration) that remove friction between product page and payment."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does your agency serve clients in DHA, Gulberg, and Johar Town?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We work remote-first with senior marketing strategists assigned directly to your account. We conduct weekly live sprint reviews via Zoom or Google Meet, provide 24/7 Slack communication, and host on-site quarterly strategy sessions at client headquarters across Lahore."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are your retainer tiers for Lahore businesses?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Single-channel growth retainers (such as Meta Ads or Organic SEO) start from PKR 120,000 to PKR 180,000 / month (or USD $600-$900). Full-service e-commerce scaling retainers incorporating paid acquisition, creative production, and CRO range from PKR 350,000 to PKR 850,000 / month."
-            }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://apexmarketings.com/"},{"@type":"ListItem","position":2,"name":"Locations","item":"https://apexmarketings.com/locations/"},{"@type":"ListItem","position":3,"name":"Lahore","item":"https://apexmarketings.com/locations/lahore/"}]},{"@type":"Service","@id":"https://apexmarketings.com/locations/lahore/#agency","name":"Apex Marketings — Lahore Performance & E-Commerce Agency","description":"High-growth digital marketing, Meta Ads scaling, Shopify conversion optimization, and technical SEO for Lahore's D2C retail brands, tech startups, and creative agencies.","url":"https://apexmarketings.com/locations/lahore/","telephone":"+923392012739","priceRange":"$$$","provider":{"@type":"Organization","@id":"https://apexmarketings.com/#agency"},"areaServed":[{"@type":"City","name":"Lahore","sameAs":"https://en.wikipedia.org/wiki/Lahore"},{"@type":"AdministrativeArea","name":"Gulberg"},{"@type":"AdministrativeArea","name":"DHA Lahore"},{"@type":"AdministrativeArea","name":"Johar Town"},{"@type":"AdministrativeArea","name":"Model Town"},{"@type":"AdministrativeArea","name":"Bahria Town Lahore"}],"geo":{"@type":"GeoCoordinates","latitude":"31.5204","longitude":"74.3587"},"hasMap":"https://maps.google.com/?q=31.5204,74.3587","parentOrganization":{"@id":"https://apexmarketings.com/#agency"}},{"@type":"FAQPage","@id":"https://apexmarketings.com/locations/lahore/#faq","mainEntity":[{"@type":"Question","name":"How does Apex Marketings scale Meta Ads (Facebook & Instagram) ROAS for Lahore D2C brands?","acceptedAnswer":{"@type":"Answer","text":"We implement full-funnel creative testing frameworks, combining broad Advantage+ audience targeting with dynamic catalog ads and retention remarketing. We test 15-20 creative hooks monthly (UGC, founder stories, comparison tables) to scale monthly ad spend step by step while keeping ROAS above your break-even point."}},{"@type":"Question","name":"What conversion optimization services do you provide for Shopify and WooCommerce stores?","acceptedAnswer":{"@type":"Answer","text":"We conduct full quantitative UX audits, checkout funnel streamlining, sub-2-second mobile speed optimization, and automated abandoned cart recovery flows (SMS and WhatsApp integration) that remove friction between product page and payment."}},{"@type":"Question","name":"How does your agency serve clients in DHA, Gulberg, and Johar Town?","acceptedAnswer":{"@type":"Answer","text":"We work remote-first with senior marketing strategists assigned directly to your account. We conduct weekly live sprint reviews via Zoom or Google Meet, provide 24/7 Slack communication, and host on-site quarterly strategy sessions at client headquarters across Lahore."}},{"@type":"Question","name":"What are your retainer tiers for Lahore businesses?","acceptedAnswer":{"@type":"Answer","text":"Single-channel growth retainers (such as Meta Ads or Organic SEO) start from PKR 170,000 to PKR 250,000 / month (or USD $600-$900). Full-service e-commerce scaling retainers incorporating paid acquisition, creative production, and CRO range from PKR 350,000 to PKR 850,000 / month."}}]}]}</script>
 </head>
 <body>
   <div class="cs-preloader cs-center">
@@ -230,7 +148,7 @@ $seo_desc = "Performance marketing for Lahore brands: Meta and Google Ads, SEO a
 
               <h3 class="cs-font_22 mb-2">What are your retainer tiers for Lahore businesses?</h3>
               <p>
-                Single-channel growth retainers (such as Meta Ads or Organic SEO) start from PKR 120,000 to PKR 180,000 / month (or USD $600-$900). Full-service e-commerce scaling retainers incorporating paid acquisition, creative production, and CRO range from PKR 350,000 to PKR 850,000 / month.
+                Single-channel growth retainers (such as Meta Ads or Organic SEO) start from PKR 170,000 to PKR 250,000 / month (or USD $600-$900). Full-service e-commerce scaling retainers incorporating paid acquisition, creative production, and CRO range from PKR 350,000 to PKR 850,000 / month.
               </p>
             </div>
 
@@ -249,6 +167,39 @@ $seo_desc = "Performance marketing for Lahore brands: Meta and Google Ads, SEO a
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Other Markets We Serve</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../karachi/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Agency in Karachi</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Performance marketing for Karachi businesses: B2B and export SEO, Google Ads and e-commerce growth from Apex…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../islamabad/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Agency in Islamabad</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Digital Marketing Agency in Islamabad. SEO, paid ads, social media, and full-service marketing from Apex Marketings…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../rawalpindi/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Agency in Rawalpindi</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Rawalpindi's results-driven digital marketing agency. SEO, Google &amp; Meta Ads, and social media that bring local…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../gcc/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Agency for GCC Businesses</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">SEO, Google and Meta Ads, and bilingual Arabic and English campaigns for brands in the UAE, Saudi Arabia, Qatar…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

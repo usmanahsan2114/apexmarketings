@@ -1,6 +1,6 @@
 <?php
 $seo_title = "Zero to Page One in the GCC: A 2-Month B2B SEO Playbook";
-$seo_desc = "How a B2B exporter went from 0 organic visitors to 124 sessions/month and page-1 GCC rankings in two months — the answer-first SEO playbook, with real GA4 & GSC numbers.";
+$seo_desc = 'How an exporter achieved page-1 GCC search visibility in two months using technical fixes and answer-first B2B SEO without inflating ad spend.';
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
@@ -127,6 +127,45 @@ $seo_desc = "How a B2B exporter went from 0 organic visitors to 124 sessions/mon
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../b2b-seo-industrial-exporter-gcc-case-study/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">B2B SEO for an Industrial Exporter: A GCC Case Study</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">How to rank an industrial exporter in the GCC: answer-first content, country and Arabic pages, clean technical SEO…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../optimizing-for-ai-search-answer-engines-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Answer Engine Optimization: Getting Cited by AI</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A practical 2026 AEO guide to getting cited by ChatGPT, Google AI Overviews, Perplexity, and Copilot: structured…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../seo-first-90-days-what-to-expect/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What to Expect in the First 90 Days of SEO (Month by Month)</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A month-by-month look at the first 90 days of SEO: what gets done, which results are realistic by day 90, the KPIs to…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../generative-engine-optimization-geo-aeo-playbook-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Generative Engine Optimization (GEO) &amp; AEO Strategy: 2026 B2B Playbook</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">How B2B brands get cited in ChatGPT Search, Perplexity, Gemini, and Google AI Overviews. Actionable scoring rubric…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../../locations/gcc/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing Agency for GCC Businesses</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">SEO, Google and Meta Ads, and bilingual Arabic and English campaigns for brands in the UAE, Saudi Arabia, Qatar…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

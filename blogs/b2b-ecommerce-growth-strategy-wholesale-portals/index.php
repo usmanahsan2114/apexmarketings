@@ -1,5 +1,5 @@
 <?php
-$seo_title = "B2B eCommerce Growth Strategy: Wholesale Portals & Lead Generation";
+$seo_title = 'B2B eCommerce Growth: Wholesale Portals & Lead Generation';
 $seo_desc = "Complete 2026 B2B eCommerce strategy: architecting gated wholesale portals, automating Request-for-Quote (RFQ) pipelines, and scaling commercial orders.";
 ?>
 <!DOCTYPE html>
@@ -40,7 +40,7 @@ $seo_desc = "Complete 2026 B2B eCommerce strategy: architecting gated wholesale 
           <article style="font-size:16px;line-height:1.7;color:#ddd;">
             <!-- AEO Direct Answer Summary Box -->
             <div style="background:#1a1a1a;border-left:4px solid #e6ad02;padding:26px;border-radius:0 10px 10px 0;margin-bottom:40px;">
-              <h3 style="margin-top:0;font-size:20px;color:#fff;margin-bottom:10px;">Executive Summary: Scaling B2B Digital Commerce</h3>
+              <h2 style="margin-top:0;font-size:20px;color:#fff;margin-bottom:10px;">Executive Summary: Scaling B2B Digital Commerce</h2>
               <p style="margin:0;line-height:1.7;color:#bbb;">
                 B2B digital commerce is rapidly shifting away from offline PDF quote exchanges to automated <strong>wholesale self-service portals</strong>. By architecting customer-specific pricing tiers, automated Request-for-Quote (RFQ) engines, and high-intent technical SEO, manufacturers and distributors reduce administrative sales cycle times by up to 60% while capturing high-margin wholesale reorders. See our <a href="../../services/e-commerce-services/" style="color:#e6ad02;text-decoration:underline;">E-Commerce Solutions & Marketing</a>.
               </p>
@@ -117,6 +117,39 @@ $seo_desc = "Complete 2026 B2B eCommerce strategy: architecting gated wholesale 
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../meta-ads-scaling-b2b-ecommerce/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Meta Ads for High-Ticket B2B &amp; eCommerce: Scaling Beyond 4x ROAS</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Advanced Meta advertising playbook for 2026: Advantage+ Shopping Campaigns, creative testing frameworks, CRM lead…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../ecommerce-marketing-strategy-traffic-repeat-customers/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">E-Commerce Marketing Strategy: From First Visit to Repeat Customer</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Real e-commerce marketing playbook for 2026: traffic acquisition, conversion optimization, retention loops, and the…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../performance-marketing-vs-traditional-digital-marketing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Performance Marketing vs Traditional Marketing: The 2026 ROI Playbook</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Understand the fundamental difference: vanity brand metrics vs direct-response performance marketing. Learn blended…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../../services/e-commerce-services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">E-Commerce Basics</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Boost your online store with Apex Marketings' custom e-commerce development, automation, and optimization services…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>
   <script src="../../assets/js/main.js?v=20260820-aurora1"></script>

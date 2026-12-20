@@ -66,37 +66,37 @@ $seo_desc = "A marketing retainer is a fixed monthly fee paid to an agency or co
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../glossary/customer-lifetime-value/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Customer Lifetime Value</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Customer Lifetime Value</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">The total revenue a business earns from a customer over the whole relationship ...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/marketing-funnel/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Marketing Funnel</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Marketing Funnel</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">The staged journey a buyer takes from first hearing about you to becoming a cus...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/roas/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">ROAS</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">ROAS</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Return on ad spend — the revenue generated for every unit of currency spent on ...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../pricing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Pricing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Published starting rates for Apex Marketings retainers</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">All marketing terms</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free consultation</p>
           </a>
         </div>
@@ -118,6 +118,33 @@ $seo_desc = "A marketing retainer is a fixed monthly fee paid to an agency or co
 </section>
 
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Related Terms</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../white-label-marketing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is White-Label Marketing?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">White-label marketing is when one company delivers the marketing work and another sells it to the client under its…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../cost-per-lead/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is Cost Per Lead (CPL)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Cost per lead (CPL) is total marketing spend divided by the number of leads generated in the same period — the…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../customer-lifetime-value/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is Customer Lifetime Value (LTV)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Customer Lifetime Value (LTV) is the total profit a business earns from one customer across the whole relationship…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

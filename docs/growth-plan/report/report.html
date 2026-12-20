@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Apex Growth & Visibility Report · 4–17 December 2026</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --navy: #0B1526; --ink: #1B2333; --muted: #667085; --line: #E4E7EC; --soft: #F6F8FB;
+    --ait: #0A79BE; --ait-d: #0C5484; --am: #E5A800; --am-d: #8A6400;
+    --ok: #12805C; --ok-bg: #E3F5EC; --wait: #A15C00; --wait-bg: #FFF1D6; --own: #B42318; --own-bg: #FDE7E5;
+  }
+  html, body { font-family: "Segoe UI", "Segoe UI Variable", Arial, sans-serif; color: var(--ink); font-size: 10.2pt; line-height: 1.42; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; padding: 11mm 13mm 11mm; position: relative; page-break-after: always; overflow: hidden; }
+  .page:last-child { page-break-after: auto; }
+
+  .hero { background: linear-gradient(135deg, #0B1526 0%, #10233F 62%, #1A2A1F 100%); border-radius: 14px; padding: 20px 24px 18px; color: #fff; position: relative; overflow: hidden; }
+  .hero::after { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; background: radial-gradient(circle, rgba(229,168,0,.22), rgba(229,168,0,0) 70%); }
+  .hero::before { content: ""; position: absolute; left: 40%; bottom: -90px; width: 260px; height: 200px; border-radius: 50%; background: radial-gradient(circle, rgba(10,121,190,.28), rgba(10,121,190,0) 70%); }
+  .logos { display: flex; align-items: center; gap: 18px; margin-bottom: 12px; position: relative; z-index: 1; }
+  .logos img.ait { height: 44px; }
+  .logos img.am { height: 30px; }
+  .logos .x { color: #7F8BA0; font-size: 13pt; }
+  .logos .amname { font-family: Georgia, serif; font-size: 13pt; color: #F2C230; letter-spacing: .3px; margin-left: -8px; }
+  .hero h1 { font-size: 21pt; font-weight: 700; letter-spacing: -.3px; position: relative; z-index: 1; }
+  .hero p.sub { color: #B9C3D3; font-size: 9.6pt; margin-top: 3px; position: relative; z-index: 1; }
+  .hero .note { margin-top: 10px; display: inline-block; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); border-radius: 999px; padding: 4px 12px; font-size: 8.8pt; color: #E6EBF2; position: relative; z-index: 1; }
+
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; margin: 12px 0 4px; }
+  .kpi { background: var(--soft); border: 1px solid var(--line); border-radius: 11px; padding: 10px 8px 9px; text-align: center; }
+  .kpi b { display: block; font-size: 19pt; line-height: 1.1; color: var(--navy); }
+  .kpi span { font-size: 7.6pt; letter-spacing: .5px; text-transform: uppercase; color: var(--muted); }
+
+  h2 { font-size: 12pt; margin: 10px 0 6px; display: flex; align-items: center; gap: 8px; color: var(--navy); }
+  h2::before { content: ""; width: 4px; height: 15px; border-radius: 2px; background: var(--ait); }
+  h2.gold::before { background: var(--am); }
+  h2.red::before { background: var(--own); }
+
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .card { border: 1px solid var(--line); border-radius: 11px; padding: 10px 13px 9px; border-top: 4px solid var(--ait); background: #fff; }
+  .card.am { border-top-color: var(--am); }
+  .card.both { border-top-color: #4B5565; }
+  .card h3 { font-size: 10.4pt; margin-bottom: 5px; }
+  ul.ticks { list-style: none; }
+  ul.ticks li { position: relative; padding-left: 15px; margin: 2.5px 0; font-size: 9.1pt; }
+  ul.ticks li::before { content: ""; position: absolute; left: 1px; top: 6px; width: 7px; height: 7px; border-radius: 50%; background: var(--ok); }
+  .card.am ul.ticks li::before { background: var(--am); }
+  ul.dots li::before { background: var(--wait) !important; }
+
+  table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 8.9pt; }
+  th { background: var(--navy); color: #fff; text-align: left; font-weight: 600; padding: 6px 9px; font-size: 8.6pt; }
+  th:first-child { border-top-left-radius: 8px; } th:last-child { border-top-right-radius: 8px; }
+  td { padding: 4.6px 9px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  tr:nth-child(even) td { background: #FAFBFC; }
+  td.p { font-weight: 600; white-space: nowrap; }
+  .pill { display: inline-block; border-radius: 999px; padding: 1px 8px; font-size: 7.8pt; font-weight: 700; white-space: nowrap; }
+  .live { background: var(--ok-bg); color: var(--ok); }
+  .wait { background: var(--wait-bg); color: var(--wait); }
+  .own { background: var(--own-bg); color: var(--own); }
+  .na { background: #EEF0F3; color: #667085; }
+  .tag { font-size: 7.6pt; color: var(--muted); margin-left: 4px; }
+  .legend { margin-top: 6px; font-size: 8pt; color: var(--muted); display: flex; gap: 14px; }
+  .legend i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; vertical-align: middle; }
+
+  .foot { position: absolute; left: 13mm; right: 13mm; bottom: 7mm; border-top: 1px solid var(--line); padding-top: 5px; font-size: 7.6pt; color: #98A2B3; display: flex; justify-content: space-between; }
+  .remote { margin-top: 10px; display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: center; background: linear-gradient(90deg, #EEF6FC, #FFF8E5); border: 1px solid var(--line); border-radius: 11px; padding: 9px 13px; font-size: 9.1pt; }
+  .remote .ic { width: 30px; height: 30px; border-radius: 50%; background: var(--navy); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 11pt; }
+  .actions td:first-child { font-weight: 600; }
+  .small { font-size: 8.4pt; color: var(--muted); }
+  .tl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 4px; position: relative; }
+  .tl::before { content: ""; position: absolute; left: 6%; right: 6%; top: 9px; height: 3px; background: linear-gradient(90deg, var(--ait), var(--am)); border-radius: 2px; }
+  .tl div { text-align: center; padding: 0 6px; position: relative; }
+  .tl div::before { content: ""; display: block; width: 14px; height: 14px; margin: 3px auto 6px; border-radius: 50%; background: #fff; border: 3px solid var(--navy); position: relative; z-index: 1; }
+  .tl b { display: block; font-size: 9pt; color: var(--navy); }
+  .tl span { font-size: 8.3pt; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<!-- ================= PAGE 1 ================= -->
+<section class="page">
+  <div class="hero">
+    <div class="logos">
+      <img class="ait" src="apex_it_lockup_dark.png" alt="Apex IT Solutions">
+      <span class="x">+</span>
+      <img class="am" src="apex_marketings_m_gold.png" alt="Apex Marketings">
+      <span class="amname">Apex Marketings</span>
+    </div>
+    <h1>Growth &amp; Visibility Report</h1>
+    <p class="sub">Work completed 4–17 December 2026 · apexitsolutions.co · apexmarketings.com</p>
+    <span class="note">Prepared for Usman Ahsan Pervez, Co-Founder &amp; CTO</span>
+  </div>
+
+  <div class="kpis">
+    <div class="kpi"><b>18</b><span>Platforms set up or fixed</span></div>
+    <div class="kpi"><b>14</b><span>New directory listings</span></div>
+    <div class="kpi"><b>16</b><span>LinkedIn posts scheduled</span></div>
+    <div class="kpi"><b>336</b><span>Site URLs audited · 0 issues</span></div>
+  </div>
+
+  <h2>What we completed</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>Apex IT Solutions</h3>
+      <ul class="ticks">
+        <li>Email fixed end to end: MX, SPF, DKIM, DMARC; website forms send; spam shield on every form</li>
+        <li>Search Console: all 80 old 404s redirected or retired; GA4 cleaned and linked</li>
+        <li>New official logo live on the website, favicon, schema, LinkedIn and directories</li>
+        <li>Remote-first update across 25+ pages; Usman shown as Co-Founder &amp; CTO</li>
+        <li>12 long meta descriptions fixed; all 170 URLs pass the audit</li>
+        <li>LinkedIn page refreshed (logo, cover, details); 8 posts scheduled Dec 18–30</li>
+        <li>New listings: Sortlist (live), TopDevelopers, SelectedFirms, Agency Spotter, DesignRush, GoodFirms</li>
+        <li>X profile refreshed (header, new logo, bio); usman@ mailbox set up</li>
+      </ul>
+    </div>
+    <div class="card am">
+      <h3>Apex Marketings</h3>
+      <ul class="ticks">
+        <li>Email unblocked (Titan "domain verification" error resolved); info@ forwards to Gmail</li>
+        <li>6 new city pages: Dubai, Abu Dhabi, Riyadh, Doha, London, New York</li>
+        <li>Ahrefs fixes: long metas, schema warnings, redirect chain; Bing Webmaster live</li>
+        <li><b>New LinkedIn company page created</b> (logo, cover, 14 specialties); 8 posts scheduled</li>
+        <li>Google Business Profile (4.9★, 48 reviews) phone corrected and linked in schema</li>
+        <li>New listings: Sortlist + SelectedFirms (live), TechBehemoths, TopDevelopers, Agency Spotter, DesignRush, GoodFirms, Clutch</li>
+        <li>X profile refreshed (header, bio, location); all 166 URLs pass the audit</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 class="gold">Shared work</h2>
+  <div class="card both">
+    <ul class="ticks" style="columns:2; column-gap:22px;">
+      <li>16 original post designs (no repeats) + captions for LinkedIn, Instagram and X</li>
+      <li>Cover/banner set for LinkedIn, Facebook, X and YouTube, both brands</li>
+      <li>Gmail labels, filters and send-as info@ for both inboxes</li>
+      <li>AI email-reply assistant workflow documented</li>
+      <li>WhatsApp review-request kit for clients (they write their own reviews)</li>
+      <li>Full knowledge base (docs 00–09) + handoff prompt in both repos</li>
+    </ul>
+  </div>
+
+  <div class="remote">
+    <div class="ic">R</div>
+    <div><b>Remote-first, presented as a strength.</b> Both offices still exist; the teams now work fully remotely. Public copy says "fully remote team, based in Rawalpindi": calls on Meet, Zoom or WhatsApp, kickoffs at the client's office in Rawalpindi/Islamabad, no street addresses on listings.</div>
+  </div>
+
+  <h2>How the work built up</h2>
+  <div class="tl">
+    <div><b>1 · Foundation</b><span>Email, DNS and form security fixed on both sites</span></div>
+    <div><b>2 · Search</b><span>Search Console, GA4, Bing, Ahrefs; 6 new AM city pages</span></div>
+    <div><b>3 · Directories</b><span>Sortlist, TechBehemoths, TopDevelopers, SelectedFirms</span></div>
+    <div><b>4 · 16–17 Dec</b><span>Remote-first rollout, new logo, LinkedIn, X, 7 more listings</span></div>
+  </div>
+
+  <div class="foot"><span>Apex IT Solutions · Apex Marketings · December 2026</span><span>Page 1 of 2</span></div>
+</section>
+
+<!-- ================= PAGE 2 ================= -->
+<section class="page">
+  <h2 style="margin-top:0">Every platform we created or fixed</h2>
+  <table>
+    <tr><th style="width:27%">Platform</th><th style="width:36.5%">Apex IT Solutions</th><th>Apex Marketings</th></tr>
+    <tr><td class="p">LinkedIn company page</td><td><span class="pill live">LIVE</span><span class="tag">refreshed + new logo</span></td><td><span class="pill live">CREATED</span><span class="tag">new page + cover</span></td></tr>
+    <tr><td class="p">Google Business Profile</td><td><span class="pill na">—</span></td><td><span class="pill live">LIVE 4.9★</span><span class="tag">phone fixed</span></td></tr>
+    <tr><td class="p">Clutch / The Manifest</td><td><span class="pill live">LIVE 5.0★</span><span class="tag">linked in schema</span></td><td><span class="pill wait">SUBMITTED</span><span class="tag">signup loop fixed</span></td></tr>
+    <tr><td class="p">Sortlist</td><td><span class="pill live">CREATED · LIVE</span></td><td><span class="pill live">CREATED · LIVE</span></td></tr>
+    <tr><td class="p">SelectedFirms</td><td><span class="pill wait">SUBMITTED</span></td><td><span class="pill live">CREATED · LIVE</span></td></tr>
+    <tr><td class="p">DesignRush</td><td><span class="pill wait">SUBMITTED</span></td><td><span class="pill wait">SUBMITTED</span></td></tr>
+    <tr><td class="p">GoodFirms</td><td><span class="pill wait">SUBMITTED</span></td><td><span class="pill wait">SUBMITTED</span></td></tr>
+    <tr><td class="p">Agency Spotter</td><td><span class="pill wait">SUBMITTED</span><span class="tag">phone fixed</span></td><td><span class="pill wait">SUBMITTED</span><span class="tag">email fixed</span></td></tr>
+    <tr><td class="p">TopDevelopers</td><td><span class="pill wait">SUBMITTED</span></td><td><span class="pill wait">SUBMITTED</span></td></tr>
+    <tr><td class="p">TechBehemoths</td><td><span class="pill live">LIVE</span><span class="tag">linked in schema</span></td><td><span class="pill wait">SUBMITTED</span></td></tr>
+    <tr><td class="p">Trustpilot</td><td><span class="pill live">LIVE</span><span class="tag">linked in schema</span></td><td><span class="pill own">OWNER</span><span class="tag">claim page</span></td></tr>
+    <tr><td class="p">Google Search Console</td><td><span class="pill live">FIXED</span><span class="tag">80 × 404 resolved</span></td><td><span class="pill live">FIXED</span><span class="tag">0 errors</span></td></tr>
+    <tr><td class="p">Google Analytics 4</td><td><span class="pill live">CLEANED</span><span class="tag">lead events</span></td><td><span class="pill live">CLEANED</span><span class="tag">lead events</span></td></tr>
+    <tr><td class="p">Bing Webmaster Tools</td><td><span class="pill own">OWNER</span><span class="tag">Google 2FA</span></td><td><span class="pill live">CREATED · LIVE</span></td></tr>
+    <tr><td class="p">Ahrefs Webmaster Tools</td><td><span class="pill live">ACTIVE</span></td><td><span class="pill live">ACTIVE</span><span class="tag">health 100</span></td></tr>
+    <tr><td class="p">IndexNow (Bing, Yandex…)</td><td><span class="pill live">LIVE</span><span class="tag">every change pushed</span></td><td><span class="pill live">LIVE</span></td></tr>
+    <tr><td class="p">Titan email + Gmail</td><td><span class="pill live">FIXED</span><span class="tag">+ usman@ mailbox</span></td><td><span class="pill live">FIXED</span><span class="tag">sending restored</span></td></tr>
+    <tr><td class="p">X (Twitter)</td><td><span class="pill live">FIXED</span><span class="tag">header + new logo</span></td><td><span class="pill live">FIXED</span><span class="tag">header + bio</span></td></tr>
+    <tr><td class="p">Facebook · Instagram · YouTube</td><td><span class="pill own">OWNER</span><span class="tag">upload ready banners</span></td><td><span class="pill own">OWNER</span><span class="tag">upload ready banners</span></td></tr>
+  </table>
+  <div class="legend"><span><i style="background:#12805C"></i>Live / done</span><span><i style="background:#A15C00"></i>Submitted, waiting for the platform</span><span><i style="background:#B42318"></i>Needs a few minutes from you</span></div>
+
+  <h2 class="red">What's left for you (a few minutes each)</h2>
+  <table class="actions">
+    <tr><th style="width:34%">Task</th><th>What to do</th></tr>
+            <tr><td>Facebook, Instagram, YouTube</td><td>Log in as the page admin and upload the new logo and banners (files are ready).</td></tr>
+    <tr><td>Trustpilot (Apex Marketings)</td><td>Claim the free business page at business.trustpilot.com with info@apexmarketings.com.</td></tr>
+    <tr><td>Sign in on 5 listings</td><td>TopDevelopers (both), TechBehemoths, SelectedFirms AM, Sortlist AM: sign in so the old street address can be changed to "Rawalpindi, Pakistan".</td></tr>
+    <tr><td>Reviews</td><td>Send the ready WhatsApp messages so clients can leave honest reviews.</td></tr>
+    <tr><td>Email housekeeping</td><td>Confirm deleting the old usmanahsan@ mailbox; tighten DMARC after 27 Dec.</td></tr>
+    <tr><td>Decisions</td><td>Google Business Profile address; Apex Marketings pricing; reply to 4 open AM leads.</td></tr>
+  </table>
+
+  <h2 class="gold">Next two weeks</h2>
+  <div class="cols">
+    <div class="card"><ul class="ticks dots">
+      <li>Link each new listing into the website schema as soon as it goes live</li>
+      <li>Add portfolio items to GoodFirms for both brands</li>
+      <li>Weekly Search Console, Bing and Ahrefs checks</li>
+    </ul></div>
+    <div class="card am"><ul class="ticks dots">
+      <li>LinkedIn posts publish Dec 18–30; track reach</li>
+      <li>January content batch for both brands</li>
+      <li>Collect first reviews on the new listings</li>
+    </ul></div>
+  </div>
+
+  <div class="foot"><span>Full detail: docs/growth-plan/00–09 (both repos) · ledger in doc 06</span><span>Page 2 of 2</span></div>
+</section>
+
+</body>
+</html>

@@ -62,37 +62,37 @@ $seo_desc = "White-label marketing is when one company delivers the marketing wo
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../glossary/roas/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">ROAS</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">ROAS</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Return on ad spend — the revenue earned for every unit of currency spent on ads...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/marketing-funnel/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Marketing Funnel</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Marketing Funnel</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">The staged journey from first awareness to purchase and repeat business...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/conversion-rate-optimization/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Conversion Rate Optimization</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Conversion Rate Optimization</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Systematically improving a site so more visitors take the desired action...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Our Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Our Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Related Apex Marketings services</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">All marketing terms</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free consultation</p>
           </a>
         </div>
@@ -114,6 +114,33 @@ $seo_desc = "White-label marketing is when one company delivers the marketing wo
 </section>
 
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Related Terms</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../marketing-retainer/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is a Marketing Retainer?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A marketing retainer is a fixed monthly fee paid to an agency or consultant for an agreed, ongoing scope of marketing…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../customer-acquisition-cost/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is Customer Acquisition Cost (CAC)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Customer acquisition cost (CAC) is total sales and marketing spend divided by the number of new customers acquired in…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../cost-per-lead/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is Cost Per Lead (CPL)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Cost per lead (CPL) is total marketing spend divided by the number of leads generated in the same period — the…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

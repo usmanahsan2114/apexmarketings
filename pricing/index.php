@@ -1,6 +1,6 @@
 <?php
 $seo_title = "Digital Marketing Pricing: Published Rates | Apex Marketings";
-$seo_desc = "Transparent digital marketing pricing by Apex Marketings. Live currency switching across USD, PKR, AED, and GBP for SEO, Google Ads, Meta Ads, and e-commerce retainers.";
+$seo_desc = 'Transparent digital marketing pricing with live USD, AED, SAR, GBP, and PKR toggles for SEO, Google Ads, Meta Ads, and full-service retainers.';
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
@@ -55,7 +55,7 @@ $seo_desc = "Transparent digital marketing pricing by Apex Marketings. Live curr
             "name": "Which currencies and payment channels do you accept?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We accept USD, GBP, EUR, AED, and PKR. International payments are processed via Wise Business, direct SWIFT wire, or Stripe Atlas corporate card invoicing. Pakistani clients can pay directly via local bank transfer."
+              "text": "We accept USD, AED, SAR, GBP, EUR, and PKR. International payments are processed via Wise Business, direct SWIFT wire, or Stripe Atlas corporate card invoicing. Pakistani clients can pay directly via local bank transfer."
             }
           },
           {
@@ -192,9 +192,10 @@ $seo_desc = "Transparent digital marketing pricing by Apex Marketings. Live curr
             <span style="display:block;font-size:13px;color:#aaa;margin-bottom:10px;text-transform:uppercase;letter-spacing:1px;">Select Currency</span>
             <div class="currency-selector-bar">
               <button class="curr-btn active" data-currency="USD">USD ($)</button>
+              <button class="curr-btn" data-currency="AED">AED (UAE)</button>
+              <button class="curr-btn" data-currency="SAR">SAR (KSA)</button>
+              <button class="curr-btn" data-currency="GBP">GBP (&pound;)</button>
               <button class="curr-btn" data-currency="PKR">PKR (Rs)</button>
-              <button class="curr-btn" data-currency="AED">AED (AED)</button>
-              <button class="curr-btn" data-currency="GBP">GBP (£)</button>
             </div>
           </div>
 
@@ -210,9 +211,9 @@ $seo_desc = "Transparent digital marketing pricing by Apex Marketings. Live curr
             <!-- Card 1: SEO -->
             <div class="price-card">
               <div>
-                <h3 class="cs-font_22 cs-white_color" style="margin-top:0;">SEO &amp; Local Visibility</h3>
+                <h2 class="cs-font_22 cs-white_color" style="margin-top:0;">SEO &amp; Local Visibility</h2>
                 <p style="font-size:13px;color:#aaa;margin:0;">Technical audit, on-page optimization, and high-intent commercial rank acquisition.</p>
-                <div class="price-amount" data-usd="800" data-pkr="220000" data-aed="2950" data-gbp="650">$800</div>
+                <div class="price-amount" data-usd="800" data-pkr="220000" data-aed="2950" data-sar="3000" data-gbp="650">$800</div>
                 <div class="price-period">per month (starting retainer)</div>
                 <ul class="feature-list">
                   <li>Technical SEO &amp; Core Web Vitals audit</li>
@@ -222,15 +223,15 @@ $seo_desc = "Transparent digital marketing pricing by Apex Marketings. Live curr
                   <li>Weekly Looker Studio KPI performance dashboard</li>
                 </ul>
               </div>
-              <a href="../quote/?service=seo" class="cs-btn cs-style1" style="background:#1e1e1e;border:1px solid #444;color:#fff;text-align:center;padding:12px;border-radius:6px;text-decoration:none;display:block;">Get Scoped SEO Quote</a>
+              <a href="../quote/?service=SEO+Services" class="cs-btn cs-style1" style="background:#1e1e1e;border:1px solid #444;color:#fff;text-align:center;padding:12px;border-radius:6px;text-decoration:none;display:block;">Get Scoped SEO Quote</a>
             </div>
 
             <!-- Card 2: Google Ads -->
             <div class="price-card">
               <div>
-                <h3 class="cs-font_22 cs-white_color" style="margin-top:0;">Google Ads PPC</h3>
+                <h2 class="cs-font_22 cs-white_color" style="margin-top:0;">Google Ads PPC</h2>
                 <p style="font-size:13px;color:#aaa;margin:0;">High-intent Search, Performance Max, and Shopping campaigns that maximize ROAS.</p>
-                <div class="price-amount" data-usd="600" data-pkr="170000" data-aed="2200" data-gbp="490">$600</div>
+                <div class="price-amount" data-usd="600" data-pkr="170000" data-aed="2200" data-sar="2250" data-gbp="490">$600</div>
                 <div class="price-period">per month + your ad spend</div>
                 <ul class="feature-list">
                   <li>Full negative keyword filtering architecture</li>
@@ -240,16 +241,16 @@ $seo_desc = "Transparent digital marketing pricing by Apex Marketings. Live curr
                   <li>Bi-weekly strategy calls &amp; budget scaling</li>
                 </ul>
               </div>
-              <a href="../quote/?service=google-ads" class="cs-btn cs-style1" style="background:#1e1e1e;border:1px solid #444;color:#fff;text-align:center;padding:12px;border-radius:6px;text-decoration:none;display:block;">Get Scoped PPC Quote</a>
+              <a href="../quote/?service=Google+Ads+Management" class="cs-btn cs-style1" style="background:#1e1e1e;border:1px solid #444;color:#fff;text-align:center;padding:12px;border-radius:6px;text-decoration:none;display:block;">Get Scoped PPC Quote</a>
             </div>
 
             <!-- Card 3: Meta Ads -->
             <div class="price-card featured">
               <span class="badge-feat">High Demand</span>
               <div>
-                <h3 class="cs-font_22 cs-white_color" style="margin-top:0;">Meta Ads (FB &amp; IG)</h3>
+                <h2 class="cs-font_22 cs-white_color" style="margin-top:0;">Meta Ads (FB &amp; IG)</h2>
                 <p style="font-size:13px;color:#aaa;margin:0;">Full-funnel creative testing and audience scaling for D2C brands and service leads.</p>
-                <div class="price-amount" data-usd="600" data-pkr="170000" data-aed="2200" data-gbp="490">$600</div>
+                <div class="price-amount" data-usd="600" data-pkr="170000" data-aed="2200" data-sar="2250" data-gbp="490">$600</div>
                 <div class="price-period">per month + your ad spend</div>
                 <ul class="feature-list">
                   <li>15–20 creative hook tests monthly (video, static, UGC)</li>
@@ -259,15 +260,15 @@ $seo_desc = "Transparent digital marketing pricing by Apex Marketings. Live curr
                   <li>Targeting 3.5x to 5.0x verified ROAS</li>
                 </ul>
               </div>
-              <a href="../quote/?service=meta-ads" class="cs-btn cs-style1" style="background:#e6ad02;color:#000;font-weight:700;text-align:center;padding:12px;border-radius:6px;text-decoration:none;display:block;">Scale Meta Ads</a>
+              <a href="../quote/?service=Meta+Ads+Management" class="cs-btn cs-style1" style="background:#e6ad02;color:#111111;font-weight:700;text-align:center;padding:12px;border-radius:6px;text-decoration:none;display:block;">Scale Meta Ads</a>
             </div>
 
             <!-- Card 4: Full-Service -->
             <div class="price-card">
               <div>
-                <h3 class="cs-font_22 cs-white_color" style="margin-top:0;">Full-Service Growth</h3>
+                <h2 class="cs-font_22 cs-white_color" style="margin-top:0;">Full-Service Growth</h2>
                 <p style="font-size:13px;color:#aaa;margin:0;">Multi-channel growth retainer uniting SEO, Google Ads, Meta Ads, and CRO.</p>
-                <div class="price-amount" data-usd="2000" data-pkr="560000" data-aed="7350" data-gbp="1600">$2,000</div>
+                <div class="price-amount" data-usd="2000" data-pkr="560000" data-aed="7350" data-sar="7500" data-gbp="1600">$2,000</div>
                 <div class="price-period">per month (multi-channel retainer)</div>
                 <ul class="feature-list">
                   <li>Omnichannel marketing strategy (Search + Paid Social)</li>
@@ -277,7 +278,7 @@ $seo_desc = "Transparent digital marketing pricing by Apex Marketings. Live curr
                   <li>Live Slack channel &amp; weekly performance sprint</li>
                 </ul>
               </div>
-              <a href="../quote/?service=full-service" class="cs-btn cs-style1" style="background:#1478be;color:#fff;text-align:center;padding:12px;border-radius:6px;text-decoration:none;display:block;">Book Retainer Consultation</a>
+              <a href="../quote/?service=Digital+Marketing+Strategy" class="cs-btn cs-style1" style="background:#1478be;color:#fff;text-align:center;padding:12px;border-radius:6px;text-decoration:none;display:block;">Book Retainer Consultation</a>
             </div>
 
           </div>
@@ -341,7 +342,7 @@ $seo_desc = "Transparent digital marketing pricing by Apex Marketings. Live curr
 
               <h3 class="cs-font_22 mb-2 cs-white_color">Which currencies and payment channels do you accept?</h3>
               <p>
-                We accept USD, GBP, EUR, AED, and PKR. International payments are processed via Wise Business, direct SWIFT wire, or Stripe Atlas corporate card invoicing. Pakistani clients can pay directly via local bank transfer.
+                We accept USD, AED, SAR, GBP, EUR, and PKR. International payments are processed via Wise Business, direct SWIFT wire, or Stripe Atlas corporate card invoicing. Pakistani clients can pay directly via local bank transfer.
               </p>
 
               <h3 class="cs-font_22 mb-2 cs-white_color">Who owns our ad accounts and tracking data?</h3>
@@ -372,6 +373,7 @@ $seo_desc = "Transparent digital marketing pricing by Apex Marketings. Live curr
       USD: '$',
       PKR: 'Rs ',
       AED: 'AED ',
+      SAR: 'SAR ',
       GBP: '£'
     };
 
@@ -379,6 +381,7 @@ $seo_desc = "Transparent digital marketing pricing by Apex Marketings. Live curr
       try {
         var tz = (Intl && Intl.DateTimeFormat) ? Intl.DateTimeFormat().resolvedOptions().timeZone : '';
         if (/Karachi|Asia\/Karachi/i.test(tz)) return 'PKR';
+        if (/Riyadh|Qatar|Kuwait|Bahrain|Muscat|Asia\/Riyadh|Asia\/Qatar|Asia\/Kuwait|Asia\/Bahrain|Asia\/Muscat/i.test(tz)) return 'SAR';
         if (/Dubai|Asia\/Dubai|Gulf/i.test(tz)) return 'AED';
         if (/London|Europe\/London/i.test(tz)) return 'GBP';
       } catch(e) {}

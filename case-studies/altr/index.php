@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="no-js" lang="en">
 
 <head>
@@ -25,9 +25,9 @@
   <div class="cs-height_145 cs-height_lg_80"></div>
   <div class="container">
     <div class="cs-section_heading cs-style1 text-center">
-      <h3 class="cs-section_subtitle">
+      <p class="cs-section_subtitle">
         USA
-      </h3>
+      </p>
       <h1 class="cs-section_title wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">
         Transforming B2B Apparel Manufacturing with Digital Excellence
       </h1>

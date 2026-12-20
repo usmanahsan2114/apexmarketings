@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "What is CPA (Cost Per Acquisition)? | Apex Marketings Glossary";
 $seo_desc = "CPA is what you pay to acquire one customer or complete one valuable action (form fill, signup, purchase) through paid advertising.";
 ?>
@@ -61,43 +61,43 @@ $seo_desc = "CPA is what you pay to acquire one customer or complete one valuabl
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../glossary/cpc/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">CPC</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">CPC</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">CPC is the amount you pay each time someone clicks your paid ad. Average CPCs va...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/ppc/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">PPC</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">PPC</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">PPC is a paid advertising model where you pay every time someone clicks your ad....</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/roas/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">ROAS</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">ROAS</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">ROAS is revenue divided by ad spend. ROAS of 4 means you earn USD 4 for every US...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/conversion-rate-optimization/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">CRO</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">CRO</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">CRO is the practice of systematically testing and improving website pages to con...</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/performance-marketing/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Performance Marketing</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Performance Marketing</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Related Apex Marketings service</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Glossary Index</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">All marketing terms</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free consultation</p>
           </a>
         </div>
@@ -105,6 +105,45 @@ $seo_desc = "CPA is what you pay to acquire one customer or complete one valuabl
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Related Terms</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../customer-lifetime-value/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is Customer Lifetime Value (LTV)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Customer Lifetime Value (LTV) is the total profit a business earns from one customer across the whole relationship…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../cost-per-lead/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is Cost Per Lead (CPL)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Cost per lead (CPL) is total marketing spend divided by the number of leads generated in the same period — the…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../customer-acquisition-cost/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is Customer Acquisition Cost (CAC)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Customer acquisition cost (CAC) is total sales and marketing spend divided by the number of new customers acquired in…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../landing-page/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is a Landing Page?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A landing page is a standalone web page designed for a single conversion goal — typically the destination for paid ad…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../roas/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What is ROAS (Return on Ad Spend)?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">ROAS is revenue divided by ad spend. ROAS of 4 means you earn USD 4 for every USD 1 spent on ads.</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

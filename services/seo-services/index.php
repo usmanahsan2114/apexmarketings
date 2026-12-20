@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $seo_title = "SEO Services in Pakistan for Local & Global Clients";
 $seo_desc = "Technical, local, and content SEO retainers from USD 800/month. Honest timelines, monthly reporting, and no lock-in fluff. Serving Pakistan, USA, UK, UAE.";
 ?>

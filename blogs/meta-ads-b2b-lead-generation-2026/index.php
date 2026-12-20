@@ -84,37 +84,37 @@ $seo_type = "article";
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../services/meta-ads-management/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Meta Ads Management</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Meta Ads Management</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Facebook and Instagram campaigns</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/linkedin-ads-management/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">LinkedIn Ads Management</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">LinkedIn Ads Management</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">For enterprise buyers</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../b2b-lead-generation-strategy-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">B2B Lead Generation Strategy</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">B2B Lead Generation Strategy</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">The full-funnel view</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../how-to-lower-cost-per-lead/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Lower Your Cost Per Lead</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Lower Your Cost Per Lead</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Without losing quality</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../tools/roi-calculator/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">ROI Calculator</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">ROI Calculator</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Check campaign profitability</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free 30-minute consultation</p>
           </a>
         </div>
@@ -122,6 +122,45 @@ $seo_type = "article";
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../real-estate-lead-generation-pakistan-dubai/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Real Estate Lead Generation in Pakistan &amp; Dubai (Playbook)</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">How property developers and agencies in Pakistan and Dubai can generate qualified buyer leads with Google Ads, Meta…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../how-to-lower-cost-per-lead/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">How to Lower Your Cost Per Lead Without Losing Quality</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A practical guide to lowering cost per lead without losing quality: diagnose high CPL, fix landing pages and offers…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../b2b-lead-generation-strategy-2026/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">B2B Lead Generation Strategy for 2026: A Playbook</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A practical B2B lead generation playbook for 2026: define your ICP, pick channels by deal size, build an offer…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../b2b-content-marketing-strategy/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">B2B Content Marketing Strategy That Generates Leads</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A B2B content marketing strategy that generates leads: map content to the funnel and search demand, build clusters…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../instagram-ads-vs-tiktok-ads/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Instagram Ads vs TikTok Ads: Who Wins Your Budget?</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A decision framework for Instagram Ads vs TikTok Ads: audience fit, creative demands, funnel roles, production…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

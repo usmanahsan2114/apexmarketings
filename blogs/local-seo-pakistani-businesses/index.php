@@ -1,6 +1,6 @@
-﻿<?php
+<?php
 $seo_title = "Local SEO for Pakistani Businesses: A Practical 2026 Guide";
-$seo_desc = "Practical local SEO playbook for Pakistani businesses in 2026: Google Business Profile, local citations, reviews, schema markup, and ranking in 'near me' searches.";
+$seo_desc = "Practical 2026 local SEO playbook for Pakistani businesses: Google Business Profile, citations, reviews, schema markup, and ranking in 'near me' searches.";
 ?>
 <!DOCTYPE html>
 <html class="no-js" lang="en">
@@ -44,7 +44,7 @@ $seo_desc = "Practical local SEO playbook for Pakistani businesses in 2026: Goog
               <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><strong>Claim your profile</strong> at business.google.com</li><li style="margin-bottom:10px;"><strong>Verify by postcard</strong> (Pakistan supports postcard verification; takes 1-2 weeks)</li><li style="margin-bottom:10px;"><strong>Choose primary category accurately</strong> (Software Company, Digital Marketing Agency, Restaurant, Clinic, etc.) + 2-3 secondary categories</li><li style="margin-bottom:10px;"><strong>Fill every field:</strong> hours, phone, email, website, services, products, attributes</li><li style="margin-bottom:10px;"><strong>Upload 25+ photos:</strong> exterior, interior, team, work samples, products</li><li style="margin-bottom:10px;"><strong>Post weekly:</strong> Google Posts (offers, updates, events). Posts boost local ranking signals.</li><li style="margin-bottom:10px;"><strong>Add Q&A:</strong> seed 5-10 common questions with answers</li><li style="margin-bottom:10px;"><strong>Enable messaging</strong> so customers can DM you from search results</li></ul>
               <h2 class="cs-font_36 mb-4">Step 2 — NAP consistency across the web</h2>
               <p>Name, Address, Phone must be IDENTICAL everywhere. Pakistani businesses often have 5-10 slightly different versions floating around (different abbreviations, different phone formats). Fix this:</p>
-              <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><strong>Audit existing citations</strong> on Hamariweb, OLX Business, Yellow Pages PK, Pakistan Business Directory, BeOnPage</li><li style="margin-bottom:10px;"><strong>Standardize format:</strong> e.g., '+92 309 5273505' (consistent spacing, country code)</li><li style="margin-bottom:10px;"><strong>Update everywhere:</strong> Facebook, LinkedIn, Instagram, all directories, your own website footer</li><li style="margin-bottom:10px;"><strong>Submit to 10-20 new citations</strong> if you don't have them: Local.pk, Pakistan Yellow Pages, IslamabadBusiness, KarachiBusiness, LahoreBusiness, etc.</li><li style="margin-bottom:10px;"><strong>For multi-location businesses:</strong> each location gets its own GBP and its own citation set</li></ul>
+              <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><strong>Audit existing citations</strong> on Hamariweb, OLX Business, Yellow Pages PK, Pakistan Business Directory, BeOnPage</li><li style="margin-bottom:10px;"><strong>Standardize format:</strong> e.g., '+92 339 2012739' (consistent spacing, country code)</li><li style="margin-bottom:10px;"><strong>Update everywhere:</strong> Facebook, LinkedIn, Instagram, all directories, your own website footer</li><li style="margin-bottom:10px;"><strong>Submit to 10-20 new citations</strong> if you don't have them: Local.pk, Pakistan Yellow Pages, IslamabadBusiness, KarachiBusiness, LahoreBusiness, etc.</li><li style="margin-bottom:10px;"><strong>For multi-location businesses:</strong> each location gets its own GBP and its own citation set</li></ul>
               <h2 class="cs-font_36 mb-4">Step 3 — Reviews (the biggest lever)</h2>
               <p>Google reviews are the #1 local-ranking factor in 2026. Businesses with 50+ reviews outrank competitors with 5 reviews almost regardless of other factors. The playbook:</p>
               <ul style="line-height:1.8;padding-left:20px;margin:20px 0;"><li style="margin-bottom:10px;"><strong>Generate a direct review link</strong> via Google Business Profile</li><li style="margin-bottom:10px;"><strong>Email past customers</strong> with a one-click review link (subject: 'Quick favor — 60 seconds')</li><li style="margin-bottom:10px;"><strong>Print QR codes</strong> at point-of-service: 'Loved your visit? Scan to review.'</li><li style="margin-bottom:10px;"><strong>WhatsApp follow-up</strong> 2 days after service</li><li style="margin-bottom:10px;"><strong>Respond to every review</strong> — Google rewards engagement signals</li><li style="margin-bottom:10px;"><strong>Target:</strong> 50 reviews in 60 days, 4.5+ average rating</li></ul>
@@ -74,37 +74,37 @@ $seo_desc = "Practical local SEO playbook for Pakistani businesses in 2026: Goog
       <div class="row">
         <div class="col-md-4 mb-4">
           <a href="../../locations/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Locations We Serve</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Locations We Serve</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">City-specific pages</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../services/seo-services/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO Services</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">SEO Services</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Apex <a href="/services/seo-services/" style="text-decoration:underline;">SEO</a> retainer</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../industries/local-businesses/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local Businesses Industry</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local Businesses Industry</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Local business marketing</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../glossary/local-seo/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local SEO Glossary</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Local SEO Glossary</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">What is local <a href="/services/seo-services/" style="text-decoration:underline;">SEO</a></p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../locations/karachi/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Karachi</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Karachi</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Karachi marketing</p>
           </a>
         </div>
         <div class="col-md-4 mb-4">
           <a href="../../quote/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
-            <h4 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h4>
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Get a Quote</h3>
             <p style="margin:0;font-size:14px;opacity:0.75;">Free local <a href="/services/seo-services/" style="text-decoration:underline;">SEO</a> audit</p>
           </a>
         </div>
@@ -112,6 +112,33 @@ $seo_desc = "Practical local SEO playbook for Pakistani businesses in 2026: Goog
     </div>
   </section>
 
+  <!-- APEX_RELATED_START -->
+  <section class="cs-spacing" style="background:transparent;padding-top:20px;padding-bottom:60px;">
+    <div class="container">
+      <h2 class="cs-font_36 text-center mb-5">Keep Reading</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="../google-business-profile-optimization-guide/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Google Business Profile Optimization: 2026 Guide</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">Step-by-step Google Business Profile optimization for 2026: verify, pick categories, add photos, earn reviews…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../digital-marketing-for-small-businesses-rawalpindi-islamabad/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">Digital Marketing for Small Businesses in Rawalpindi &amp; Islamabad</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A practical guide for small businesses in Rawalpindi and Islamabad: Google Business Profile, local SEO, area-targeted…</p>
+          </a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <a href="../seo-first-90-days-what-to-expect/" class="d-block aur-linkcard" style="padding:24px;background:#1a1a1a;border-radius:12px;border:1px solid #333;color:inherit;text-decoration:none;height:100%;transition:transform 0.2s,box-shadow 0.2s;">
+            <h3 class="cs-font_20" style="margin:0 0 8px;font-weight:600;">What to Expect in the First 90 Days of SEO (Month by Month)</h3>
+            <p style="margin:0;font-size:14px;opacity:0.75;">A month-by-month look at the first 90 days of SEO: what gets done, which results are realistic by day 90, the KPIs to…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_RELATED_END -->
   <?php include_once('../../include/footer2.php'); ?>
 
   <script src="../../assets/js/plugins/jquery-3.6.0.min.js"></script>

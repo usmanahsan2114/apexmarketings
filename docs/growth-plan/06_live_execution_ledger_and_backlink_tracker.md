@@ -5,6 +5,16 @@
 
 > [!IMPORTANT]
 > **Current state 2026-12-20 — read this first; it supersedes older lines further down.**
+> - **Dec 20 Wave 9 Full Directory Sweep, BOTH TechBehemoths Blue Verified Badges LIVE, YouTube Published & BOTH Repos Pushed:**
+>   - **GitHub Push Complete (`0` Secrets):** Secret-audited and pushed BOTH `apexit` (`usmanahsan2114/apexit-webiste`) and `apexmarketings` (`usmanahsan2114/apexmarketings`) cleanly to `origin/master`.
+>   - **TechBehemoths AIT Blue Verified Badge ACTIVATED LIVE (`https://techbehemoths.com/company/apex-it-solutions`):** Fixed name (`Apex IT Solutions (Pvt) Ltd`), website (`https://www.apexitsolutions.co/`), founding year (`2017`), `info@apexitsolutions.co`, removed street address (`Fully remote team, Rawalpindi, Pakistan`), deployed official `data-techbehemoths-verification` badge on `https://www.apexitsolutions.co/trust/`, and verified live -> **Trusted Blue Badge + Priority Search Ranking** unlocked for **BOTH** brands! *(Also checked TechBehemoths AIT Inbox: 7 automated platform alerts + 2 old duplicate June 2025 messages from `Daniyal Parvez`.)*
+>   - **YouTube Studio AIT (`UCreYVs4ptQgbPPTATK8ZZWg`):** Clicked **Publish** -> **`Changes published`** (new dark banner + new blue-arrow avatar + remote-first description live).
+>   - **Trustpilot AM (`apexmarketings.com`):** Gold `M` logo + clean remote-first profile (`info@apexmarketings.com`, `+92 339 2012739`) confirmed saved & published.
+>   - **Clutch BOTH Profiles (`vendor.clutch.co`) Upgraded & Portfolios Published:** Updated company details, service lines (100%), industry focus (100%), key clients, and published verified portfolio projects on BOTH (`Cloverly HR` on AIT; `Pak Gusu Technology` on AM).
+>   - **SelectedFirms AM & TopDevelopers (BOTH):** Removed old street addresses (`Office 426-A/B, Haider Plaza, Range Road, Afshan Colony`) -> `Fully remote team, Rawalpindi, Punjab, Pakistan`; added Hamza Khan & Usman Ahsan Pervez on SelectedFirms AM; added 25 sub-services + 100% Industry & Client focus on TopDevelopers BOTH.
+>   - **Sortlist AM (`app.sortlist.com`):** Raised Profile Quality Index **`44%` -> `57%`** (`Showcase your talent` `4/4`, company story added, 3 verified works added). *(Google Places validator blocks city-only address; left profile online rather than taking it offline.)*
+>   - **DesignRush (BOTH):** AM cleared **0 yellow warnings** (`Areas of Expertise`, `Industries`, `Clients`, `My Agency` saved); AIT added `DevOps Consulting` + `IT Services` (`9/10`), 11 capabilities (`41` total), and `Enterprise / Corporate` (`4/4` client sizes).
+>   - **GoodFirms (BOTH):** AIT verified **LIVE & VERIFIED (`66%`)**, clean remote-first. AM browser tab was logged into empty `apexmarketingsofficial@gmail.com` duplicate — safely skipped (sign in with `info@apexmarketings.com` to edit live AM profile).
 > - **Dec 20 Wave 8 Phase 2 Kickoff + Housekeeping Complete (4 Native Arabic RTL GCC Hubs Live, GBP Dec 25 Closed, AIT POP3 Removed, 4/4 Arabic GSC Indexed):**
 >   - **4 Native Arabic RTL (`lang="ar" dir="rtl"`) GCC Landing Hubs Deployed & Visually QA'd:**
 >     - **Apex IT Solutions:** `https://www.apexitsolutions.co/ar/dubai/` (`ar-AE`, AED pricing) & `https://www.apexitsolutions.co/ar/riyadh/` (`ar-SA`, SAR pricing).

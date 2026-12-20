@@ -1,10 +1,22 @@
 # 06 — Live Execution Ledger & Marketplace/Backlink Tracker
 
-> **Last Updated:** `2026-12-19`  
+> **Last Updated:** `2026-12-20`  
 > **Security Rule:** Passwords and secrets are NEVER stored in this file (save/rotate passwords delivered privately in chat in your Password Manager).
 
 > [!IMPORTANT]
-> **Current state 2026-12-19 — read this first; it supersedes older lines further down.**
+> **Current state 2026-12-20 — read this first; it supersedes older lines further down.**
+> - **Dec 20 Wave 8 Phase 2 Kickoff + Housekeeping Complete (4 Native Arabic RTL GCC Hubs Live, GBP Dec 25 Closed, AIT POP3 Removed, 4/4 Arabic GSC Indexed):**
+>   - **4 Native Arabic RTL (`lang="ar" dir="rtl"`) GCC Landing Hubs Deployed & Visually QA'd:**
+>     - **Apex IT Solutions:** `https://www.apexitsolutions.co/ar/dubai/` (`ar-AE`, AED pricing) & `https://www.apexitsolutions.co/ar/riyadh/` (`ar-SA`, SAR pricing).
+>     - **Apex Marketings:** `https://apexmarketings.com/ar/dubai/` (`ar-AE`, AED pricing) & `https://apexmarketings.com/ar/riyadh/` (`ar-SA`, SAR pricing).
+>     - Wired reciprocal `hreflang` (`en` / `ar-AE` / `ar-SA` / `x-default`) onto English `/locations/dubai/` & `/locations/riyadh/`, updated `sitemap-locations.xml` & `llms.txt` on BOTH sites, passed remote `php -l`, verified `200 OK` live, pinged IndexNow (`HTTP 200` both), and submitted **4/4 GSC indexing requests** (`URL was added to a priority crawl queue`). Visually QA'd RTL typography, `<span dir="ltr">` phone bidi, and WCAG AAA gold button contrast.
+>   - **Owner Confirmations Applied (`2026-12-20`):**
+>     - **AM GBP Dec 25 Holiday Hours:** Updated **Friday, Dec 25, 2026 (`Quaid-e-Azam's Birthday`) -> Closed** (Saved; pending Google's 10-min review; remote support remains available for active clients).
+>     - **X `@pakgusu` -> `@apexitsol` Email Move:** Confirmed intentional by owner (no undo needed; `@apexitsol` active on `apexitsolutionsofficial@gmail.com`).
+>     - **NUML Job Fair (Dec 22):** Owner will handle manually if needed (no reply sent).
+>   - **Gmail POP3 Importer Cleanup:**
+>     - **AIT Gmail (`apexitsolutionsofficial@gmail.com`):** Deleted idle `info@apexitsolutions.co` POP3 fetcher cleanly (`334` convs archived; `Send mail as info@apexitsolutions.co` + live Titan forwarding + filters intact).
+>     - **AM Gmail (`apexmarketingsofficial@gmail.com`):** Kept `info@apexmarketings.com` POP3 active intentionally (`label:INFO` currently `84` convs and 2 of last 5 hourly checks pulled mail) until archive catches up to ~586 Titan Inbox messages.
 > - **Dec 20 Wave 7 Final Milestones (BOTH Sites Ahrefs Health Score 100, TechBehemoths Blue Verified Badge LIVE, Meta Polish):**
 >   - **BOTH Websites Now Ahrefs Health Score 100 / 100:** **Apex IT Solutions (`Project 10917274`, Dec 20 02:56 PM crawl)** jumped **`96` -> `100`** (`Errors: 27 -> 1`, lone remaining error on untouched personal portfolio `usman.apexitsolutions.co/founder/`; AI Discoverability `91 -> 92`; Notices `−124`). **Apex Marketings (`Project 10822494`, Dec 20 02:59 PM crawl)** held **`100`** (`0` Errors, `218` internal pages, AI Discoverability `90`).
 >   - **TechBehemoths AM Free Blue Verified Badge ACTIVATED LIVE (`https://techbehemoths.com/company/apex-marketings`):** Placed official `data-techbehemoths-verification` badge on `https://apexmarketings.com/trust/`, clicked **Verify** -> unlocked **Trusted Blue Badge + Priority Search Ranking** (`Badge on · live on your site`).

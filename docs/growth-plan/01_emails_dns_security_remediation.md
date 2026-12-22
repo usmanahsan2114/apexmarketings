@@ -1,6 +1,7 @@
 # 01 — Emails, DNS & Anti-Spam Remediation Plan
 
-> **Audit Date:** `2026-12-13` (Verified via live `8.8.8.8` DNS lookups, Hostinger SSH SMTP tests, `leads-202612.jsonl`, Hostinger hPanel, Titan Control Panel, and Gmail alerts)
+> **Audit Date:** `2026-12-13` | **Last Updated:** `2026-12-22`  
+> **Current State (`2026-12-22` — supersedes Dec 13 interim items below):** Both SMTP senders (`no-reply@apexitsolutions.co` & `no-reply@apexmarketings.com`), Titan → Gmail forwarding, Gmail `"Send mail as info@"` default aliases, and `INFO` label/filter routing are **100% live & verified**. SSH malware scan (`2026-12-20`) confirmed **0 remote-only PHP / 0 webshells**. Idle AIT POP3 importer removed (`2026-12-20`); AM POP3 check ongoing. Remaining owner security hygiene: rotate AM `no-reply@` SMTP password in hPanel, back up & delete `usmanahsan@apexitsolutions.co`, tighten DMARC `p=none` → `p=quarantine` after Dec 27, and optionally add free Cloudflare Turnstile keys. See `06` & `07` for live status.
 
 ---
 

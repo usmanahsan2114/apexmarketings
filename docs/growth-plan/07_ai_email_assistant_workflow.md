@@ -1,6 +1,12 @@
 # 07 — AI Email Assistant Workflow (Gemini + info@ mailboxes)
 
-Last updated: 2026-12-16 · Applies to both brands, set up separately per brand.
+Last updated: `2026-12-22` · Applies to both brands, set up separately per brand.
+
+> [!IMPORTANT]
+> **Current Email Operations Status (`2026-12-22` — supersedes Dec 16 table below):**
+> - **Apex IT Solutions (`info@apexitsolutions.co` / `apexitsolutionsofficial@gmail.com`):** Titan → Gmail forwarding LIVE, `"Send mail as info@apexitsolutions.co"` default verified, `INFO` labels/filters active (`315` convs), **idle POP3 fetcher cleanly removed (`2026-12-20`)**. Replied to recent applicants Dec 20; **Dec 21–22 new items flagged:** Sortlist Opportunity `#2248413` + 3 new job applicants (`Abubakar Saddique`, `Jawad Ullah`, `Muzamil Zaheer`).
+> - **Apex Marketings (`info@apexmarketings.com` / `apexmarketingsofficial@gmail.com`):** Titan → Gmail forwarding LIVE, `"Send mail as info@apexmarketings.com"` confirmed (`2026-12-20`), `INFO` labels/filters active (`94` convs), **POP3 kept active safely** (Dec 22 16:40 fetch still pulled 2 emails). Sent 9 verified lead/applicant replies & cleared 4 phishing/spam threads Dec 20; **Dec 21–22 new items flagged:** `Azaa <azaa@walshkon.onmicrosoft.com>` (Promotions tab — verify before clicking links), website forms (`Vivek Gowda / utobo`, `Stephen Cook`), + 2 applicants (`Abubakar Saddique`, `Hassan`).
+> - **Remaining Owner Security Hygiene:** Rotate AM `no-reply@` SMTP password in hPanel, back up & delete unused `usmanahsan@apexitsolutions.co` (14 MB), tighten DMARC `p=none` → `p=quarantine` after Dec 27, and optionally wire free Cloudflare Turnstile keys.
 
 | Brand | Business mailbox (Titan) | Gmail that runs AI | Chrome profile |
 |---|---|---|---|

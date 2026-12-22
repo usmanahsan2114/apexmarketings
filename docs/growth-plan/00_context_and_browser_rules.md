@@ -1,6 +1,6 @@
 # 00 — Master Operational Context & Isolation Rules
 
-> **Last Updated:** `2026-12-20` (permanent real-image posting rule, Usman CTO contact `+92 339 2012739` across both brands, subdomain roles, Cloverly HR SEO & AM pricing alignment, SSH malware scan clean)  
+> **Last Updated:** `2026-12-22` (Ahrefs 100/100 both sites, 12-market localized `/pricing/`, 8 native Arabic RTL GCC hubs, BOTH TechBehemoths Blue Verified Badges, 62 scheduled social posts live on Metricool/Publer/LinkedIn, 28 unused tabs closed — 3 clean tabs per brand browser)  
 > **Scope:** Strictly `apexitsolutions.co` (**Apex IT Solutions (Pvt) Ltd**) and `apexmarketings.com` (**Apex Marketings**) ONLY.
 
 > [!IMPORTANT]

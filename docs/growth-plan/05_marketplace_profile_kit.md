@@ -1,8 +1,9 @@
 # 05 — Master Agency Profile Kit (Directories, Marketplaces & AEO Entity Consistency)
 
+> **Last Updated:** `2026-12-22`  
 > **Purpose:** Single source of truth for **identical Name, Address, Phone (NAP), descriptions, service splits, and portfolio assets** across Clutch, The Manifest, GoodFirms, DesignRush, Sortlist, TechBehemoths, Crunchbase, G2, Trustpilot, Google Business Profile, Bing Places, Apple Business Connect, LinkedIn, Behance, and GitHub.  
-> **Rule:** Never merge the two entities; keep websites, phone numbers, emails, and descriptions cleanly distinct.
-> **2026-12-17 — REMOTE-FIRST:** Both companies are 100% remote. On every directory use **city-level address only: `Rawalpindi, Punjab, Pakistan`** (tick "Remote" / "service-area business" where offered). The old `Suite 426-A / Office 426-B, Haider Plaza, Range Road, Afshan Colony, 46000` addresses are RETIRED — remove them wherever they still appear (Clutch, TechBehemoths, TopDevelopers, SelectedFirms, Sortlist, Agency Spotter, Trustpilot, FB/IG, GBP).
+> **Rule:** Never merge the two entities; keep websites, phone numbers, emails, and descriptions cleanly distinct.  
+> **2026-12-20 Permanent Owner Rules:** (1) **Remote-first:** Use city-level `Rawalpindi, Punjab, Pakistan` (`Fully remote team` where street is required; never street addresses or `"no walk-in office"`). (2) **Representative / WhatsApp contact across BOTH brands:** `Usman Ahsan Pervez` — `Co-Founder & CTO` — **`+92 339 2012739`** (`+92 309 5273505` remains Apex IT's company phone). (3) **Social visuals:** Always use real edited photography or real live screenshots (never flat vectors). All major signed-in directories (Clutch ×2, GoodFirms ×2, TechBehemoths ×2 Blue Verified, Trustpilot AM, SelectedFirms AM, TopDevelopers ×2, DesignRush ×2, Sortlist AM, Instagram ×2, YouTube AIT) are now updated to this kit.
 
 ---
 

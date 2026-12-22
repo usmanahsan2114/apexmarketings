@@ -145,3 +145,5 @@ Contact form: https://apexmarketings.com/contact/
 ## Native Arabic GCC Hubs (ar-AE & ar-SA, Added 2026-12-20)
 - Dubai Arabic Hub (ar-AE): https://apexmarketings.com/ar/dubai/
 - Riyadh Arabic Hub (ar-SA): https://apexmarketings.com/ar/riyadh/
+- Doha Arabic Hub (ar-QA): https://apexmarketings.com/ar/doha/
+- Abu Dhabi Arabic Hub (ar-AE): https://apexmarketings.com/ar/abu-dhabi/

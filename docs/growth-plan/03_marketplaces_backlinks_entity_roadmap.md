@@ -1,5 +1,7 @@
 # 03 — Marketplaces, B2B Directories, Backlinks & AEO Entity Roadmap
 
+> **Last Updated:** `2026-12-22` (See `06_live_execution_ledger_and_backlink_tracker.md` for live URLs & statuses.)  
+> **Milestone Summary (`2026-12-22`):** **13+ DR 75–94 profiles live & wired in `sameAs` + `llms.txt`**. **BOTH** brands hold the **FREE TechBehemoths Blue Verified Badge + Priority Search Ranking** live via `/trust/`; **Clutch (BOTH)** updated with verified portfolios (`Cloverly HR` AIT, `Pak Gusu` AM); **GoodFirms (BOTH)** live & verified (`66%`); **Trustpilot AM** claimed + gold logo live; **SelectedFirms AM**, **TopDevelopers (BOTH)**, **DesignRush (BOTH)**, and **Sortlist AM (`57%`)** updated with retired street addresses removed. **#1 remaining authority lever:** real client reviews via `REVIEW_REQUESTS.md`.  
 > **Goal:** Earn high-DR authoritative backlinks, strengthen LLM/AEO entity graphs (ChatGPT, Perplexity, Gemini, Google AI Overviews), and generate qualified international & GCC quotation requests — while keeping **Apex IT Solutions** and **Apex Marketings** cleanly separated and 100% white-hat (zero PBNs or spam link farms).
 
 ---

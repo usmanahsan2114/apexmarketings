@@ -1,6 +1,6 @@
 # 09 — Handoff Prompt for a New AI Agent
 
-> **Last Updated:** `2026-12-17`
+> **Last Updated:** `2026-12-22`
 > **How to use:** copy everything inside the fenced block below and paste it as the first message to a new AI agent (Claude Code, Gemini, Codex, etc.). It is self-contained. It contains no passwords, so it is safe to paste. The agent should then read the files it points to.
 
 ---
@@ -260,3 +260,8 @@ Where older lines in 00–06 conflict with the "current state" blocks at the top
     - **Metricool AM (`blogId=9092036`):** `18/18` Instagram (`@apexmarketings`) posts (`Jan 4 – Feb 12, 2027`, `13:00` PKT, `autoPublish: true`).
     - **Publer AM:** `10/10` Google Business Profile posts (`am09`–`am18`, `Jan 4 – Jan 20, 2027`, `13:00` PKT, with `Learn more` CTA links; rolling 10-post Free cap).
   - **GoodFirms AM Live Verified (`66%`, `info@apexmarketings.com`) + 28 Unused Browser Tabs Closed** (only `Metricool`, `Publer`, `Gmail` kept in each brand browser). Next unlock: owner connects LinkedIn Company Page + Facebook Page in each brand's Publer workspace (free!) to auto-schedule LinkedIn & FB via external URL.
+- **Wave 11 — 8 Native Arabic RTL Hubs, 33/33 Live Audit & Dec 22 Sweep (`2026-12-22`):**
+  - **4 More Arabic RTL GCC Hubs Deployed & GSC-Requested:** Launched `/ar/doha/` (`ar-QA`) and `/ar/abu-dhabi/` (`ar-AE`) on BOTH sites (now **8 native Arabic RTL hubs** covering Dubai, Abu Dhabi, Riyadh & Doha), wired reciprocal `hreflang`, updated `sitemap-locations.xml` & `llms.txt`, IndexNow `HTTP 200`, and `4/4` GSC indexing requested.
+  - **33/33 Live Audit Clean (`2026-12-22`):** All 33 priority URLs across both sites returned `200 OK`, valid JSON-LD, RTL/`hreflang`, TechBehemoths badges, and `0` old street addresses.
+  - **Dec 22 Gmail/Publer/POP3 Sweep:** Flagged new inbound leads — AIT Sortlist Opportunity `#2248413` (Dec 21) + 3 applicants; AM `Azaa <azaa@walshkon.onmicrosoft.com>` (Dec 22 Promotions) + `Vivek Gowda / utobo` form (Dec 21) + 2 applicants. AM POP3 kept active (`94` convs, still retrieving mail). Publer still awaits owner's LinkedIn/FB OAuth connect.
+  - **All 10/10 `docs/growth-plan/00..09` MD Files + `Apex_Growth_Report_Dec2026.pdf` Updated (`2026-12-22`) & Mirrored Identically Across Both Repos + Pushed to GitHub.**

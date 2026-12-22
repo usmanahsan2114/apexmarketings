@@ -1,7 +1,17 @@
-# 08 — Social Media, Remote-First Messaging & the Dec 2026 Campaign
+# 08 — Social Media, Remote-First Messaging & Campaigns (Dec 2026 – Feb 2027)
 
-> **Last Updated:** `2026-12-17`
+> **Last Updated:** `2026-12-22`
 > **Applies to:** Apex IT Solutions (`www.apexitsolutions.co`) and Apex Marketings (`apexmarketings.com`). Keep the brands separate on every channel. Never cross-post one brand's content from the other brand's account.
+
+> [!IMPORTANT]
+> **Current Social Media & Scheduling State (`2026-12-22` — supersedes Dec 17 items below):**
+> - **Permanent Visual Rule (`2026-12-20`):** Always use **real edited photography or real live product/website screenshots** — never flat vector-only slides.
+> - **6-Week (>1 Month) Real-Image Engine Live (`C:\xampp\htdocs\apexsocialmedia\campaigns\2027-01-gcc-growth\`):** **36 posts** (`18` AIT `ait09`–`ait26` + `18` AM `am09`–`am26`, `Jan 4 – Feb 12, 2027`) rendered at `1080×1350`, hosted live on each brand's own domain (`apexitsolutions.co/img/social/2027-q1/` & `apexmarketings.com/assets/img/social/2027-q1/`, verified `36/36 HTTP 200 image/png`), and exported into 6 brand-isolated Metricool/Publer/Universal bulk CSVs (`csv/`).
+> - **62 Scheduled Posts Live Across Channels:**
+>   - **Instagram BOTH (`@apexit.co` & `@apexmarketings`) on Metricool Free:** **`36 / 36` posts** (`18` AIT `Jan 4–Feb 10` at `10:00` PKT + `18` AM `Jan 4–Feb 12` at `13:00` PKT, `autoPublish: true`, `PENDING`).
+>   - **Google Business Profile (`Apex Marketings`) on Publer Free:** **`10 / 10` posts** (`am09`–`am18`, `Jan 4–Jan 20` at `13:00` PKT with `Learn more` CTAs; rolling 10-slot Free cap).
+>   - **LinkedIn BOTH (`95180287` & `145605702`):** **`16 / 16` posts** (`Dec 18–30, 2026`) running. To auto-schedule Jan–Feb LinkedIn & Facebook via Publer's native external-URL media uploader, connect LinkedIn Company Page + Facebook Page inside each brand's open Publer workspace (`2` free slots open each).
+> - **Profile Cleanups Completed (`2026-12-19`–`20`):** Instagram (`@apexit.co` & `@apexmarketings`) street addresses removed; YouTube Studio AIT (`UCreYVs4ptQgbPPTATK8ZZWg`) new dark banner + blue-arrow avatar + remote-first bio published; AM GBP Dec 25 holiday hours set to Closed; X `@apexitsol` active (intentional move from `@pakgusu`).
 
 ---
 

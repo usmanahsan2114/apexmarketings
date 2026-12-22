@@ -1,5 +1,22 @@
 # 04 — Master Execution Plan & Confirmation Questions
 
+> **Last Updated:** `2026-12-22`
+
+> [!IMPORTANT]
+> **Current Master Status — 2026-12-22 (supersedes older Dec 14–19 plans below)**
+> - **100% DONE & VERIFIED LIVE:**
+>   - **Technical SEO & AEO:** **BOTH sites at Ahrefs Health Score `100 / 100`** (`apexitsolutions.co` AI Discoverability `92`, `cloverlyhr.` `19/19` fixed, `90` `js//` URLs fixed; `apexmarketings.com` `0` Errors, AI Discoverability `90`, `Slow pages 5 → 0`). **33/33 live URL audit CLEAN (`2026-12-22`)** (`0` HTTP/JSON-LD/meta/RTL/old-address issues).
+>   - **Global & GCC Revenue Engine:** **12-market localized `/pricing/`** on both sites (PKR locally; USD/AED/SAR/QAR/KWD/OMR/BHD/GBP/EUR/CAD/AUD globally), **81 total blogs** (`75` fixed + `6` new GCC/international pillars), and **8 native Arabic RTL (`lang="ar" dir="rtl"`) GCC hubs** (`/ar/dubai/`, `/ar/riyadh/`, `/ar/doha/`, `/ar/abu-dhabi/` ×2) with reciprocal `hreflang`, IndexNow `200`, and **all 16 priority URLs GSC-requested**.
+>   - **Directories & Trust:** **BOTH brands hold FREE TechBehemoths Blue Verified Badge + Priority Ranking**; **Clutch (BOTH)** updated + portfolios published; **GoodFirms (BOTH)** live & verified (`66%`); **Trustpilot AM** claimed + gold logo live; **YouTube AIT** new dark banner + blue avatar published; **Instagram (BOTH)** cleaned; **AM GBP** Dec 25 set to Closed; **SelectedFirms AM**, **TopDevelopers (BOTH)**, **DesignRush (BOTH)**, and **Sortlist AM (`57%`)** updated with retired street addresses removed.
+>   - **Social Media (62 Scheduled Posts Live):** **36/36** real-image Instagram posts (`Jan 4 – Feb 12, 2027` — 6 full weeks) scheduled on Metricool Free (`18` `@apexit.co` + `18` `@apexmarketings`, `autoPublish: true`), **10/10** AM GBP posts (`Jan 4–20, 2027`) scheduled on Publer Free, **16/16** LinkedIn posts (`Dec 18–30, 2026`) running, all `36/36` PNGs hosted live (`HTTP 200`) + 6 bulk CSVs ready.
+>   - **Git & Security:** SSH malware scan `100%` clean (`0` webshells/rogue PHP); BOTH repos pushed cleanly to GitHub (`origin/master`, `0` secrets); 11 prior leads/applicants replied; idle AIT POP3 removed.
+> - **Remaining Owner-Only Actions (`2026-12-22`):**
+>   1. **Check Hot Dec 21–22 Inbound Leads:** Sortlist AIT Opportunity **`#2248413`** (Dec 21, `apexitsolutionsofficial@gmail.com`), AM Promotions inquiry **`Azaa <azaa@walshkon.onmicrosoft.com>`** (*Digital News Channel Development & Management*, Dec 22 — verify authenticity before clicking links), and `Vivek Gowda / utobo` (`growth@utobo.com`, Dec 21).
+>   2. **Connect LinkedIn & Facebook on Publer (2 clicks, FREE):** Connect LinkedIn Company Page + Facebook Page inside each brand's Publer workspace so agent can auto-schedule Jan–Feb LinkedIn & FB via external URL.
+>   3. **Send Client Review Kit (`REVIEW_REQUESTS.md`):** Ask 3–5 happy clients for verified Clutch AM, Trustpilot AM, and GoodFirms reviews (#1 ranking multiplier now that on-page SEO is `100/100`).
+>   4. **Hostinger hPanel Security (`hpanel.hostinger.com`):** Rotate AM `no-reply@apexmarketings.com` SMTP password (update live `private/config.php`); back up & delete `usmanahsan@apexitsolutions.co` (14 MB); confirm client renewals (`artransportations.com` Dec 27, `helpfoundationintl.org`, `altrgroup.com`).
+>   5. **After Dec 27:** Tighten DMARC (`p=none` → `p=quarantine`) on both domains, remove AM POP3 once sync completes (`label:INFO` at `94` convs as of Dec 22), wire DesignRush/Agency Spotter approvals into `sameAs` + `llms.txt`, and optionally add free Cloudflare Turnstile keys.
+
 > [!IMPORTANT]
 > **Plan v3 — 2026-12-17 late (re-research done; supersedes older plans below)**
 >

@@ -1,10 +1,23 @@
 # 06 — Live Execution Ledger & Marketplace/Backlink Tracker
 
-> **Last Updated:** `2026-12-20`  
+> **Last Updated:** `2026-12-22`  
 > **Security Rule:** Passwords and secrets are NEVER stored in this file (save/rotate passwords delivered privately in chat in your Password Manager).
 
 > [!IMPORTANT]
-> **Current state 2026-12-20 — read this first; it supersedes older lines further down.**
+> **Current state 2026-12-22 — read this first; it supersedes older lines further down.**
+> - **Dec 22 Wave 11 — 8 Native Arabic RTL GCC Hubs Live, 33/33 Live Audit Clean, 4 More GSC Requests & Hot Inbound Leads Flagged:**
+>   - **4 More Native Arabic RTL GCC Hubs Deployed & GSC-Requested (Total = 8 Native Arabic Hubs Live):**
+>     - **Apex IT Solutions:** `https://www.apexitsolutions.co/ar/doha/` (`ar-QA`, QAR pricing, reciprocal `hreflang` with `/locations/qatar/`) & `https://www.apexitsolutions.co/ar/abu-dhabi/` (`ar-AE`, AED pricing, reciprocal `hreflang` with `/locations/uae/`).
+>     - **Apex Marketings:** `https://apexmarketings.com/ar/doha/` (`ar-QA`, QAR pricing, reciprocal `hreflang` with `/locations/doha/`) & `https://apexmarketings.com/ar/abu-dhabi/` (`ar-AE`, AED pricing, reciprocal `hreflang` with `/locations/abu-dhabi/`).
+>     - Updated `sitemap-locations.xml` & `llms.txt` on BOTH sites, passed remote `php -l`, pinged IndexNow (`HTTP 200` both), and submitted **4/4 GSC indexing requests** (`priority crawl queue`).
+>   - **33/33 Live Site Health Audit CLEAN (`2026-12-22`):** Verified HTTP 200, valid JSON-LD, meta length (`<=165c`), RTL + `hreflang` on all 8 Arabic hubs, both `/trust/` TechBehemoths verification badges, and **0 leaked old street addresses** across all 33 priority URLs.
+>   - **Dec 22 Gmail / Publer / POP3 Sweep Findings:**
+>     - **NEW Inbound Leads / Opportunities (Dec 21–22 — Flagged for Owner):**
+>       - **AIT:** **Sortlist Opportunity `#2248413`** (`hello@sortlist.com`, Dec 21) + 3 new job applicants (`Abubakar Saddique`, `Jawad Ullah`, `Muzamil Zaheer`, Dec 22).
+>       - **AM:** **`Azaa <azaa@walshkon.onmicrosoft.com>`** (*Business Inquiry – Digital News Channel Development & Management*, Dec 22, landed in Promotions — verify authenticity), Website form **`Vivek Gowda / utobo`** (`growth@utobo.com`, Dec 21), Website form `Stephen Cook` (`stephen.cook@p.daytonunion.co`, Dec 21 — likely outreach), + 2 applicants (`Abubakar Saddique`, `Hassan` UET Taxila, Dec 22).
+>     - **AM POP3 (`info@apexmarketings.com`):** Kept active safely (`label:INFO` = `94` convs, 16:40 fetch still pulled 2 emails).
+>     - **Publer (BOTH):** Still 1 account connected each (YouTube AIT, GBP AM) — LinkedIn & Facebook await owner OAuth connect.
+>   - **All 10/10 `docs/growth-plan/00..09` MD Files Updated & Mirrored + `Apex_Growth_Report_Dec2026.pdf` Refreshed (`2026-12-22`).**
 > - **Dec 20 Wave 10 — 46 Real-Image Social Posts Auto-Scheduled Live (6 Full Weeks, Jan 4 – Feb 12, 2027) + Browser Tab Cleanup:**
 >   - **Apex IT Solutions Instagram (`@apexit.co` — Metricool `blogId=9091994`, PKT):** **`18 / 18` posts** (`ait09`–`ait26`, `Jan 4 – Feb 10, 2027` at `10:00 AM` PKT) scheduled & verified live via Metricool Calendar API (`Instagram Feed POST` only, `autoPublish: true`, `PENDING`, `0` duplicates, real edited images pulled from `https://www.apexitsolutions.co/img/social/2027-q1/`).
 >   - **Apex Marketings Instagram (`@apexmarketings` — Metricool `blogId=9092036`, PKT):** **`18 / 18` posts** (`am09`–`am26`, `Jan 4 – Feb 12, 2027` at `1:00 PM` PKT) scheduled & verified live via Metricool Calendar API (`Instagram Feed POST` only, `autoPublish: true`, `PENDING`, `0` duplicates, real edited images pulled from `https://apexmarketings.com/assets/img/social/2027-q1/`).

@@ -1,6 +1,7 @@
 # 02 — SEO, AEO, Google Search Console & Google Analytics 4 Plan
 
-> **Audit Date:** `2026-12-14`
+> **Audit Date:** `2026-12-14` | **Last Updated:** `2026-12-22`  
+> **Current State (`2026-12-22` — supersedes Dec 14 baseline below):** **BOTH websites hold Ahrefs Site Audit Health Score `100 / 100`** (`apexitsolutions.co` AI Discoverability `92`, `cloverlyhr.` `19/19` fixed, `90` `js//` URLs fixed; `apexmarketings.com` `0` Errors, AI Discoverability `90`, `Slow pages 5 → 0`). **81 total blogs** (`75` remediated + `6` new GCC/international guides), **12-market PPP-calibrated `/pricing/`** on both sites, and **8 native Arabic RTL (`lang="ar" dir="rtl"`) GCC hubs** (`/ar/dubai/`, `/ar/riyadh/`, `/ar/doha/`, `/ar/abu-dhabi/` ×2) with reciprocal `hreflang` all verified **33/33 HTTP 200 & 0 JSON-LD errors (`2026-12-22`)**, IndexNow `200`, and GSC indexing requested. See `06` for full ledger.
 
 ---
 

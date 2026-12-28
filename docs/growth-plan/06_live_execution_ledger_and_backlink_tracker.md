@@ -1,10 +1,21 @@
 # 06 — Live Execution Ledger & Marketplace/Backlink Tracker
 
-> **Last Updated:** `2026-12-22`  
+> **Last Updated:** `2026-12-28`  
 > **Security Rule:** Passwords and secrets are NEVER stored in this file (save/rotate passwords delivered privately in chat in your Password Manager).
 
 > [!IMPORTANT]
-> **Current state 2026-12-22 — read this first; it supersedes older lines further down.**
+> **Current state 2026-12-28 — read this first; it supersedes older lines further down.**
+> - **Dec 28 Wave 12 — Full 3-Browser Organic Diagnosis, 8 Dedicated AI Service Pages Live, 8/8 Reciprocal Hreflang Fixed, 15 Email Replies, LinkedIn AI Specialties & 2 Gemini Web MCP Playbooks:**
+>   - **8 Dedicated AI Service Landing Pages Deployed & Live (`HTTP 200`, Valid JSON-LD, Wired into `/services/`, `sitemap-services.xml`, `llms.txt`, IndexNow `200`, GSC Requested):**
+>     - **Apex IT Solutions (4 AI Engineering pages):** `/services/ai-agents-workflow-automation/`, `/services/custom-llm-rag-development/`, `/services/ai-chatbots-voice-agents/`, `/services/generative-ai-saas-development/`.
+>     - **Apex Marketings (4 AI Growth & AEO/GEO pages):** `/services/ai-seo-aeo-geo/`, `/services/ai-marketing-automation/`, `/services/ai-paid-media-optimization/`, `/services/ai-content-programmatic-seo/`.
+>   - **8/8 Reciprocal `hreflang` Return-Tags Fixed Live:** Added self-referencing `en-AE`/`en-SA`/`en-QA` + `x-default` return tags onto all 8 English `/locations/` hubs across BOTH sites to eliminate Ahrefs' Dec 25–26 `Missing reciprocal hreflang` errors and restore `100 / 100` Health.
+>   - **3-Browser Organic Growth Diagnosis (`Nov 29 – Dec 26` vs Prior 28d):**
+>     - **Apex IT (`apexitsolutions.co`):** GSC impressions **`+87.5%`** (`4.31K → 8.08K`), ranking queries **`+60.8%`** (`291 → 468`), all 8 Dec 20–22 pages indexed; clicks flat (`50`) due to low page-level authority (`UR 4.6`, DR `20`, only `2` top Ahrefs keywords).
+>     - **Apex Marketings (`apexmarketings.com`):** GSC impressions **`+23.7%`** (`4.1K → 5.07K`), avg position improved **`+8.7` spots (`30.3 → 21.6`)**, all 8 Dec 20–22 pages indexed; GA4 shows **`2,001` Organic Search sessions** (`65%` engaged, `8` key events) + **`177` AI Assistant sessions (`6` key events, `3.39%` conv!)**; DR `28`, UR `7`.
+>     - **LinkedIn (USMAN Chrome):** AIT (`3,249` followers, `+13` in 7d, `409` impressions, `63` reactions `+142%`) — added 4 AI specialties (`19/20`); AM (`1` follower — owner should use free 250/mo invites!) — added `GEO` & `AI Marketing Automation` (`16/20`).
+>   - **Dec 21–28 Emails Handled (`15` Verified Replies Sent):** Replied FROM `info@apexitsolutions.co` to **10** AIT job/contract applicants and FROM `info@apexmarketings.com` to **5** AM job/intern applicants. Flagged **URGENT Sortlist AIT Opportunity `#2248413` (€10k–€49.9k, E-Commerce Software Dev, closes Dec 28!)**; AM `Azaa` already replied Dec 22; `Vivek Gowda / utobo` & `Stephen Cook` confirmed cold sales pitches (skipped); AM POP3 kept active (`107` convs, still syncing).
+>   - **2 Dedicated Gemini Web Master Context & MCP Playbook MD Files Created:** `apexit/docs/growth-plan/10_gemini_web_apexit_master_context.md` and `apexmarketings/docs/growth-plan/10_gemini_web_apexmarketings_master_context.md`.
 > - **Dec 22 Wave 11 — 8 Native Arabic RTL GCC Hubs Live, 33/33 Live Audit Clean, 4 More GSC Requests & Hot Inbound Leads Flagged:**
 >   - **4 More Native Arabic RTL GCC Hubs Deployed & GSC-Requested (Total = 8 Native Arabic Hubs Live):**
 >     - **Apex IT Solutions:** `https://www.apexitsolutions.co/ar/doha/` (`ar-QA`, QAR pricing, reciprocal `hreflang` with `/locations/qatar/`) & `https://www.apexitsolutions.co/ar/abu-dhabi/` (`ar-AE`, AED pricing, reciprocal `hreflang` with `/locations/uae/`).

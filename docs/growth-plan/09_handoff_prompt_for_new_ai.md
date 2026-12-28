@@ -1,6 +1,6 @@
 # 09 — Handoff Prompt for a New AI Agent
 
-> **Last Updated:** `2026-12-22`
+> **Last Updated:** `2026-12-28`
 > **How to use:** copy everything inside the fenced block below and paste it as the first message to a new AI agent (Claude Code, Gemini, Codex, etc.). It is self-contained. It contains no passwords, so it is safe to paste. The agent should then read the files it points to.
 
 ---
@@ -265,3 +265,8 @@ Where older lines in 00–06 conflict with the "current state" blocks at the top
   - **33/33 Live Audit Clean (`2026-12-22`):** All 33 priority URLs across both sites returned `200 OK`, valid JSON-LD, RTL/`hreflang`, TechBehemoths badges, and `0` old street addresses.
   - **Dec 22 Gmail/Publer/POP3 Sweep:** Flagged new inbound leads — AIT Sortlist Opportunity `#2248413` (Dec 21) + 3 applicants; AM `Azaa <azaa@walshkon.onmicrosoft.com>` (Dec 22 Promotions) + `Vivek Gowda / utobo` form (Dec 21) + 2 applicants. AM POP3 kept active (`94` convs, still retrieving mail). Publer still awaits owner's LinkedIn/FB OAuth connect.
   - **All 10/10 `docs/growth-plan/00..09` MD Files + `Apex_Growth_Report_Dec2026.pdf` Updated (`2026-12-22`) & Mirrored Identically Across Both Repos + Pushed to GitHub.**
+- **Wave 12 — Full 3-Browser Organic Diagnosis, 8 Dedicated AI Service Pages, Hreflang Fix & 2 Gemini Web MCP Playbooks (`2026-12-28`):**
+  - **8 New AI Service Pages Live (`200 OK`, JSON-LD, `/services/`, `sitemap-services.xml`, `llms.txt`, IndexNow `200`, GSC requested):** AIT (`ai-agents-workflow-automation`, `custom-llm-rag-development`, `ai-chatbots-voice-agents`, `generative-ai-saas-development`); AM (`ai-seo-aeo-geo`, `ai-marketing-automation`, `ai-paid-media-optimization`, `ai-content-programmatic-seo`).
+  - **8/8 Reciprocal `hreflang` Return-Tags Fixed Live** on all English `/locations/` hubs across both sites (eliminating Ahrefs' Dec 25–26 hreflang errors).
+  - **15 Dec 21–28 Job Applicants Replied** (`10` AIT + `5` AM from `info@`); **LinkedIn AI Specialties Added** on BOTH company pages (`19/20` AIT, `16/20` AM); **URGENT Sortlist `#2248413` (€10k–€49.9k)** flagged.
+  - **2 Brand-Isolated Gemini Web Master Context & MCP Playbooks Created:** `10_gemini_web_apexit_master_context.md` (AIT) & `10_gemini_web_apexmarketings_master_context.md` (AM).

@@ -117,6 +117,10 @@
                 <tr><th scope="row">Lead Generation</th><td>Qualified enquiries end to end</td><td>Weeks</td><td>Sales teams that need a filled calendar</td></tr>
                 <tr><th scope="row">Conversion Optimisation</th><td>More revenue from existing traffic</td><td>Weeks</td><td>Sites already getting visitors that do not convert</td></tr>
                 <tr><th scope="row">Social &amp; Instagram</th><td>Audience and brand demand</td><td>Months</td><td>Brands where trust precedes purchase</td></tr>
+                                <tr><th scope="row"><a href="./ai-seo-aeo-geo/">AI SEO, AEO &amp; GEO</a></th><td>Citations in ChatGPT, Perplexity &amp; Google AI Overviews</td><td>Weeks to months</td><td>B2B &amp; GCC brands winning AI search</td></tr>
+                <tr><th scope="row"><a href="./ai-marketing-automation/">AI WhatsApp &amp; CRM Automation</a></th><td>24/7 bilingual AI lead qualification &amp; booking</td><td>2 weeks</td><td>Teams losing leads to slow manual follow-up</td></tr>
+                <tr><th scope="row"><a href="./ai-paid-media-optimization/">AI Paid Media (PMax &amp; CAPI)</a></th><td>Signal-fed Google &amp; Meta AI bidding at 0% markup</td><td>Days to weeks</td><td>Advertisers scaling ROAS &amp; SQLs</td></tr>
+                <tr><th scope="row"><a href="./ai-content-programmatic-seo/">AI Content &amp; Programmatic SEO</a></th><td>Human-edited bilingual GCC/global landing hubs</td><td>1–3 months</td><td>Multi-city &amp; vertical growth engines</td></tr>
                 <tr><th scope="row">Branding &amp; Website</th><td>The asset everything else points at</td><td>Project-based</td><td>Anyone whose site undercuts the marketing</td></tr>
         </tbody>
       </table>

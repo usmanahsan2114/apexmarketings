@@ -1,6 +1,6 @@
 # Apex Marketings — Master Gemini Web Context, Gem Instructions & MCP Automation Playbook
 
-> **Last Updated:** `2026-12-28`  
+> **Last Updated:** `2026-12-28` (**LIVE & CONNECTED** — Skill `apex-marketings-growth-client-ops-copilot` saved; **11 Native Connectors** including Google Workspace, Google Business Profile, Google Ads, YouTube, Google Flow & Google Pomelli; **Custom MCP `Apex Marketings Zapier MCP`** connected via OAuth with **Google Sheets `29`** + **Google Analytics 4 `6`** tools; Live Sheet: `https://docs.google.com/spreadsheets/d/1g00um4UFD5LTwzpa43LPeAj6KgDWd_syh8yhGGOkpSM/edit`)  
 > **For Use ONLY Inside:** `apexmarketingsofficial@gmail.com` (**Apex Marketings Gemini Web / Gem**)  
 > **How to Use:** Upload this `.md` file as Knowledge in a new **Gemini Gem** ("Apex Marketings Growth & Client Ops Copilot") in `apexmarketingsofficial@gmail.com`, and paste Section 1 into the Gem's **System Instructions**.
 

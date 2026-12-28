@@ -714,6 +714,23 @@
   </style>
   <!-- End CTA -->
   <!-- Start Footer -->
+  <!-- APEX_ABOUT_AI_SERVICES_START -->
+  <section style="padding:64px 0;background:#0c0b08;border-top:1px solid rgba(230,173,2,0.22);border-bottom:1px solid rgba(230,173,2,0.22);" id="ai-growth-capabilities">
+    <div class="container">
+      <div style="text-align:center;max-width:760px;margin:0 auto 36px;">
+        <span style="display:inline-block;padding:5px 14px;border-radius:999px;border:1px solid rgba(230,173,2,0.5);color:#e6ad02;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px;">Applied AI Growth</span>
+        <h2 class="cs-white_color" style="font-size:clamp(24px,3vw,34px);margin-bottom:10px;">AI Search (AEO/GEO) &amp; Marketing Automation</h2>
+        <p style="color:#b8b5ab;font-size:15.5px;line-height:1.65;">We combine transparent human strategy with modern AI search optimization, bilingual WhatsApp automation, and server-side conversion signals across the GCC, UK, US &amp; Pakistan.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3"><a href="../services/ai-seo-aeo-geo/" style="display:block;height:100%;padding:22px;border-radius:14px;background:#15130d;border:1px solid rgba(230,173,2,0.25);text-decoration:none;"><h3 style="color:#fff;font-size:18px;margin-bottom:8px;">AI SEO, AEO &amp; GEO</h3><p style="color:#b8b5ab;font-size:14px;margin:0;">Get cited in ChatGPT, Perplexity &amp; Google AI Overviews.</p></a></div>
+        <div class="col-md-6 col-lg-3"><a href="../services/ai-marketing-automation/" style="display:block;height:100%;padding:22px;border-radius:14px;background:#15130d;border:1px solid rgba(230,173,2,0.25);text-decoration:none;"><h3 style="color:#fff;font-size:18px;margin-bottom:8px;">AI WhatsApp &amp; CRM</h3><p style="color:#b8b5ab;font-size:14px;margin:0;">24/7 bilingual lead qualification &amp; calendar booking.</p></a></div>
+        <div class="col-md-6 col-lg-3"><a href="../services/ai-paid-media-optimization/" style="display:block;height:100%;padding:22px;border-radius:14px;background:#15130d;border:1px solid rgba(230,173,2,0.25);text-decoration:none;"><h3 style="color:#fff;font-size:18px;margin-bottom:8px;">AI Paid Media</h3><p style="color:#b8b5ab;font-size:14px;margin:0;">Google PMax, Meta Advantage+ &amp; CAPI at 0% markup.</p></a></div>
+        <div class="col-md-6 col-lg-3"><a href="../services/ai-content-programmatic-seo/" style="display:block;height:100%;padding:22px;border-radius:14px;background:#15130d;border:1px solid rgba(230,173,2,0.25);text-decoration:none;"><h3 style="color:#fff;font-size:18px;margin-bottom:8px;">AI Content &amp; PSEO</h3><p style="color:#b8b5ab;font-size:14px;margin:0;">Human-edited bilingual GCC &amp; international hubs.</p></a></div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_ABOUT_AI_SERVICES_END -->
   <?php include_once('../include/footer1.php'); ?>
   <!-- End Footer -->
   <span class="cs-scrollup">

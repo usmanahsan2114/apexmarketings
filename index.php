@@ -1255,6 +1255,47 @@
     }
   </style>
   <!-- Start Footer -->
+  <!-- APEX_HOME_AI_SERVICES_START -->
+  <section style="padding:72px 0;background:#0c0b08;border-top:1px solid rgba(230,173,2,0.22);border-bottom:1px solid rgba(230,173,2,0.22);" id="ai-growth-services">
+    <div class="container">
+      <div style="text-align:center;max-width:780px;margin:0 auto 42px;">
+        <span style="display:inline-block;padding:5px 14px;border-radius:999px;border:1px solid rgba(230,173,2,0.5);color:#e6ad02;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px;">New · AI Growth &amp; Answer Engine Optimization</span>
+        <h2 class="cs-white_color" style="font-size:clamp(26px,3.2vw,38px);margin-bottom:12px;">AI Marketing, AEO/GEO &amp; Lead Automation Services</h2>
+        <p style="color:#b8b5ab;font-size:16px;line-height:1.65;">Win citations inside ChatGPT, Perplexity &amp; Google AI Overviews, qualify GCC &amp; global leads 24/7 on WhatsApp, and scale paid media with 0% ad-spend markup.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <a href="services/ai-seo-aeo-geo/" style="display:block;height:100%;padding:24px;border-radius:14px;background:#15130d;border:1px solid rgba(230,173,2,0.25);text-decoration:none;">
+            <div style="color:#e6ad02;font-size:13px;font-weight:700;margin-bottom:8px;">From $800/mo · PKR 75k</div>
+            <h3 style="color:#fff;font-size:19px;margin-bottom:10px;">AI SEO, AEO &amp; GEO</h3>
+            <p style="color:#b8b5ab;font-size:14px;line-height:1.6;margin:0;">Entity schema, llms.txt &amp; citations engineered so ChatGPT, Perplexity &amp; Google AI Overviews recommend your brand.</p>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <a href="services/ai-marketing-automation/" style="display:block;height:100%;padding:24px;border-radius:14px;background:#15130d;border:1px solid rgba(230,173,2,0.25);text-decoration:none;">
+            <div style="color:#e6ad02;font-size:13px;font-weight:700;margin-bottom:8px;">From $700/mo · PKR 65k</div>
+            <h3 style="color:#fff;font-size:19px;margin-bottom:10px;">AI WhatsApp &amp; CRM Automation</h3>
+            <p style="color:#b8b5ab;font-size:14px;line-height:1.6;margin:0;">24/7 bilingual Arabic &amp; English AI lead qualification, CRM pipelines &amp; instant calendar booking.</p>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <a href="services/ai-paid-media-optimization/" style="display:block;height:100%;padding:24px;border-radius:14px;background:#15130d;border:1px solid rgba(230,173,2,0.25);text-decoration:none;">
+            <div style="color:#e6ad02;font-size:13px;font-weight:700;margin-bottom:8px;">From $600/mo · 0% Markup</div>
+            <h3 style="color:#fff;font-size:19px;margin-bottom:10px;">AI Paid Media (PMax &amp; CAPI)</h3>
+            <p style="color:#b8b5ab;font-size:14px;line-height:1.6;margin:0;">Server-side Meta CAPI, Google Enhanced Conversions &amp; high-velocity creative testing for higher ROAS.</p>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <a href="services/ai-content-programmatic-seo/" style="display:block;height:100%;padding:24px;border-radius:14px;background:#15130d;border:1px solid rgba(230,173,2,0.25);text-decoration:none;">
+            <div style="color:#e6ad02;font-size:13px;font-weight:700;margin-bottom:8px;">From $900/mo · PKR 85k</div>
+            <h3 style="color:#fff;font-size:19px;margin-bottom:10px;">AI Content &amp; Programmatic SEO</h3>
+            <p style="color:#b8b5ab;font-size:14px;line-height:1.6;margin:0;">Human-edited bilingual Arabic &amp; English city hubs, comparison pages &amp; buyer guides built to rank.</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- APEX_HOME_AI_SERVICES_END -->
   <?php include_once('include/footer.php'); ?>
   <!-- End Footer -->
 

@@ -93,6 +93,10 @@ $am_home = $am_base !== '' ? $am_base : './';
               <li><a href="<?php echo $am_base; ?>services/meta-ads-management/">Meta Ads Management</a></li>
               <li><a href="<?php echo $am_base; ?>services/social-media-management/">Social Media Management</a></li>
               <li><a href="<?php echo $am_base; ?>services/lead-generation/">Lead Generation</a></li>
+              <li><a href="<?php echo $am_base; ?>services/ai-seo-aeo-geo/">AI SEO, AEO &amp; GEO</a></li>
+              <li><a href="<?php echo $am_base; ?>services/ai-marketing-automation/">AI WhatsApp &amp; CRM Automation</a></li>
+              <li><a href="<?php echo $am_base; ?>services/ai-paid-media-optimization/">AI Paid Media Optimization</a></li>
+              <li><a href="<?php echo $am_base; ?>services/ai-content-programmatic-seo/">AI Content &amp; Programmatic SEO</a></li>
               <li><a href="<?php echo $am_base; ?>services/">View all services</a></li>
             </ul>
           </div>

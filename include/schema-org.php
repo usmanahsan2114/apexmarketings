@@ -98,6 +98,7 @@
         "https://www.sortlist.com/agency/apex-marketings",
         "https://selectedfirms.co/agency/apex-marketings",
         "https://www.trustpilot.com/review/apexmarketings.com",
+        "https://www.youtube.com/@apexmarketings",
         "https://www.facebook.com/profile.php?id=100093508323539",
         "https://www.instagram.com/apexmarketings/"
       ]

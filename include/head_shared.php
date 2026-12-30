@@ -3,7 +3,7 @@
    paths so there is ONE head to maintain. $seo_title/$seo_desc are set by each page
    BEFORE its head include. Entity JSON-LD lives in schema-org.php. */
 if (!isset($p)) { $p = ''; }
-$asset_version = '20261219-perf1';
+$asset_version = '20261230-uiux1';
 ?>
 <meta charset="utf-8">
 <meta http-equiv="x-ua-compatible" content="ie=edge">

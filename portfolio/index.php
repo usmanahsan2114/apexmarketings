@@ -142,6 +142,61 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
+        <a class="cs-portfolio cs-style1 cs-type1" href="https://wedpk.com/" target="_blank" rel="noopener noreferrer">
+          <div class="cs-portfolio_hover"></div>
+          <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/wedpk-com/hero-mockup-1600x1000.webp"></div>
+          <div class="cs-portfolio_info">
+            <div class="cs-portfolio_info_bg cs-accent_bg"></div>
+            <h2 class="cs-portfolio_title">WED PK &mdash; Digital Invitations</h2>
+            <div class="cs-portfolio_subtitle">Visit Live Platform</div>
+          </div>
+        </a>
+      </div><!-- .cs-isotop_item -->
+      <div class="cs-isotop_item web">
+        <a class="cs-portfolio cs-style1 cs-type1" href="https://cloverlyhr.apexitsolutions.co/" target="_blank" rel="noopener noreferrer">
+          <div class="cs-portfolio_hover"></div>
+          <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/cloverlyhr/hero-mockup-1600x1000.webp"></div>
+          <div class="cs-portfolio_info">
+            <div class="cs-portfolio_info_bg cs-accent_bg"></div>
+            <h2 class="cs-portfolio_title">Cloverly HR Software</h2>
+            <div class="cs-portfolio_subtitle">Visit Live Platform</div>
+          </div>
+        </a>
+      </div><!-- .cs-isotop_item -->
+      <div class="cs-isotop_item web">
+        <a class="cs-portfolio cs-style1 cs-type1" href="https://helpfoundationintl.org/" target="_blank" rel="noopener noreferrer">
+          <div class="cs-portfolio_hover"></div>
+          <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/helpfoundationintl-org/hero-mockup-1600x1000.webp"></div>
+          <div class="cs-portfolio_info">
+            <div class="cs-portfolio_info_bg cs-accent_bg"></div>
+            <h2 class="cs-portfolio_title">HELP Foundation Pakistan</h2>
+            <div class="cs-portfolio_subtitle">Visit Live Website</div>
+          </div>
+        </a>
+      </div><!-- .cs-isotop_item -->
+      <div class="cs-isotop_item web">
+        <a class="cs-portfolio cs-style1 cs-type1" href="https://malikusamashafiq.com/" target="_blank" rel="noopener noreferrer">
+          <div class="cs-portfolio_hover"></div>
+          <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/malikusamashafiq-com/hero-mockup-1600x1000.webp"></div>
+          <div class="cs-portfolio_info">
+            <div class="cs-portfolio_info_bg cs-accent_bg"></div>
+            <h2 class="cs-portfolio_title">Malik Usama Shafiq</h2>
+            <div class="cs-portfolio_subtitle">Visit Live Website</div>
+          </div>
+        </a>
+      </div><!-- .cs-isotop_item -->
+      <div class="cs-isotop_item web">
+        <a class="cs-portfolio cs-style1 cs-type1" href="https://readkhanabadosh.com/" target="_blank" rel="noopener noreferrer">
+          <div class="cs-portfolio_hover"></div>
+          <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/readkhanabadosh-com/hero-mockup-1600x1000.webp"></div>
+          <div class="cs-portfolio_info">
+            <div class="cs-portfolio_info_bg cs-accent_bg"></div>
+            <h2 class="cs-portfolio_title">Khanabadosh Publishing</h2>
+            <div class="cs-portfolio_subtitle">Visit Live Website</div>
+          </div>
+        </a>
+      </div><!-- .cs-isotop_item -->
+      <div class="cs-isotop_item web">
         <a   class="cs-portfolio cs-style1 cs-type1" href="../case-studies/rtmdispatch-com/">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/rtmdispatch-com/hero-mockup-1600x1000.webp"></div>

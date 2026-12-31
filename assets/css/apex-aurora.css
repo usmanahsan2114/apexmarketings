@@ -1393,3 +1393,42 @@ svg, img[src$=".svg"] {
 @keyframes apex-flow-dash {
   to { stroke-dashoffset: -24; }
 }
+
+
+/* ==========================================================================
+   DEC 31, 2026 — MAGIC UI BORDER BEAM & ACETERNITY 3D CURSOR SPOTLIGHT (AM)
+   ========================================================================== */
+@property --beam-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+.apex-3d-card {
+  position: relative;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+.apex-3d-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background: radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), rgba(230, 173, 2, 0.16), transparent 68%);
+}
+.apex-3d-card:hover::after {
+  opacity: 1;
+}
+.apex-visual-diagram {
+  position: relative;
+  border: 1.5px solid transparent !important;
+  background:
+    linear-gradient(145deg, rgba(12, 10, 6, 0.97), rgba(22, 18, 10, 0.95)) padding-box,
+    conic-gradient(from var(--beam-angle), transparent 72%, #facc15 86%, #e6ad02 94%, transparent 100%) border-box !important;
+  animation: apex-beam-spin 6s linear infinite;
+}
+@keyframes apex-beam-spin {
+  to { --beam-angle: 360deg; }
+}

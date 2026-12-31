@@ -181,3 +181,5 @@ if (location.pathname.indexOf('/thank-you/') > -1 && typeof gtag === 'function')
 .cs-testimonial_text a{color:#7db9e8 !important;text-decoration:underline;}
 article a,.cs-post_text a{text-decoration:underline;}
 </style>
+
+<script src="<?php echo $p; ?>assets/js/apex-3d-motion.js?v=20261231" defer></script>

@@ -57,6 +57,36 @@ $seo_desc = "Answer Engine Optimization (AEO) & Generative Engine Optimization (
             </ul>
 
             <h2 class="cs-font_36 mb-4">Frequently Asked Questions</h2>
+            <div class="apex-visual-diagram" aria-label="AI SEO, AEO and GEO Citation Engine">
+              <div class="apex-visual-diagram__label">Live Growth Architecture &mdash; How We Rank Your Brand in Google &amp; AI Answers</div>
+              <svg viewBox="0 0 820 140" width="100%" style="min-width:600px;display:block;" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="24" width="165" height="92" rx="12" fill="rgba(230,173,2,0.10)" stroke="#e6ad02" stroke-width="1.5"/>
+                <text x="90" y="54" fill="#e6ad02" font-size="11" font-weight="700" text-anchor="middle">1. AI &amp; SEARCH</text>
+                <text x="90" y="75" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">Google &bull; ChatGPT</text>
+                <text x="90" y="95" fill="#cbd5e1" font-size="11" text-anchor="middle">Perplexity &bull; Gemini</text>
+
+                <line x1="173" y1="70" x2="215" y2="70" stroke="#e6ad02" stroke-width="2" class="apex-flow-line"/>
+
+                <rect x="217" y="24" width="182" height="92" rx="12" fill="rgba(230,173,2,0.18)" stroke="#e6ad02" stroke-width="2"/>
+                <text x="308" y="54" fill="#facc15" font-size="11" font-weight="700" text-anchor="middle">2. ENTITY ENGINE</text>
+                <text x="308" y="75" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">Schema + llms.txt</text>
+                <text x="308" y="95" fill="#e2e8f0" font-size="11" text-anchor="middle">Bilingual EN / AR Hubs</text>
+
+                <line x1="399" y1="70" x2="441" y2="70" stroke="#e6ad02" stroke-width="2" class="apex-flow-line"/>
+
+                <rect x="443" y="24" width="166" height="92" rx="12" fill="rgba(16,185,129,0.12)" stroke="#34d399" stroke-width="1.5"/>
+                <text x="526" y="54" fill="#34d399" font-size="11" font-weight="700" text-anchor="middle">3. AUTHORITY</text>
+                <text x="526" y="75" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">Brand Cited #1</text>
+                <text x="526" y="95" fill="#cbd5e1" font-size="11" text-anchor="middle">Verified Reviews &amp; PR</text>
+
+                <line x1="609" y1="70" x2="651" y2="70" stroke="#34d399" stroke-width="2" class="apex-flow-line"/>
+
+                <rect x="653" y="24" width="159" height="92" rx="12" fill="rgba(230,173,2,0.14)" stroke="#facc15" stroke-width="1.5"/>
+                <text x="732" y="54" fill="#facc15" font-size="11" font-weight="700" text-anchor="middle">4. CONVERSION</text>
+                <text x="732" y="75" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">Qualified Quotes</text>
+                <text x="732" y="95" fill="#cbd5e1" font-size="11" text-anchor="middle">GA4 AI Attribution</text>
+              </svg>
+            </div>
             <h3 class="cs-font_24 mt-4 mb-2">What is the difference between SEO, AEO, and GEO?</h3>
             <p>Traditional SEO ranks links in Google's 10 blue links. Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) structure your entity data, citations, and direct answers so ChatGPT, Perplexity, Gemini, and Google AI Overviews cite and recommend your company.</p>
             <h3 class="cs-font_24 mt-4 mb-2">Can you track actual leads coming from ChatGPT and AI assistants?</h3>

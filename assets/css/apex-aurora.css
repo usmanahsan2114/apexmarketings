@@ -1364,3 +1364,32 @@ input:focus, textarea:focus, select:focus {
 svg, img[src$=".svg"] {
   background: transparent;
 }
+
+
+/* ==========================================================================
+   DEC 31, 2026 — ANIMATED OBSIDIAN-GOLD ARCHITECTURE DIAGRAMS (SERVICE PAGES)
+   ========================================================================== */
+.apex-visual-diagram {
+  margin: 28px 0 36px 0;
+  padding: 22px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(12, 10, 6, 0.96), rgba(22, 18, 10, 0.92));
+  border: 1px solid rgba(230, 173, 2, 0.32);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.38);
+  overflow-x: auto;
+}
+.apex-visual-diagram__label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #e6ad02;
+  margin-bottom: 12px;
+}
+.apex-flow-line {
+  stroke-dasharray: 6 6;
+  animation: apex-flow-dash 1.8s linear infinite;
+}
+@keyframes apex-flow-dash {
+  to { stroke-dashoffset: -24; }
+}

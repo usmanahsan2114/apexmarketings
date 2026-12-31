@@ -80,6 +80,8 @@
   <main class="wrap">
     <span class="eyebrow">التسويق الرقمي والسيو والإعلانات المدفوعة · الدوحة وقطر</span>
     <h1>وكالة تسويق رقمي وسيو عربي وإعلانات مدفوعة لشركات الدوحة وقطر</h1>
+<figure class="apex-gcc-hero" style="margin:24px 0 28px;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.14);box-shadow:0 20px 44px rgba(0,0,0,0.32);"><img src="../../assets/img/gcc/doha.webp" alt="الدوحة — أفق الخليج الغربي للأعمال في قطر" width="1280" height="720" loading="eager" decoding="async" style="width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover;"></figure>
+
     <p class="lead">في السوق القطري عالي القيمة، الحملات العشوائية تستنزف الميزانية بسرعة. نساعد شركات B2B والضيافة والعقار والعيادات في الدوحة ولوسيل على جذب عملاء مؤهلين عبر السيو العربي والإنجليزي وإعلانات جوجل ولينكدإن وميتا بـ 0% عمولة على الإنفاق الإعلاني.</p>
     <div class="cta-row">
       <a href="https://apexmarketings.com/quote/?country=QA&currency=QAR" class="btn">احجز استشارة مجانية (30 دقيقة)</a>

@@ -80,6 +80,8 @@
   <main class="wrap">
     <span class="eyebrow">التسويق الرقمي والسيو وإعلانات الأداء · الرياض والسعودية</span>
     <h1>وكالة تسويق رقمي وسيو عربي وإعلانات مدفوعة لشركات الرياض والسعودية</h1>
+<figure class="apex-gcc-hero" style="margin:24px 0 28px;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.14);box-shadow:0 20px 44px rgba(0,0,0,0.32);"><img src="../../assets/img/gcc/riyadh.webp" alt="الرياض — مركز الملك عبدالله المالي والأعمال" width="1280" height="720" loading="eager" decoding="async" style="width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover;"></figure>
+
     <p class="lead">النجاح في السوق السعودي يتطلب بحثاً حقيقياً لنية المشتري باللغة العربية—وليس ترجمة آلية لإعلانات إنجليزية. نساعد شركات الرياض وجدة والدمام على مضاعفة العملاء المؤهلين عبر السيو، إعلانات جوجل، ميتا، ولينكدإن بأسعار شفافة بالريال السعودي.</p>
     <div class="cta-row">
       <a href="https://apexmarketings.com/quote/?country=SA&currency=SAR" class="btn">احجز استشارة مجانية (30 دقيقة)</a>

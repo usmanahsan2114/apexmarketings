@@ -80,6 +80,8 @@
   <main class="wrap">
     <span class="eyebrow">التسويق الرقمي والسيو والإعلانات المدفوعة · دبي والإمارات</span>
     <h1>وكالة تسويق رقمي وتحسين محركات البحث وإعلانات مدفوعة في دبي والإمارات</h1>
+<figure class="apex-gcc-hero" style="margin:24px 0 28px;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.14);box-shadow:0 20px 44px rgba(0,0,0,0.32);"><img src="../../assets/img/gcc/dubai.webp" alt="دبي — أفق مدينة دبي للأعمال والتقنية" width="1280" height="720" loading="eager" decoding="async" style="width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover;"></figure>
+
     <p class="lead">نساعد شركات العقارات، العيادات، التجارة الإلكترونية، وشركات B2B في دبي وأبوظبي على توليد عملاء مؤهلين فعلياً عبر السيو العربي والإنجليزي وإعلانات جوجل وميتا—بأسعار معلنة بالدرهم الإماراتي و0% عمولة على الإنفاق الإعلاني.</p>
     <div class="cta-row">
       <a href="https://apexmarketings.com/quote/?country=AE&currency=AED" class="btn">احجز استشارة مجانية (30 دقيقة)</a>

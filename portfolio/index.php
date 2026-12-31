@@ -142,24 +142,24 @@
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a class="cs-portfolio cs-style1 cs-type1" href="https://wedpk.com/" target="_blank" rel="noopener noreferrer">
+        <a class="cs-portfolio cs-style1 cs-type1" href="../case-studies/wedpk-com/">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/wedpk-com/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">WED PK &mdash; Digital Invitations</h2>
-            <div class="cs-portfolio_subtitle">Visit Live Platform</div>
+            <div class="cs-portfolio_subtitle">View Case Study</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->
       <div class="cs-isotop_item web">
-        <a class="cs-portfolio cs-style1 cs-type1" href="https://cloverlyhr.apexitsolutions.co/" target="_blank" rel="noopener noreferrer">
+        <a class="cs-portfolio cs-style1 cs-type1" href="../case-studies/cloverlyhr/">
           <div class="cs-portfolio_hover"></div>
           <div class="cs-portfolio_bg cs-bg" data-src="../assets/img/portfolio/mockups/cloverlyhr/hero-mockup-1600x1000.webp"></div>
           <div class="cs-portfolio_info">
             <div class="cs-portfolio_info_bg cs-accent_bg"></div>
             <h2 class="cs-portfolio_title">Cloverly HR Software</h2>
-            <div class="cs-portfolio_subtitle">Visit Live Platform</div>
+            <div class="cs-portfolio_subtitle">View Case Study</div>
           </div>
         </a>
       </div><!-- .cs-isotop_item -->

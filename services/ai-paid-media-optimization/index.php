@@ -56,7 +56,31 @@ $seo_desc = "AI-powered Google PMax, Meta Advantage+ & LinkedIn B2B ads from USD
             </ul>
 
             <h2 class="cs-font_36 mb-4">Frequently Asked Questions</h2>
-            <h3 class="cs-font_24 mt-4 mb-2">Do you charge a percentage of our ad spend?</h3>
+            <div class="apex-visual-diagram" aria-label="Live Growth Architecture &mdash; AI Paid Media &amp; Predictive ROAS Engine">
+  <div class="apex-visual-diagram__label">Live Growth Architecture &mdash; AI Paid Media &amp; Predictive ROAS Engine</div>
+  <svg viewBox="0 0 820 140" width="100%" style="min-width:600px;display:block;" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="8" y="24" width="165" height="92" rx="12" fill="rgba(230,173,2,0.10)" stroke="#e6ad02" stroke-width="1.6"/>
+    <text x="90" y="54" fill="#e6ad02" font-size="11" font-weight="700" text-anchor="middle">1. AD CHANNELS</text>
+    <text x="90" y="75" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">Google &bull; Meta</text>
+    <text x="90" y="95" fill="#cbd5e1" font-size="11" text-anchor="middle">LinkedIn B2B Ads</text>
+    <line x1="173" y1="70" x2="215" y2="70" stroke="#e6ad02" stroke-width="2" class="apex-flow-line"/>
+    <rect x="217" y="24" width="178" height="92" rx="12" fill="rgba(230,173,2,0.18)" stroke="#facc15" stroke-width="1.6"/>
+    <text x="306" y="54" fill="#facc15" font-size="11" font-weight="700" text-anchor="middle">2. AI TESTING</text>
+    <text x="306" y="75" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">Creative &amp; Bids</text>
+    <text x="306" y="95" fill="#cbd5e1" font-size="11" text-anchor="middle">24/7 Waste Cut</text>
+    <line x1="395" y1="70" x2="437" y2="70" stroke="#e6ad02" stroke-width="2" class="apex-flow-line"/>
+    <rect x="439" y="24" width="168" height="92" rx="12" fill="rgba(16,185,129,0.12)" stroke="#34d399" stroke-width="1.6"/>
+    <text x="523" y="54" fill="#34d399" font-size="11" font-weight="700" text-anchor="middle">3. ATTRIBUTION</text>
+    <text x="523" y="75" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">GA4 + CAPI</text>
+    <text x="523" y="95" fill="#cbd5e1" font-size="11" text-anchor="middle">Offline CRM Sync</text>
+    <line x1="607" y1="70" x2="649" y2="70" stroke="#e6ad02" stroke-width="2" class="apex-flow-line"/>
+    <rect x="651" y="24" width="161" height="92" rx="12" fill="rgba(230,173,2,0.14)" stroke="#facc15" stroke-width="1.6"/>
+    <text x="731" y="54" fill="#facc15" font-size="11" font-weight="700" text-anchor="middle">4. SCALING</text>
+    <text x="731" y="75" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">Lower CPA</text>
+    <text x="731" y="95" fill="#cbd5e1" font-size="11" text-anchor="middle">0% Ad Markup</text>
+  </svg>
+</div>
+<h3 class="cs-font_24 mt-4 mb-2">Do you charge a percentage of our ad spend?</h3>
             <p>Never. Management fees are flat and transparent (starting from USD 600/month) with 0% markup on Google, Meta, or LinkedIn media spend.</p>
             <h3 class="cs-font_24 mt-4 mb-2">Why do Performance Max and Advantage+ waste money for most businesses?</h3>
             <p>Because most advertisers feed them raw pageviews or unqualified form fills. When we wire server-side CAPI and qualified SQL signals, the AI learns who actually buys.</p>

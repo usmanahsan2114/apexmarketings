@@ -56,7 +56,31 @@ $seo_desc = "24/7 bilingual AI lead qualification, WhatsApp & CRM automation fro
             </ul>
 
             <h2 class="cs-font_36 mb-4">Frequently Asked Questions</h2>
-            <h3 class="cs-font_24 mt-4 mb-2">Will the AI sound robotic to our Dubai or UK prospects?</h3>
+            <div class="apex-visual-diagram" aria-label="Live Growth Architecture &mdash; AI Lead Qualification &amp; WhatsApp/CRM Automation">
+  <div class="apex-visual-diagram__label">Live Growth Architecture &mdash; AI Lead Qualification &amp; WhatsApp/CRM Automation</div>
+  <svg viewBox="0 0 820 140" width="100%" style="min-width:600px;display:block;" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="8" y="24" width="165" height="92" rx="12" fill="rgba(230,173,2,0.10)" stroke="#e6ad02" stroke-width="1.6"/>
+    <text x="90" y="54" fill="#e6ad02" font-size="11" font-weight="700" text-anchor="middle">1. LEAD CAPTURE</text>
+    <text x="90" y="75" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">Ads &bull; Forms &bull; WA</text>
+    <text x="90" y="95" fill="#cbd5e1" font-size="11" text-anchor="middle">Multi-Channel Intake</text>
+    <line x1="173" y1="70" x2="215" y2="70" stroke="#e6ad02" stroke-width="2" class="apex-flow-line"/>
+    <rect x="217" y="24" width="178" height="92" rx="12" fill="rgba(230,173,2,0.18)" stroke="#facc15" stroke-width="1.6"/>
+    <text x="306" y="54" fill="#facc15" font-size="11" font-weight="700" text-anchor="middle">2. AI QUALIFIER</text>
+    <text x="306" y="75" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">Instant Reply &lt;30s</text>
+    <text x="306" y="95" fill="#cbd5e1" font-size="11" text-anchor="middle">Bilingual EN / AR</text>
+    <line x1="395" y1="70" x2="437" y2="70" stroke="#e6ad02" stroke-width="2" class="apex-flow-line"/>
+    <rect x="439" y="24" width="168" height="92" rx="12" fill="rgba(16,185,129,0.12)" stroke="#34d399" stroke-width="1.6"/>
+    <text x="523" y="54" fill="#34d399" font-size="11" font-weight="700" text-anchor="middle">3. CRM NURTURE</text>
+    <text x="523" y="75" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">HubSpot / Zoho</text>
+    <text x="523" y="95" fill="#cbd5e1" font-size="11" text-anchor="middle">Smart Follow-Ups</text>
+    <line x1="607" y1="70" x2="649" y2="70" stroke="#e6ad02" stroke-width="2" class="apex-flow-line"/>
+    <rect x="651" y="24" width="161" height="92" rx="12" fill="rgba(230,173,2,0.14)" stroke="#facc15" stroke-width="1.6"/>
+    <text x="731" y="54" fill="#facc15" font-size="11" font-weight="700" text-anchor="middle">4. PIPELINE ROI</text>
+    <text x="731" y="75" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">Booked Calls</text>
+    <text x="731" y="95" fill="#cbd5e1" font-size="11" text-anchor="middle">Higher Close Rate</text>
+  </svg>
+</div>
+<h3 class="cs-font_24 mt-4 mb-2">Will the AI sound robotic to our Dubai or UK prospects?</h3>
             <p>No. We script natural, concise, brand-tuned Arabic and English flows with strict guardrails and instant human takeover whenever a buyer asks complex questions.</p>
             <h3 class="cs-font_24 mt-4 mb-2">Which CRMs do you integrate with?</h3>
             <p>HubSpot, GoHighLevel, Zoho CRM, Pipedrive, Salesforce, Google Sheets, and custom webhooks via n8n or Zapier.</p>

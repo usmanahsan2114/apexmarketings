@@ -155,3 +155,7 @@ Contact form: https://apexmarketings.com/contact/
 - https://apexmarketings.com/services/ai-marketing-automation/
 - https://apexmarketings.com/services/ai-paid-media-optimization/
 - https://apexmarketings.com/services/ai-content-programmatic-seo/
+
+## Featured Client Case Studies (Added 2026-12-31)
+- WED PK Digital Invitations Platform: https://apexmarketings.com/case-studies/wedpk-com/
+- Cloverly HR Software Showcase: https://apexmarketings.com/case-studies/cloverlyhr/

@@ -138,6 +138,7 @@ $am_home = $am_base !== '' ? $am_base : './';
               <li><a href="<?php echo $am_base; ?>blogs/">Growth Blog</a></li>
               <li><a href="<?php echo $am_base; ?>compare/">Comparisons</a></li>
               <li><a href="<?php echo $am_base; ?>resources/">All Resources</a></li>
+              <li><a href="<?php echo $am_base; ?>Apex-Marketings-2027-Catalogue.pdf" target="_blank" rel="noopener">2027 Growth Catalogue (PDF)</a></li>
             </ul>
           </div>
         </div>
